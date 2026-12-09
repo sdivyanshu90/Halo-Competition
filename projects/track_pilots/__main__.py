@@ -17,7 +17,9 @@ TASKS = {
 }
 
 
-def generate(track, start, count, out, mode):
+def generate(track, start, count, out, mode, relational=False):
+    if relational and track != "ft-gpt-oss":
+        raise ValueError("relational claims apply to ft-gpt-oss")
     if start < 0 or count < 1:
         raise ValueError("choose a nonnegative start and a positive world count")
     out.mkdir(parents=True, exist_ok=False)
@@ -32,6 +34,8 @@ def generate(track, start, count, out, mode):
                 if task is visualdelta
                 else task.cases(world)
             )
+            if relational:
+                cases = counterproof.relational_cases(world)
             for case in cases:
                 content = case.prompt
                 if case.images:
@@ -102,6 +106,11 @@ def main():
     build.add_argument("--worlds", type=int, default=8)
     build.add_argument("--start", type=int, default=0)
     build.add_argument("--mode", choices=["eval", "sft"], default="eval")
+    build.add_argument(
+        "--relational",
+        action="store_true",
+        help="Use the two-input GPT-OSS claim family.",
+    )
     measure = commands.add_parser(
         "score", help="Predictions are JSONL records with id and parsed answer."
     )
@@ -111,7 +120,9 @@ def main():
     if args.action == "score":
         print(canonical(score(args.oracle, args.predictions)))
     else:
-        generate(args.track, args.start, args.worlds, args.output, args.mode)
+        generate(
+            args.track, args.start, args.worlds, args.output, args.mode, args.relational
+        )
 
 
 if __name__ == "__main__":

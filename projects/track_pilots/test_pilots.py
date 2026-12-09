@@ -11,6 +11,45 @@ from .release_source import collect
 
 
 class DevelopmentTests(unittest.TestCase):
+    def test_relational_witness(self):
+        holds, refuted = counterproof.relational_cases(0)
+        self.assertTrue(holds.accepts({"status": "holds_in_domain"}))
+        self.assertTrue(
+            refuted.accepts(
+                {
+                    "status": "refuted",
+                    "witness": {"before": 4, "after": 5, "member": False},
+                }
+            )
+        )
+        self.assertFalse(
+            refuted.accepts(
+                {
+                    "status": "refuted",
+                    "witness": {"before": 4, "after": 4, "member": False},
+                }
+            )
+        )
+
+    def test_inference_rejects_training_answers_and_preserves_image_order(self):
+        from .predict import api_messages
+
+        rows = [
+            {
+                "role": "user",
+                "content": [{"type": "image", "base64": code} for code in ("a", "b")],
+            }
+        ]
+        messages = api_messages({"messages": rows})
+        self.assertEqual(
+            [p["image_url"]["url"] for p in messages[-1]["content"]],
+            ["data:image/png;base64,a", "data:image/png;base64,b"],
+        )
+        with self.assertRaises(ValueError):
+            api_messages(
+                {"messages": [*rows, {"role": "assistant", "content": "label"}]}
+            )
+
     def test_all_witnesses_and_exact_types(self):
         holds, refuted = counterproof.cases(3)
         self.assertTrue(holds.accepts({"status": "holds_in_domain"}))

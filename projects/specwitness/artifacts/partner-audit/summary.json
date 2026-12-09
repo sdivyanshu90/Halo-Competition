@@ -1,0 +1,43 @@
+{
+  "cases": 45,
+  "groups": 24,
+  "adapter_exact": 24,
+  "teacher_exact": 34,
+  "review_gemma_parsed": 43,
+  "review_gemma_correct": 22,
+  "review_gemma_false_accept": 21,
+  "review_gemma_false_reject": 0,
+  "review_gpt_parsed": 42,
+  "review_gpt_correct": 37,
+  "review_gpt_false_accept": 5,
+  "review_gpt_false_reject": 0,
+  "repair_routes": 20,
+  "routed_exact": 33,
+  "wrong_to_exact": 9,
+  "exact_to_wrong": 0,
+  "usage": {
+    "review_gemma": {
+      "prompt_tokens": 5376,
+      "completion_tokens": 427,
+      "cost": 0.00056308,
+      "calls": 45,
+      "model": "google/gemma-3-27b-it"
+    },
+    "review_gpt": {
+      "prompt_tokens": 8646,
+      "completion_tokens": 9851,
+      "cost": 0.001336309,
+      "calls": 45,
+      "model": "openai/gpt-oss-20b"
+    },
+    "repair": {
+      "prompt_tokens": 4810,
+      "completion_tokens": 426,
+      "cost": null,
+      "calls": 45,
+      "model": "Qwen/Qwen3-30B-A3B-Instruct-2507"
+    }
+  },
+  "sampling": "One real exact and one real incorrect seed-73 step-216 assertion per group where available. Selected by smallest SHA-256 of case ID and probe position. Conditional error-enriched audit, after training and checkpoint selection.",
+  "rule": "Retain an assertion when both reviewers endorse it. Otherwise use the independent blind repair. All three arms ran on every input to measure standalone controls."
+}

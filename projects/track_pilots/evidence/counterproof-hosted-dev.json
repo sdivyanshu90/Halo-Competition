@@ -1,0 +1,399 @@
+{
+  "split": "development",
+  "model": "openai/gpt-oss-20b",
+  "server": "openrouter",
+  "seed": 73,
+  "temperature": 0.2,
+  "top_p": 0.95,
+  "runs": [
+    {
+      "family": "counterproof",
+      "correct": 8,
+      "total": 8,
+      "cases": [
+        {
+          "id": "8a6130f52d660057909c",
+          "group": "counterproof/20",
+          "answer": {
+            "status": "holds_in_domain"
+          },
+          "valid": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 167,
+            "completion_tokens": 358,
+            "cost": 5.155e-05
+          }
+        },
+        {
+          "id": "de0b695049d28dc9a25c",
+          "group": "counterproof/20",
+          "answer": {
+            "status": "refuted",
+            "witness": {
+              "priority": true,
+              "units": 3
+            }
+          },
+          "valid": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 167,
+            "completion_tokens": 256,
+            "cost": 3.829e-05
+          }
+        },
+        {
+          "id": "ec05acaa61ea6f6e477b",
+          "group": "counterproof/21",
+          "answer": {
+            "status": "holds_in_domain"
+          },
+          "valid": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 167,
+            "completion_tokens": 249,
+            "cost": 3.738e-05
+          }
+        },
+        {
+          "id": "0beea5fa79d787ce1bc6",
+          "group": "counterproof/21",
+          "answer": {
+            "status": "refuted",
+            "witness": {
+              "priority": false,
+              "units": 1
+            }
+          },
+          "valid": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 159,
+            "completion_tokens": 194,
+            "cost": 3.145e-05
+          }
+        },
+        {
+          "id": "4a564f1f0938d74eebb3",
+          "group": "counterproof/22",
+          "answer": {
+            "status": "holds_in_domain"
+          },
+          "valid": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 167,
+            "completion_tokens": 240,
+            "cost": 3.621e-05
+          }
+        },
+        {
+          "id": "8c573887388a0a916e32",
+          "group": "counterproof/22",
+          "answer": {
+            "status": "refuted",
+            "witness": {
+              "priority": false,
+              "units": 2
+            }
+          },
+          "valid": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 167,
+            "completion_tokens": 268,
+            "cost": 3.985e-05
+          }
+        },
+        {
+          "id": "3c376ba584382ce83d07",
+          "group": "counterproof/23",
+          "answer": {
+            "status": "holds_in_domain"
+          },
+          "valid": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 167,
+            "completion_tokens": 176,
+            "cost": 2.789e-05
+          }
+        },
+        {
+          "id": "8f6ca6d780cc4fe14fc8",
+          "group": "counterproof/23",
+          "answer": {
+            "status": "refuted",
+            "witness": {
+              "priority": false,
+              "units": 3
+            }
+          },
+          "valid": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 167,
+            "completion_tokens": 168,
+            "cost": 2.685e-05
+          }
+        }
+      ],
+      "max_tokens": 768
+    },
+    {
+      "family": "counterproof-relational",
+      "correct": 1,
+      "total": 8,
+      "cases": [
+        {
+          "id": "5cfd0b71b12b4bbbcaea",
+          "group": "counterproof-relational/81",
+          "answer": null,
+          "valid": false,
+          "finish_reason": "length",
+          "usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 768,
+            "cost": 0.00010557
+          }
+        },
+        {
+          "id": "8c35a6aa8b1ce14e54fa",
+          "group": "counterproof-relational/81",
+          "answer": null,
+          "valid": false,
+          "finish_reason": "length",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 768,
+            "cost": 0.00012044
+          }
+        },
+        {
+          "id": "56913c0861f1381bfd63",
+          "group": "counterproof-relational/82",
+          "answer": null,
+          "valid": false,
+          "finish_reason": "length",
+          "usage": {
+            "prompt_tokens": 183,
+            "completion_tokens": 768,
+            "cost": 0.00011205
+          }
+        },
+        {
+          "id": "b5702fc9d4f88533b3b3",
+          "group": "counterproof-relational/82",
+          "answer": null,
+          "valid": false,
+          "finish_reason": "length",
+          "usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 768,
+            "cost": 0.00010557
+          }
+        },
+        {
+          "id": "55ee1862b8499dbd2082",
+          "group": "counterproof-relational/83",
+          "answer": null,
+          "valid": false,
+          "finish_reason": "length",
+          "usage": {
+            "prompt_tokens": 183,
+            "completion_tokens": 768,
+            "cost": 0.00011205
+          }
+        },
+        {
+          "id": "580b9067bd3ffeabe329",
+          "group": "counterproof-relational/83",
+          "answer": {
+            "status": "refuted",
+            "witness": {
+              "after": 11,
+              "before": 10,
+              "member": false
+            }
+          },
+          "valid": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 635,
+            "cost": 8.828e-05
+          }
+        },
+        {
+          "id": "9086c5201037d4c02907",
+          "group": "counterproof-relational/84",
+          "answer": null,
+          "valid": false,
+          "finish_reason": "length",
+          "usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 768,
+            "cost": 0.00010557
+          }
+        },
+        {
+          "id": "a71eb250b735310ee198",
+          "group": "counterproof-relational/84",
+          "answer": [
+            1
+          ],
+          "valid": false,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 3,
+            "cost": 8.38e-06
+          }
+        }
+      ],
+      "max_tokens": 768
+    },
+    {
+      "family": "counterproof-relational",
+      "max_tokens": 4096,
+      "correct": 5,
+      "total": 8,
+      "cases": [
+        {
+          "id": "5cfd0b71b12b4bbbcaea",
+          "group": "counterproof-relational/81",
+          "answer": {
+            "status": "holds_in_domain"
+          },
+          "valid": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 243,
+            "completion_tokens": 1417,
+            "cost": 0.000124576
+          }
+        },
+        {
+          "id": "8c35a6aa8b1ce14e54fa",
+          "group": "counterproof-relational/81",
+          "answer": [
+            1
+          ],
+          "valid": false,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 3,
+            "cost": 8.38e-06
+          }
+        },
+        {
+          "id": "56913c0861f1381bfd63",
+          "group": "counterproof-relational/82",
+          "answer": [
+            1
+          ],
+          "valid": false,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 3,
+            "cost": 8.38e-06
+          }
+        },
+        {
+          "id": "b5702fc9d4f88533b3b3",
+          "group": "counterproof-relational/82",
+          "answer": {
+            "status": "refuted",
+            "witness": {
+              "after": 11,
+              "before": 10,
+              "member": false
+            }
+          },
+          "valid": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 765,
+            "cost": 0.00011967
+          }
+        },
+        {
+          "id": "55ee1862b8499dbd2082",
+          "group": "counterproof-relational/83",
+          "answer": {
+            "status": "refuted",
+            "witness": {
+              "after": 11,
+              "before": 10,
+              "member": true
+            }
+          },
+          "valid": false,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 974,
+            "cost": 9.0612e-05
+          }
+        },
+        {
+          "id": "580b9067bd3ffeabe329",
+          "group": "counterproof-relational/83",
+          "answer": {
+            "status": "refuted",
+            "witness": {
+              "after": 11,
+              "before": 10,
+              "member": false
+            }
+          },
+          "valid": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 243,
+            "completion_tokens": 792,
+            "cost": 7.1451e-05
+          }
+        },
+        {
+          "id": "9086c5201037d4c02907",
+          "group": "counterproof-relational/84",
+          "answer": {
+            "status": "holds_in_domain"
+          },
+          "valid": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 1273,
+            "cost": 0.000117522
+          }
+        },
+        {
+          "id": "a71eb250b735310ee198",
+          "group": "counterproof-relational/84",
+          "answer": {
+            "status": "refuted",
+            "witness": {
+              "after": 5,
+              "before": 4,
+              "member": false
+            }
+          },
+          "valid": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 183,
+            "completion_tokens": 746,
+            "cost": 0.00010945
+          }
+        }
+      ]
+    }
+  ]
+}

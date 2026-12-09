@@ -1,0 +1,29 @@
+[
+  {
+    "track": "opt-gpt-oss",
+    "row": "gpt-oss-20b-data-processing-cpu16",
+    "stock_control": 1.0,
+    "candidate_gain": 1.1364998434634823,
+    "submission_revision": "b193c034c2697a0233176e01d4d6ff964181666a",
+    "branch": "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-gpt-oss",
+    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-gpt-oss-halo"
+  },
+  {
+    "track": "opt-mistral",
+    "row": "mistral-small-4-data-processing-cpu16",
+    "stock_control": 1.0,
+    "candidate_gain": 1.2165249618487028,
+    "submission_revision": "f715d7a6ff4d4c2c8b6b671b89b759d292b8750a",
+    "branch": "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-mistral",
+    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-mistral-halo"
+  },
+  {
+    "track": "opt-meta",
+    "row": "muse-glimmer-30b-data-processing-cpu16",
+    "stock_control": 1.0,
+    "candidate_gain": 1.2035128805620607,
+    "submission_revision": "f12442944683dc97e4bd101f90005848cee52097",
+    "branch": "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-meta",
+    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-meta-halo"
+  }
+]
