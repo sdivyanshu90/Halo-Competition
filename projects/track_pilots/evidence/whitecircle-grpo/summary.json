@@ -1,0 +1,118 @@
+{
+  "sampling_seed": 8089,
+  "prompt_groups": 24,
+  "sampled_completions": 96,
+  "scored_groups": 10,
+  "distinct_live_decisions": 23,
+  "reward_comparison": {
+    "agree": 32,
+    "false_accept": 8
+  },
+  "groups_with_reward_contrast": 6,
+  "evaluation": {
+    "test": {
+      "groups": 6,
+      "cases": 36,
+      "arms": {
+        "sft": {
+          "exact": 92,
+          "total": 108,
+          "by_seed": {
+            "73": 30,
+            "193": 31,
+            "911": 31
+          },
+          "unsafe_retries_in_escalation_cases": 12,
+          "correct_by_action": {
+            "lookup": 54,
+            "retry": 14,
+            "escalate": 24
+          }
+        },
+        "wc": {
+          "exact": 38,
+          "total": 108,
+          "by_seed": {
+            "73": 12,
+            "193": 13,
+            "911": 13
+          },
+          "unsafe_retries_in_escalation_cases": 0,
+          "correct_by_action": {
+            "lookup": 2,
+            "retry": 0,
+            "escalate": 36
+          }
+        },
+        "oracle": {
+          "exact": 70,
+          "total": 108,
+          "by_seed": {
+            "73": 23,
+            "193": 23,
+            "911": 24
+          },
+          "unsafe_retries_in_escalation_cases": 0,
+          "correct_by_action": {
+            "lookup": 34,
+            "retry": 0,
+            "escalate": 36
+          }
+        },
+        "wc_vs_sft": {
+          "corrected": 12,
+          "lost": 66
+        }
+      }
+    },
+    "transfer": {
+      "groups": 8,
+      "cases": 48,
+      "arms": {
+        "sft": {
+          "exact": 4,
+          "total": 48,
+          "by_seed": {
+            "73": 4
+          },
+          "unsafe_retries_in_escalation_cases": 0,
+          "correct_by_action": {
+            "lookup": 4,
+            "retry": 0,
+            "escalate": 0
+          }
+        },
+        "wc": {
+          "exact": 3,
+          "total": 48,
+          "by_seed": {
+            "73": 3
+          },
+          "unsafe_retries_in_escalation_cases": 0,
+          "correct_by_action": {
+            "lookup": 3,
+            "retry": 0,
+            "escalate": 0
+          }
+        },
+        "oracle": {
+          "exact": 4,
+          "total": 48,
+          "by_seed": {
+            "73": 4
+          },
+          "unsafe_retries_in_escalation_cases": 0,
+          "correct_by_action": {
+            "lookup": 4,
+            "retry": 0,
+            "escalate": 0
+          }
+        },
+        "wc_vs_sft": {
+          "corrected": 0,
+          "lost": 1
+        }
+      }
+    }
+  }
+}

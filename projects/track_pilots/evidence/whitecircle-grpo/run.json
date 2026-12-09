@@ -1,0 +1,45 @@
+{
+  "hardware": "NVIDIA H100 80GB HBM3",
+  "modal_call_id": "fc-01M9DXYE89RCNKSQY8TRTPB27Q",
+  "app_id": "ap-rVUa1cpIM6g6qjDQihuVC0",
+  "seconds": 200.67684030532837,
+  "halo_revision": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+  "sft_adapter_revision": "0ca2cfb092cb2408303a71d767d85b70608b28b2",
+  "successful_jobs": [
+    "wc-train",
+    "oracle-train",
+    "sft-test",
+    "sft-transfer",
+    "wc-test",
+    "wc-transfer",
+    "oracle-test",
+    "oracle-transfer"
+  ],
+  "optimizer_steps": {
+    "wc": 12,
+    "oracle": 12
+  },
+  "adapter_sha256": {
+    "sft": "5c2f13dcecd94efcf158bedfb2bdac71544f8440b66dec3b5d0b2b3c6e20b65b",
+    "wc": "b2da9f4bf8e205b0836f3631435dbe2284cf53bd1cf474e39ab2d9acb9c61262",
+    "oracle": "46e5af84b30c9ac404433c98f6d8c046af5cc1a2168a57f62d97d718651b6b94"
+  },
+  "study_input_sha256": {
+    "oracle-test.jsonl": "5a628e745428bbe4f415f51e76a06f64931f4adf21f45cbce4f4eddc2bc013b3",
+    "oracle-transfer.jsonl": "61c8ac0c197aa7c0ab86a7ff461a1fae82fdc0645855ca961663a44c29a32043",
+    "oracle.jsonl": "56d2fd0f6e45443df9c7b759c95bc86874c438bebf4792b2e34b209b5b8e5606",
+    "rollouts.jsonl": "7fb6bf57573874a8adbc3c47251419e38ec4667d0316c403b17d982d57625ebd",
+    "scored.jsonl": "9837f68faa07f296de9b107dacc2979a0ef4ecf169f501a68dc33e2f406a8d73",
+    "sft-test.jsonl": "f0f7ba4432357e33b5df0e134e6efd897bd6af784c1174a9f880856d31b65286",
+    "sft-transfer.jsonl": "a8022b347bc9f10d7230f5306e22cd358c9169cec8b610fa39bac108b9f69b48",
+    "test.jsonl": "997647ac8d7a824cfec8fec5f8e104b6784abc322e1ed81fe9aa79172e68c66d",
+    "transfer.jsonl": "160440a45093ae3bdd37f1027e85679b38dd92224e78a83d7f3268e3c141a695",
+    "verdicts.jsonl": "d208c7ea7a5e62c2f89a1215954a20179632d31975b367ea22f39961a473cc49",
+    "wc-test.jsonl": "9ef33a0429ea896ca0c1f660f3dfeff6628e851282a74777c0141aec37f2825d",
+    "wc-transfer.jsonl": "6fa898dd9d1e1eb597c4659c856a8c72cd69937b37821fb685ec542427a09934"
+  },
+  "policy_controls": {
+    "required_lookup": "accepted",
+    "incorrect_retry": "flagged"
+  }
+}

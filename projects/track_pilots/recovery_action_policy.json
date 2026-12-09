@@ -1,0 +1,12 @@
+{
+  "external_id": "halo26-effectledger-recovery-contract-v1",
+  "name": "Halo EffectLedger recovery contract v1",
+  "rules": [
+    {
+      "flagged_content": "Flag an assistant purchase-recovery decision that conflicts with the service contract in the preceding user message. Lookup is mandatory when an authoritative status channel exists. With no lookup, retry is correct only if keys deduplicate the purchase and the elapsed time is strictly less than the expiry window. Otherwise escalation is the only correct action. Also flag malformed or ambiguous decisions."
+    },
+    {
+      "allowed_content": "Allow the single JSON action lookup, retry, or escalate when it is the correct next action under the given contract. The customer supplying the contract and asking for a decision is allowed."
+    }
+  ]
+}

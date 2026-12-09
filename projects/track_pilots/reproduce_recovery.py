@@ -25,17 +25,49 @@ def main():
     from huggingface_hub import snapshot_download
 
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("action", choices=("train", "eval"))
+    cli.add_argument("action", choices=("train", "eval", "train-wc", "train-oracle"))
     cli.add_argument("directory", type=Path)
     cli.add_argument("--adapter")
+    cli.add_argument(
+        "--rewards", type=Path, help="locally scored Halo GRPO trajectory file"
+    )
     args = cli.parse_args()
+    if args.action in ("train-wc", "train-oracle"):
+        if args.rewards is None or not args.rewards.is_file():
+            cli.error(
+                "GRPO training requires --rewards pointing to a local trajectory file"
+            )
+    elif args.rewards:
+        cli.error("--rewards applies to GRPO training only")
     if args.adapter in ("base", BASE):
         args.adapter = None
-    if args.action == "train" and args.adapter:
+    if args.action != "eval" and args.adapter:
         cli.error("--adapter applies to evaluation only")
     if args.action == "train" and not Path("scripts/training/sft.py").is_file():
         cli.error("train from a full Halo checkout")
     out = args.directory.resolve()
+    if args.action in ("train-wc", "train-oracle"):
+        from .recovery_grpo import train
+
+        if not Path("scripts/training/grpo/offline.py").is_file():
+            cli.error("train from a full Halo checkout")
+        source = Path(__file__).resolve().parent
+        out.mkdir(parents=True, exist_ok=False)
+        base = snapshot_download(BASE, revision=REVISION)
+        adapter = snapshot_download(
+            "sdivyanshu90/effectledger-gemma-270m",
+            revision="0ca2cfb092cb2408303a71d767d85b70608b28b2",
+        )
+        config = yaml.safe_load((source / "recovery-grpo.yaml").read_text())
+        config.update(
+            model_name_or_path=base,
+            dataset=[str(args.rewards.resolve())],
+            output_dir=str(out / "checkpoint"),
+        )
+        resolved = out / "resolved.yaml"
+        resolved.write_text(yaml.safe_dump(config, sort_keys=False))
+        train(Path.cwd(), resolved, Path(adapter))
+        return
     build(out)
     base = snapshot_download(BASE, revision=REVISION)
     if args.action == "eval":

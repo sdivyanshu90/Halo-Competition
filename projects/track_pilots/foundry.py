@@ -4,10 +4,11 @@ import argparse
 import json
 import os
 from pathlib import Path
-from urllib.request import HTTPRedirectHandler, Request, build_opener
+from urllib.request import Request, build_opener
 
 from . import counterproof
 from .cases import canonical
+from .http_policy import NoRedirect
 
 TEACHERS = {
     "nebius": (
@@ -19,11 +20,6 @@ TEACHERS = {
         "OPENROUTER_API_KEY",
     ),
 }
-
-
-class NoRedirect(HTTPRedirectHandler):
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
-        return None
 
 
 def post(url, token, payload):
