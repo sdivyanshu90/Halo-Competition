@@ -1,0 +1,36 @@
+model_name_or_path: /base
+dataset:
+- /run/train.jsonl
+conversation_field: messages
+assistant_message_template: '<start_of_turn>model
+
+  '
+attn_implementation: sdpa
+use_peft: true
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0.0
+lora_target_modules:
+- q_proj
+- v_proj
+use_liger_kernel: false
+bf16: true
+gradient_checkpointing: false
+max_length: 256
+packing: false
+test_size: null
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 2
+max_steps: 48
+learning_rate: 0.0005
+warmup_steps: 2
+logging_steps: 8
+save_strategy: steps
+save_steps: 48
+save_only_model: true
+dataset_num_proc: 1
+dataloader_num_workers: 0
+eval_strategy: 'no'
+report_to: none
+output_dir: /run/checkpoint
+seed: 73

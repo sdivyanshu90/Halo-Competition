@@ -1,0 +1,15 @@
+{
+  "call": "fc-01M9DSWW1AGSVG56TAAE45D5TQ",
+  "base_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+  "start": 1796833448.4618828,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "end": 1796833575.8234553,
+  "app": "ap-3UQNF0vGUyOy5BwR65EunG",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "dataset_revision": "5491bac14a97083b272b079137aec9744e0a6ff6",
+  "model_revision": "ac82b4e820549b854eebf28ce6dedaf9fdfa17b3",
+  "train_examples": 96,
+  "train_steps": 48,
+  "train_seed": 73,
+  "trainable_parameters": 368640
+}

@@ -25,5 +25,23 @@
     "submission_revision": "f12442944683dc97e4bd101f90005848cee52097",
     "branch": "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-meta",
     "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-meta-halo"
+  },
+  {
+    "track": "opt-inkling",
+    "row": "inkling2-small-data-processing-cpu16",
+    "stock_control": 1.0,
+    "candidate_gain": 1.263908155943554,
+    "submission_revision": "53808884b3ab374ba7cad69cb604745d6767b093",
+    "branch": "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-inkling",
+    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-inkling-halo"
+  },
+  {
+    "track": "opt-nemotron",
+    "row": "nemotron-3.5-lightning-data-processing-cpu16",
+    "stock_control": 1.0,
+    "candidate_gain": 1.210896898575021,
+    "submission_revision": "0aa3b3f9ce52f12c5184fe31b23b37a52f00ad34",
+    "branch": "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-nemotron",
+    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-nemotron-halo"
   }
 ]

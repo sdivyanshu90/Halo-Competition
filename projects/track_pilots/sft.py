@@ -41,7 +41,7 @@ def prepare(track, checkout, data, directory, steps):
     config.update(
         dataset=[str(data)],
         conversation_field="messages",
-        test_size=0.0,
+        test_size=None,
         eval_strategy="no",
         report_to="none",
         max_steps=steps,

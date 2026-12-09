@@ -1,0 +1,10 @@
+{
+  "call": "fc-01M9DRZACZFQRTZ5D38VHVW0N3",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "gpu": "NVIDIA H100 80GB HBM3, 620.70.06",
+  "row": "inkling2-small-data-processing-cpu16",
+  "start": 1796832478.2219448,
+  "end": 1796833312.9110591,
+  "base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+  "head": "6ae81330cbb14fa01eadfbff6078d4cd65b68520"
+}

@@ -1,0 +1,10 @@
+{
+  "call": "fc-01M9DRXR7CW1K8QHBDF4BR87N7",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "gpu": "NVIDIA H100 80GB HBM3, 620.70.06",
+  "row": "nemotron-3.5-lightning-data-processing-cpu16",
+  "start": 1796832454.9140623,
+  "end": 1796833166.0807238,
+  "base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+  "head": "6ae81330cbb14fa01eadfbff6078d4cd65b68520"
+}

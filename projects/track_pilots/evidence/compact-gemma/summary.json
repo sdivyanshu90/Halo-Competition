@@ -1,0 +1,57 @@
+{
+  "cases": 36,
+  "groups": 6,
+  "seeds": [
+    73,
+    193,
+    911
+  ],
+  "base": {
+    "exact": 0,
+    "single_action_match": 29,
+    "total": 108,
+    "exact_by_seed": {
+      "73": 0,
+      "193": 0,
+      "911": 0
+    },
+    "by_action": {
+      "escalate": {
+        "exact": 0,
+        "total": 36
+      },
+      "lookup": {
+        "exact": 0,
+        "total": 54
+      },
+      "retry": {
+        "exact": 0,
+        "total": 18
+      }
+    }
+  },
+  "adapter": {
+    "exact": 92,
+    "single_action_match": 92,
+    "total": 108,
+    "exact_by_seed": {
+      "73": 30,
+      "193": 31,
+      "911": 31
+    },
+    "by_action": {
+      "escalate": {
+        "exact": 24,
+        "total": 36
+      },
+      "lookup": {
+        "exact": 54,
+        "total": 54
+      },
+      "retry": {
+        "exact": 14,
+        "total": 18
+      }
+    }
+  }
+}
