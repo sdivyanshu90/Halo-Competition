@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Create a full Halo tree with the selected project's monorepo files overlaid.
+set -euo pipefail
+if [[ $# != 2 ]]; then
+    echo "Usage: tools/checkout-submission {arrowflow|datasuture|specwitness} NEW_DIRECTORY" >&2
+    exit 2
+fi
+case "$1" in
+    arrowflow) branch=arrowflow-opt-hf ;;
+    datasuture) branch=datasuture-ft-mistral ;;
+    specwitness) branch=work ;;
+    *) echo "Unknown submission: $1" >&2; exit 2 ;;
+esac
+project="$(cd "$(dirname "$0")/../projects/$1" && pwd)"
+revision="$(cat "$project/SUBMISSION_REVISION")"
+destination="$2"
+mkdir -- "$destination"
+git clone --single-branch --branch "$branch" --no-checkout -- \
+    https://github.com/sdivyanshu90/halo.git "$destination"
+git -C "$destination" checkout --detach "$revision"
+for path in "$project"/*; do
+    case "${path##*/}" in
+        SUBMISSION_REVISION|pytest.ini|requirements*.txt) continue ;;
+    esac
+    cp -R -- "$path" "$destination/"
+done

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TokenRelay · Replay review</title>
+<style>
+:root{color-scheme:light;--ink:#182921;--muted:#53665b;--line:#cdd7cf;--green:#174936;--paper:#f8faf5}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif}
+header{background:var(--green);color:#fff;padding:18px max(5vw,24px);font-weight:700;font-size:22px;letter-spacing:-.6px}header span{font-size:14px;font-weight:400;letter-spacing:0;color:#d1e5d4;margin-left:1em}
+main{max-width:1050px;margin:42px auto;padding:0 24px 60px}nav{display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:16px}
+button,a.button{cursor:pointer;background:white;color:var(--ink);border:1px solid #8b9c90;border-radius:5px;padding:8px 14px;font:inherit;text-decoration:none}button[aria-current=true],.primary{background:var(--green);color:white}
+h1,h2{line-height:1.15;letter-spacing:-.035em}h1{font:500 clamp(32px,5vw,56px)/1.05 Georgia,serif;margin:32px 0 12px}h2{font-size:22px;margin:32px 0 10px}
+p{max-width:82ch}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;background:white}th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}th{color:var(--muted);font-size:13px}details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:600}pre,code{font-family:"IBM Plex Mono",monospace;font-size:13px}pre{padding:14px;overflow:auto;background:#eaf0e8}dialog{border:1px solid var(--line);border-radius:8px;max-width:min(560px,94vw)}dialog::backdrop{background:#13261c66}
+strong{color:var(--green)}#status{white-space:pre-wrap}a{color:var(--green)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #aa651c;outline-offset:2px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:22px 0}.metrics div{padding:16px 18px;background:white}.metrics small{display:block;color:var(--muted)}.metrics b{display:block;font-size:26px;letter-spacing:-.04em;color:var(--green)}
+</style>
+<header>TokenRelay <span>Halo benchmark review</span></header>
+<main><nav aria-label="Choose an experiment"><button data-case="arrowflow">ArrowFlow replay</button><button data-case="scheduler">Scheduler decision</button><button data-case="fixture">Token integrity</button></nav>
+<article id="report"></article><div class="actions"><button class="primary" id="replay">Replay</button><button id="download">Download evidence</button></div>
+<p id="status" role="status"></p><dialog id="confirm"><h2>Launch a Modal replay?</h2><p id="resources"></p><p>This uses the signed-in workspace’s compute credits.</p><div class="actions"><button id="cancel">Cancel</button><button id="launch" class="primary">Launch replay</button></div></dialog>
+</main>
+<script id="evidence" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const evidence=JSON.parse(document.querySelector('#evidence').textContent), token="__LOCAL_TOKEN__";
+const report=document.querySelector('#report'), statusEl=document.querySelector('#status');
+let current, downloadData, active, lastSeen;
+const fmt=(n,d=2)=>Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const escapeText=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const table=(headers,rows)=>'<div class="scroll"><table><thead><tr>'+headers.map(v=>'<th>'+escapeText(v)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+escapeText(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const details=(name,text)=>'<details><summary>'+escapeText(name)+'</summary><pre>'+escapeText(text)+'</pre></details>';
+const metrics=items=>'<div class="metrics">'+items.map(([label,value])=>'<div><small>'+escapeText(label)+'</small><b>'+escapeText(value)+'</b></div>').join('')+'</div>';
+function benchmark(title,r){
+ const p=r.points[0],v=r.verdict;
+ const checks=Object.entries(p.checks).map(([name,c])=>name+' '+(c.pass?'passed':'failed')).join(' · ');
+ return '<h2>'+escapeText(title)+'</h2>'+table(['Repeat','Base rows/s','Candidate rows/s','Base launch (s)','Candidate launch (s)'],p.base_repeats.map((b,i)=>[i+1,fmt(b,1),fmt(p.head_repeats[i],1),fmt(p.base_launches[i].launch_seconds,1),fmt(p.head_launches[i].launch_seconds,1)]))+
+ '<p>'+escapeText(checks)+'. Official gain factor '+fmt(v.gain,4)+'×.</p>';
+}
+function arrowflow(){
+ const runs=evidence.replays,run=runs.at(-1),arm=run?.arms?.candidate,aa=run?.arms?.aa,orig=evidence.original;
+ const valid=r=>r?.report_code===0 && r?.returncode===0 && r.result?.verdict.pass && r.result.points_complete;
+ const complete=valid(aa)&&valid(arm)&&!run.provenance_errors.length;
+ const noisyAA=complete && aa.result.verdict.points_outside_noise!==0;
+ let verdict=complete?(noisyAA?'Investigate stock A/A variation':arm.result.verdict.gain>1?'Official kit measured a gain':arm.result.verdict.gain<1?'Official kit measured a slowdown':'Official kit found no gain'):'Modal replay incomplete';
+ let s='<h1>'+verdict+'</h1><p>ArrowFlow’s packed Qwen raw-text bake on the official 16-CPU workload. The published run measured '+fmt((orig.verdict.gain-1)*100)+'% higher throughput on RTX 6000 PRO.';
+ if(complete)s+=' On Modal the official gain factor was <strong>'+fmt(arm.result.verdict.gain,4)+'× ('+fmt((arm.result.verdict.gain-1)*100)+'%)</strong>. Stock A/A returned '+fmt(aa.result.verdict.gain,4)+'×.';
+ s+='</p>';
+ if(run)s+='<p>'+escapeText(run.gpu||'GPU unverified')+' · '+escapeText(run.row)+' · '+fmt(run.end-run.start,1)+' s for the replay</p>';
+ if(valid(arm)){const point=arm.result.points[0];s+=metrics([['Base throughput',fmt(point.base_rate,0)+' rows/s'],['ArrowFlow throughput',fmt(point.head_rate,0)+' rows/s'],['Whole launch · base → head',fmt(point.base_launch_seconds,1)+' → '+fmt(point.head_launch_seconds,1)+' s']]);s+=benchmark('Modal · base and ArrowFlow',arm.result);}
+ if(valid(aa))s+=benchmark('Modal · identical stock commits',aa.result);
+ if(run&&!complete)s+=details('Replay diagnostics',JSON.stringify({error:run.error,provenance:run.provenance_errors,arms:Object.fromEntries(Object.entries(run.arms).map(([k,v])=>[k,{returncode:v.returncode,report:v.report,console:v.console?.slice(-1800),errors:v.launch_errors}]))},null,2));
+ s+=benchmark('Published ArrowFlow run',orig);
+ if(run)s+=details('Revisions, image and call ID',[run.base,run.head,run.image,run.call].join('\n'));
+ if(arm?.report)s+=details('Official candidate report',arm.report);
+ if(evidence.billing.arrowflow?.call===run?.call && run)s+='<p>Reported Modal cost: <strong>$'+fmt(Number(evidence.billing.arrowflow.reported_cost),2)+'</strong>. A fresh client recovered this call after the original collector was disconnected. <a href="https://modal.com/apps/divyanshu74-80/main/ap-M4mH12jS4jyFK1fJjZjPHP">View Modal run</a></p>'+details('Modal cost and recovery evidence',JSON.stringify(evidence.billing.arrowflow,null,2));
+ downloadData={original:orig,replays:runs,billing:evidence.billing};return s;
+}
+function scheduler(){
+ const e=evidence.scheduler;downloadData=e;
+ return '<h1>Stop byte-balanced scheduling</h1><p>The prototype slowed shuffled inputs by '+fmt(Number(e.pilot.find(x=>x.distribution==="shuffled").paired_elapsed_change_pct),1)+'%. The stock Modal profile subsequently found little separation between shard finish times for the same <em>ordering pattern</em> on an independent synthetic corpus.</p><h2>Prototype · time change versus contiguous assignment</h2>'+
+ table(['Distribution','Median paired elapsed change','Faster blocks'],e.pilot.map(x=>[x.distribution,x.paired_elapsed_change_pct+'%',x.balanced_faster_blocks+' / '+x.blocks]))+
+ '<h2>Stock Halo · local and Modal reproduction</h2>'+table(['Pass','Local (s)','Modal (s)','Modal finish skew','Ordered output'],e.modal.map((r,i)=>[r.distribution,fmt(e.local[i].elapsed_s),fmt(r.elapsed_s),fmt(100*r.finish_skew_fraction)+'%',r.output_sha256===e.local[i].output_sha256?'Exact':'Mismatch']))+
+ '<p>The two original GPT-OSS Modal attempts cost about $0.03 in total.</p><p>The decision rule required over 10% skew on both shuffled passes. Shard last-write times are a proxy for worker completion. The official competition row was outside this development experiment.</p>'+details('Model and tokenizer revision',e.modal[0].model+'\n'+e.modal[0].revision);
+}
+function firstDiff(a,b){
+ for(let i=0;i<Math.max(a.length,b.length);i++){
+   if(!a[i]||!b[i])return {row:i,position:null,expected:a[i]??null,observed:b[i]??null};
+   for(let j=0;j<Math.max(a[i].length,b[i].length);j++)
+     if(a[i][j]!==b[i][j])return {row:i,position:j,expected:a[i][j]??null,observed:b[i][j]??null};
+ }return null;
+}
+function fixture(corrupt=true){
+ const f=evidence.fixture,b=f.expected.map(r=>r.slice()),c=f.change;
+ if(corrupt)b[c.row][c.position]=c.id;
+ const diff=firstDiff(f.expected,b);
+ downloadData={...f,observed:b,first_difference:diff};
+ return '<h1>'+(diff?'Token mismatch located':'All token IDs match')+'</h1><p>Four development strings encoded with the pinned GPT-OSS tokenizer. The negative control replaces one ID and preserves every row length.</p>'+
+ table(['Row (zero-based)','Input','Expected IDs','Observed IDs'],f.texts.map((t,i)=>[i,t,f.expected[i].join(' '),b[i].join(' ')]))+
+ '<h2>First difference</h2><p>'+(diff?'Row <strong>'+diff.row+'</strong>, token offset <strong>'+diff.position+'</strong>. Expected <strong>'+diff.expected+'</strong>, observed <strong>'+diff.observed+'</strong>.':'The unmodified fixture passed.')+'</p>'+
+ '<button id="toggle-fixture">'+(diff?'Check clean control':'Inject one substitution')+'</button>'+details('Tokenizer provenance',f.revision+'\nSHA-256 '+f.tokenizer_sha256);
+}
+function drawFixture(corrupt){report.innerHTML=fixture(corrupt);document.querySelector('#toggle-fixture').onclick=()=>drawFixture(!corrupt)}
+function draw(){
+ current=location.hash.slice(1);if(!['arrowflow','scheduler','fixture'].includes(current))current='arrowflow';
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.case===current)));
+ statusEl.textContent='';if(current==='fixture')drawFixture(true);else report.innerHTML=current==='scheduler'?scheduler():arrowflow();
+ document.querySelector('#replay').textContent=current==='fixture'?'Replay fixture':token?'Replay on Modal':'Replay instructions';
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.case});onhashchange=draw;
+document.querySelector('#download').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(downloadData,null,2)],{type:'application/json'}));a.download='tokenrelay-'+current+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+document.querySelector('#replay').onclick=()=>{
+ if(current==='fixture'){drawFixture(true);statusEl.textContent='Replayed locally.';return}
+ if(!token){statusEl.textContent='From the TokenRelay workspace, run python reviewer/review.py with your Modal-enabled Python and open the local URL. Select this case and choose Replay on Modal.';return}
+ document.querySelector('#resources').textContent=current==='arrowflow'?'One H100, 16 CPU cores, 64 GiB, up to 30 minutes. Runs stock A/A followed by the pinned ArrowFlow candidate.':'Four CPU cores, 12 GiB, up to 15 minutes. Repeats the stock Halo profiles and compares their digests with local Docker.';
+ document.querySelector('#confirm').showModal();
+};
+document.querySelector('#cancel').onclick=()=>document.querySelector('#confirm').close();
+document.querySelector('#launch').onclick=async()=>{
+ document.querySelector('#confirm').close();
+ try{const res=await fetch('/replay/'+current,{method:'POST',headers:{'X-Review-Token':token}});
+ if(!res.ok)throw Error((await res.json()).error||res.statusText);const r=await res.json();active=r.run;statusEl.textContent='Starting '+current+' replay…';}
+ catch(e){statusEl.textContent=e.message;}
+};
+async function poll(){
+ try{const r=await (await fetch('/state')).json();if(r.phase==='idle')return;
+ if(r.phase==='running'){active=r.run;statusEl.textContent='Running '+r.case+' replay. You can close this tab and return.';}
+ else if(r.run!==lastSeen){lastSeen=r.run;if(r.case==='arrowflow'&&active===r.run){location.reload();return}
+ if(r.phase==='complete'&&r.case==='scheduler'&&r.reports){evidence.scheduler.modal=r.reports;if(current==='scheduler')draw()}
+ statusEl.textContent=r.phase+' · '+r.case+' · '+(r.error||r.file);}}
+ catch(e){statusEl.textContent='Local reviewer disconnected. Reopen the local URL to check progress.'}
+}
+draw();if(token){poll();setInterval(poll,2500)}
+</script></html>

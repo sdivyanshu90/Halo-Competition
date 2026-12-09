@@ -1,0 +1,8 @@
+ArrowFlow official benchmark replay on Modal
+
+From this directory, with an authenticated Modal Python environment (tested with SDK 1.6.3), run:
+
+modal run --detach modal_arrowflow.py --ticket replay.call
+python collect_replay.py replay.call result.json
+
+The first command allocates one H100 node with 16 CPU cores and 64 GiB for up to 30 minutes. It prints a call ID and saves it in the ticket. The second command can run from a fresh process using the same ticket after a disconnect. It retrieves the existing result. Use fresh output paths. The JSON records both full official results, including the control, timings and integrity checks.

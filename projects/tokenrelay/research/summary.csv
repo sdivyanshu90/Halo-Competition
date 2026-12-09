@@ -1,0 +1,4 @@
+distribution,blocks,static_ms,balanced_ms,paired_elapsed_change_pct,balanced_faster_blocks
+tiny,6,30.20,36.86,+20.5,1
+shuffled,6,52.08,66.80,+22.6,0
+clustered,6,104.11,59.81,-39.6,6

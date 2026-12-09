@@ -1,0 +1,16 @@
+{
+  "id": "6b1563435f905d980060a4f5",
+  "started_at": "2026-12-06T13:29:42.923000+00:00",
+  "finished_at": "2026-12-06T13:31:27.827000+00:00",
+  "durations": {
+    "scheduling_secs": 3,
+    "running_secs": 104,
+    "total_secs": 108
+  },
+  "flavor": "cpu-upgrade",
+  "status": {
+    "stage": "COMPLETED"
+  },
+  "docker_image": "public.ecr.aws/whitecircle/halo:hopper-1.3.0",
+  "url": "https://huggingface.co/jobs/sdivyanshu90/6b1563435f905d980060a4f5"
+}

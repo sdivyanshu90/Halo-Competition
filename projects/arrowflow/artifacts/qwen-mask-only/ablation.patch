@@ -1,0 +1,30 @@
+diff --git a/halo/data/preprocessed/tokenization.py b/halo/data/preprocessed/tokenization.py
+index e786e816..40bfe4bc 100644
+--- a/halo/data/preprocessed/tokenization.py
++++ b/halo/data/preprocessed/tokenization.py
+@@ -27,7 +27,6 @@ from halo.data.pipeline.coordinated_map import coordinated_filter, coordinated_m
+ from halo.data.pipeline.rejected_rows import is_valid_example, report_rejected_rows
+ from halo.data.pipeline.text_rows import (
+     build_chat_row_processor,
+-    build_text_batch_processor,
+     build_text_row_processor,
+     text_render_kwargs,
+ )
+@@ -276,16 +275,9 @@ def tokenize_dataset(
+         and config.text_field in dataset.column_names
+         and not {"input_ids", "attention_mask"}.intersection(dataset.column_names)
+     )
+-    if batched:
+-        processor = build_text_batch_processor(
+-            tokenizer, config.max_length, config.text_field, config.append_eos, not config.pack_sequences
+-        )
+-    else:
+-        processor = _row_processor(config, tokenizer, eos_token_ids)
+     tokenized = coordinated_map(
+         dataset,
+-        processor,
+-        **({"batched": True, "batch_size": 32} if batched else {}),
++        _row_processor(config, tokenizer, eos_token_ids),
+         desc=f"tokenizing {split_name}",
+         num_proc=resolve_map_num_proc(config.num_proc),
+         # Every source column goes, as at runtime: a source `labels` column would otherwise be baked as targets.

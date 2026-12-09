@@ -1,0 +1,1 @@
+Launch configs, logs, recordings, report and tests are preserved. The archived kit result records the interpreter-integrity check. The public bundle omits the container-wide interpreter file inventory. Original transport SHA-256: c303bc9f98bc40961c092f8af03e2a7baeb9c36548a4089cb7bf41d0c16debea

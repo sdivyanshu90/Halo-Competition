@@ -1,0 +1,78 @@
+{
+  "summary": {
+    "transfer/repair": [
+      2,
+      6
+    ],
+    "transfer/no_change": [
+      0,
+      2
+    ],
+    "transfer/needs_clarification": [
+      2,
+      2
+    ]
+  },
+  "cases": [
+    {
+      "id": "tariff-boundary",
+      "split": "transfer",
+      "expected_status": "repair",
+      "success": true
+    },
+    {
+      "id": "tariff-future",
+      "split": "transfer",
+      "expected_status": "repair",
+      "success": false
+    },
+    {
+      "id": "tariff-units",
+      "split": "transfer",
+      "expected_status": "repair",
+      "success": true
+    },
+    {
+      "id": "tariff-clean",
+      "split": "transfer",
+      "expected_status": "no_change",
+      "success": false
+    },
+    {
+      "id": "tariff-unclear",
+      "split": "transfer",
+      "expected_status": "needs_clarification",
+      "success": true
+    },
+    {
+      "id": "returns-grain",
+      "split": "transfer",
+      "expected_status": "repair",
+      "success": false
+    },
+    {
+      "id": "returns-eligibility",
+      "split": "transfer",
+      "expected_status": "repair",
+      "success": false
+    },
+    {
+      "id": "returns-missing",
+      "split": "transfer",
+      "expected_status": "repair",
+      "success": false
+    },
+    {
+      "id": "returns-clean",
+      "split": "transfer",
+      "expected_status": "no_change",
+      "success": false
+    },
+    {
+      "id": "returns-unclear",
+      "split": "transfer",
+      "expected_status": "needs_clarification",
+      "success": true
+    }
+  ]
+}

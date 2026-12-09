@@ -1,0 +1,95 @@
+{
+  "clarification_success": {
+    "rate": 0.0,
+    "successes": 0,
+    "total": 16
+  },
+  "compound_repair_success": {
+    "rate": 0.0,
+    "successes": 0,
+    "total": 32
+  },
+  "corruption_detection_precision": {
+    "rate": null,
+    "successes": 0,
+    "total": 0
+  },
+  "corruption_detection_recall": {
+    "rate": 0.0,
+    "successes": 0,
+    "total": 80
+  },
+  "counterfactual_pair_success": {
+    "rate": 0.0,
+    "successes": 0,
+    "total": 48
+  },
+  "evaluator_seconds": 0.001,
+  "false_modification": {
+    "rate": 0.0,
+    "successes": 0,
+    "total": 16
+  },
+  "hidden_database_matches_on_repairs": {
+    "rate": 0.0,
+    "successes": 0,
+    "total": 400
+  },
+  "overall_success": {
+    "rate": 0.0,
+    "successes": 0,
+    "total": 112
+  },
+  "repair_by_corruption": {
+    "aggregate": {
+      "rate": 0.0,
+      "successes": 0,
+      "total": 4
+    },
+    "cardinality": {
+      "rate": 0.0,
+      "successes": 0,
+      "total": 28
+    },
+    "dedup": {
+      "rate": 0.0,
+      "successes": 0,
+      "total": 16
+    },
+    "filter": {
+      "rate": 0.0,
+      "successes": 0,
+      "total": 16
+    },
+    "nulls": {
+      "rate": 0.0,
+      "successes": 0,
+      "total": 16
+    },
+    "units": {
+      "rate": 0.0,
+      "successes": 0,
+      "total": 16
+    }
+  },
+  "repair_execution_valid": {
+    "rate": null,
+    "successes": 0,
+    "total": 0
+  },
+  "repair_invariant_pass": {
+    "rate": null,
+    "successes": 0,
+    "total": 0
+  },
+  "repair_precision": {
+    "rate": null,
+    "successes": 0,
+    "total": 0
+  },
+  "semantic_repair_success": {
+    "rate": 0.0,
+    "successes": 0,
+    "total": 80
+  }
+}

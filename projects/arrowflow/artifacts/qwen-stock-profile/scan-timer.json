@@ -1,0 +1,33 @@
+{
+  "python": "3.12.15",
+  "source_sha256": "672f9785287c4f3cf65c55007d2e95c1276f8b47b90be4fb8ce8dc775db41fed",
+  "rows": 512,
+  "tokens_per_row": 900,
+  "columns": 2,
+  "runs": [
+    {
+      "profiled": false,
+      "seconds": 0.06045716600056039
+    },
+    {
+      "profiled": true,
+      "seconds": 3.0494960230025754
+    },
+    {
+      "profiled": true,
+      "seconds": 3.0901782369983266
+    },
+    {
+      "profiled": false,
+      "seconds": 0.055504146999737713
+    },
+    {
+      "profiled": false,
+      "seconds": 0.05342306900274707
+    },
+    {
+      "profiled": true,
+      "seconds": 3.0517244410002604
+    }
+  ]
+}

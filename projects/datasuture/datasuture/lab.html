@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DataSuture Lab</title>
+<style>
+  :root { color-scheme: light; --ink:#152723; --muted:#4d665d; --line:#cbdad1; --paper:#f3f6f0; --accent:#146d54; }
+  * { box-sizing:border-box; }
+  body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.5 system-ui,sans-serif; }
+  header { padding:2rem max(1rem,calc((100vw - 1140px)/2)); background:#183a32; color:#f9fcf5; }
+  header h1 { font-size:clamp(1.8rem,4vw,3.1rem); letter-spacing:-.045em; margin:0; }
+  header p { margin:.3rem 0 0; }
+  main { max-width:1140px; margin:auto; padding:1.25rem 1rem 3rem; }
+  section,article,details { border:1px solid var(--line); border-radius:.6rem; background:white; padding:1rem; min-width:0; }
+  h2,h3 { line-height:1.23; letter-spacing:-.025em; margin:.1rem 0 .65rem; }
+  p { margin:.45rem 0; }
+  .controls { display:flex; align-items:center; flex-wrap:wrap; gap:.6rem; margin:1rem 0; }
+  label { font-weight:700; }
+  select { font:inherit; border:1px solid var(--line); border-radius:.4rem; padding:.55rem; color:var(--ink); max-width:100%; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%, 330px),1fr)); gap:.8rem; margin:.8rem 0; }
+  .metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:.65rem; }
+  .metrics strong { font-size:1.6rem; color:var(--accent); display:block; }
+  .tag { display:inline-block; padding:.14rem .5rem; border-radius:.35rem; font-weight:700; color:#175340; background:#dfefe3; }
+  .tag.fail { color:#793819; background:#f7e7d9; }
+  pre { margin:.45rem 0 0; padding:.8rem; background:#f3f6f2; border-radius:.35rem; overflow:auto; max-height:24rem; white-space:pre-wrap; overflow-wrap:anywhere; font:13px/1.55 ui-monospace,monospace; }
+  .table-wrap { overflow:auto; margin:.3rem 0 .8rem; }
+  table { border-collapse:collapse; font-size:.86rem; width:100%; }
+  th,td { text-align:left; border-bottom:1px solid var(--line); padding:.35rem .5rem; white-space:nowrap; }
+  th { background:var(--paper); }
+  summary { cursor:pointer; color:var(--accent); font-weight:700; }
+  .muted { color:var(--muted); }
+  #migration { font-weight:650; }
+</style>
+<header><h1>DataSuture Lab</h1><p>Inspect recorded SQL repairs and their execution results.</p></header>
+<main>
+  <div id="metrics" class="metrics" aria-label="Recorded benchmark summary"></div>
+  <div class="controls"><label for="case">Development case</label><select id="case"></select></div>
+  <section aria-labelledby="contract-heading">
+    <h2 id="contract-heading">Migration and contract</h2>
+    <p id="migration"></p>
+    <p id="contract"></p>
+    <ul id="invariants"></ul>
+  </section>
+  <div class="grid">
+    <details><summary>Previous schema</summary><pre id="previous"></pre></details>
+    <details><summary>Current schema</summary><pre id="current"></pre></details>
+    <details><summary>Visible sample records</summary><pre id="sample"></pre></details>
+  </div>
+  <div class="grid">
+    <article><h2>Existing SQL</h2><pre id="existing"></pre></article>
+    <article><h2>Sample execution</h2><h3>Existing output</h3><div id="actual"></div><h3>Expected rows</h3><div id="expected"></div></article>
+  </div>
+  <div id="arms" class="grid" aria-live="polite"></div>
+</main>
+<script type="application/json" id="lab-data">[[PAYLOAD]]</script>
+<script>
+const data = JSON.parse(document.getElementById("lab-data").textContent);
+const byId = id => document.getElementById(id);
+const labels = {base: data.model, rewrite: "AST rewrite baseline", adapter: "Recorded Halo adapter"};
+const json = object => JSON.stringify(object, null, 2);
+function add(parent, name, text, cls) {
+  const element = document.createElement(name);
+  element.textContent = text;
+  if (cls) element.className = cls;
+  parent.append(element);
+  return element;
+}
+function table(parent, output) {
+  parent.replaceChildren();
+  if (output.error) { add(parent, "p", output.error); return; }
+  if (!output.rows.length) { add(parent, "p", "No output rows", "muted"); return; }
+  const wrap = add(parent, "div", "", "table-wrap");
+  const grid = add(wrap, "table", "");
+  const header = add(add(grid, "thead", ""), "tr", "");
+  for (const name of output.columns) add(header, "th", name).scope = "col";
+  const body = add(grid, "tbody", "");
+  for (const row of output.rows) {
+    const line = add(body, "tr", "");
+    for (const value of row) add(line, "td", value === null ? "NULL" : String(value));
+  }
+}
+for (const [arm, results] of Object.entries(data.metrics)) {
+  const card = add(byId("metrics"), "article", "");
+  const repair = results.semantic_repair_success;
+  add(card, "h2", labels[arm]);
+  add(card, "strong", repair.successes + " / " + repair.total);
+  add(card, "span", "Verified repairs on selected cases", "muted");
+}
+for (const key of Object.keys(data.cases)) {
+  const option = add(byId("case"), "option", key);
+  option.value = key;
+}
+function show() {
+  const c = data.cases[byId("case").value];
+  const p = c.problem;
+  byId("migration").textContent = p.migration;
+  byId("contract").textContent = p.business_contract;
+  byId("invariants").replaceChildren();
+  for (const rule of p.preserved_invariants) add(byId("invariants"), "li", rule);
+  for (const [id, value] of Object.entries({previous:p.previous_schema, current:p.current_schema, sample:p.sample_records})) {
+    byId(id).textContent = json(value);
+  }
+  table(byId("actual"), c.existing_output);
+  table(byId("expected"), {columns:p.columns, rows:c.expected_output});
+  byId("existing").textContent = p.existing_sql;
+  const arms = byId("arms");
+  arms.replaceChildren();
+  for (const arm of Object.keys(data.metrics)) {
+    const evidence = c[arm], verdict = evidence.verdict;
+    const article = add(arms, "article", "");
+    add(article, "h2", labels[arm]);
+    add(article, "p", verdict.success ? "Verified" : "Failed verification", verdict.success ? "tag" : "tag fail");
+    add(article, "p", "Expected action " + c.target_status + " · Proposed " + (verdict.proposed_status || "invalid JSON"));
+    if (verdict.proposed_status !== "needs_clarification") {
+      add(article, "p", verdict.hidden_matched + " / " + verdict.hidden_total + " hidden database matches" +
+          (c.target_status === "needs_clarification" ? " under the event-required interpretation" : ""));
+      add(article, "p", verdict.invariant_failures.length ? verdict.invariant_failures.join(", ") :
+          (verdict.execution_valid ? "Explicit invariant checks passed" : "No executable result"), "muted");
+    }
+    if (verdict.error) add(article, "p", verdict.error);
+    let response = evidence.response;
+    if (typeof response === "string") {
+      try { response = JSON.parse(response); } catch {}
+    }
+    add(article, "pre", response?.sql || response?.question || (typeof response === "string" ? response : json(response)));
+    if (evidence.sample_output) {
+      add(article, "h3", "Proposed sample output");
+      table(add(article, "div", ""), evidence.sample_output);
+    }
+  }
+}
+byId("case").addEventListener("change", show);
+show();
+</script>
+</html>

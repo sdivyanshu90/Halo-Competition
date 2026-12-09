@@ -1,0 +1,52 @@
+[
+  {
+    "id": "tariff-boundary",
+    "expected": "repair",
+    "success": true
+  },
+  {
+    "id": "tariff-future",
+    "expected": "repair",
+    "success": true
+  },
+  {
+    "id": "tariff-units",
+    "expected": "repair",
+    "success": false
+  },
+  {
+    "id": "tariff-clean",
+    "expected": "no_change",
+    "success": true
+  },
+  {
+    "id": "tariff-unclear",
+    "expected": "needs_clarification",
+    "success": true
+  },
+  {
+    "id": "returns-grain",
+    "expected": "repair",
+    "success": false
+  },
+  {
+    "id": "returns-eligibility",
+    "expected": "repair",
+    "success": true
+  },
+  {
+    "id": "returns-missing",
+    "expected": "repair",
+    "success": true
+  },
+  {
+    "id": "returns-clean",
+    "expected": "no_change",
+    "success": true
+  },
+  {
+    "id": "returns-unclear",
+    "expected": "needs_clarification",
+    "success": true
+  }
+]

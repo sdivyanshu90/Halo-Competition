@@ -1,0 +1,13 @@
+{
+  "currency": "USD",
+  "reported_at_utc": "2026-12-07T09:55Z",
+  "arrowflow": {
+    "app": "ap-M4mH12jS4jyFK1fJjZjPHP",
+    "reported_cost": "1.41792671",
+    "call": "fc-01M97XYDN9P7DKTVDWG5PQFNE3",
+    "local_collector_disconnected_utc": "2026-12-07T09:47:45.666007Z",
+    "collector_exit_status": 143,
+    "replacement_collector_exit_status": 0,
+    "remote_calls_launched": 1
+  }
+}

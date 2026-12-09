@@ -1,0 +1,7 @@
+{
+  "image": [
+    "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5"
+  ],
+  "returncode": 0,
+  "profile_sha256": "a946bc483f1361669794f96981bbf690a384c7f200d8818badd97caf75b28586"
+}

@@ -1,0 +1,40 @@
+{
+  "texts": [
+    "Hello, world.",
+    "Café and café",
+    "नमस्ते 🌏",
+    "<|endoftext|>"
+  ],
+  "expected": [
+    [
+      13225,
+      11,
+      2375,
+      13
+    ],
+    [
+      153216,
+      13430,
+      326,
+      30469
+    ],
+    [
+      998,
+      1637,
+      14681,
+      628,
+      130321,
+      237
+    ],
+    [
+      199999
+    ]
+  ],
+  "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "tokenizer_sha256": "0614fe83cadab421296e664e1f48f4261fa8fef6e03e63bb75c20f38e37d07d3",
+  "change": {
+    "row": 1,
+    "position": 2,
+    "id": 503
+  }
+}

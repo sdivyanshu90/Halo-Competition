@@ -1,0 +1,118 @@
+source /tmp/arrowflow-tree/halo/__init__.py Linux-6.12.115-140.210.amzn2023.x86_64-x86_64-with-glibc2.39 allowed CPUs 64
+steps: 0
+max_batch_probe: 0
+checks:
+- batch_digests
+script: scripts/before_training/prepare_dataset.py
+recipe: scripts/benchmarks/reference/configs/preparation-fineweb-edu.yaml
+config: scripts/benchmarks/reference/configs/preparation-fineweb-edu.yaml
+launcher: preparation
+nproc: 0
+dp: 0
+points: []
+env:
+  HALO_DATASET_NUM_PROC: '16'
+dataset:
+  id: HuggingFaceFW/fineweb-edu
+  config: sample-10BT
+  split: train
+  revision: 87f09149ef4734204d70ed1d046ddc9ca3f2b8f9
+  file: sample/10BT/000_00000.parquet
+  rows: 100000
+  text_sha256: 387c4828c71b4461d730216b73216f3bd748445a3dada02bd49e5a1d554933c5
+status: ready
+id: qwen3-4b-data-processing-cpu16
+category: data-processing
+method: data-processing
+unit: rows
+model:
+  id: Qwen/Qwen3-4B-Instruct-2507
+  revision: cdbee75f17c01a7cc42f958dc650907174af0554
+fits: 'CPU only. One run: 3,936 input rows/s, 25.4 s per bake, about 38 s per launch. 22,199 packed rows, 90,590,358 tokens.'
+notes: As gpt-oss-20b-data-processing-cpu16, with Qwen3's tokenizer.
+
+A full run at 3 repeats is 6 measured launches and 2 discarded warm-up launches, each a cold data-processing run over the whole sample on 16 pinned CPUs.
+[compare] scratch root /tmp/arrowflow-scratch (from --root)
+[compare] qwen3-4b-data-processing-cpu16: 6 measured launches and 2 discarded warm-up launches, each a cold data-processing run over the whole sample on 16 pinned CPUs. A launch an earlier run of the same base, head and kit finished is read back.
+/usr/local/lib/python3.12/dist-packages/fla/utils/hardware.py:62: UserWarning: Triton is not supported on current platform, roll back to CPU.
+  _cpu_device_warning()
+{
+ "repo": "HuggingFaceFW/fineweb-edu",
+ "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+ "file": "sample/10BT/000_00000.parquet",
+ "rows": 100000,
+ "columns": [
+  "id",
+  "text"
+ ],
+ "file_sha256": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+ "text_sha256": "387c4828c71b4461d730216b73216f3bd748445a3dada02bd49e5a1d554933c5"
+}
+
+Downloading bytes:           |  0.00B            [A
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s][AWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Reconstructing (incomplete total...):   0%|          |  0.00B /   727B            [A
+Reconstructing (incomplete total...):   2%|▏         |   727B / 33.5kB            [A
+Reconstructing (incomplete total...):   0%|          |   727B / 11.5MB            [A
+Reconstructing (incomplete total...):   0%|          | 33.5kB / 11.5MB            [A
+Reconstructing (incomplete total...):   0%|          | 42.9kB / 11.5MB            [A
+Reconstructing (incomplete total...):   0%|          | 43.2kB / 13.1MB            [A
+Reconstructing (incomplete total...):   0%|          | 43.2kB / 15.9MB            [AFetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 24.09it/s]
+
+Downloading bytes: ██████████| 7.89MB,   ???B/s  [A
+Download complete: ██████████| 7.89MB,   ???B/s  [A
+[compare] qwen3-4b-data-processing-cpu16 whole sample head in /tmp/arrowflow-results/sample/warm-up-head
+Reconstruction complete: 100%|██████████| 15.9MB / 15.9MB,   ???B/s               [ADownload complete: ██████████| 7.89MB,   ???B/s  
+Reconstruction complete: 100%|██████████| 15.9MB / 15.9MB,   ???B/s  
+[compare] qwen3-4b-data-processing-cpu16 whole sample base in /tmp/arrowflow-results/sample/warm-up-base
+[compare] qwen3-4b-data-processing-cpu16 whole sample base in /tmp/arrowflow-results/sample/base-1
+[compare] qwen3-4b-data-processing-cpu16 whole sample head in /tmp/arrowflow-results/sample/head-1
+[compare] qwen3-4b-data-processing-cpu16 whole sample head in /tmp/arrowflow-results/sample/head-2
+[compare] qwen3-4b-data-processing-cpu16 whole sample base in /tmp/arrowflow-results/sample/base-2
+[compare] qwen3-4b-data-processing-cpu16 whole sample base in /tmp/arrowflow-results/sample/base-3
+[compare] qwen3-4b-data-processing-cpu16 whole sample head in /tmp/arrowflow-results/sample/head-3
+qwen3-4b-data-processing-cpu16: base b33183caa566, head b33183caa566
+CPU only: 16 map workers on CPUs 0-15
+point                          base rows/s         head rows/s  speedup  checks
+whole sample                       2,310.5             2,300.4    1.000  inputs ok, batch_digests ok, cold_launches ok, whole_launch ok (within noise)
+gain (geometric mean over 1 of 1 points): 1.000 (+0.0%, 0 points outside noise)
+[compare] wrote /tmp/arrowflow-results/result.json
+qwen3-4b-data-processing-cpu16: base b33183caa566, head b33183caa566
+CPU only: 16 map workers on CPUs 0-15
+point                          base rows/s         head rows/s  speedup  checks
+whole sample                       2,310.5             2,300.4    1.000  inputs ok, batch_digests ok, cold_launches ok, whole_launch ok (within noise)
+gain (geometric mean over 1 of 1 points): 1.000 (+0.0%, 0 points outside noise)
+
+result:
+  metric: rows per second over the whole pinned text sample, on 16 pinned CPUs
+  unit: rows/s
+  repeats: 3
+  baseline: 2310.5
+  value: 2310.5
+  conditions: 'reference row qwen3-4b-data-processing-cpu16 (scripts/benchmarks/reference/rows.yaml), CPU only, 16 map workers
+    on CPUs 0-15, a cold run of the whole sample per launch, one discarded warm-up launch per side, 3 interleaved repeats
+    per side, base b33183caa566f75af85d7d9d71b53f28ac91bd47, gain 1.0000 (+0.00%): the geometric mean of the speedups of the
+    1 points both sides fit, a point within noise counted as 1.0 (whole sample). Not measured: none. Checks passed on every
+    repeat: inputs, batch_digests, cold_launches, whole_launch. Seconds from launch to exit, the median base/head and the
+    head''s warm-up launch: whole sample 61.3/61.3, 67.2. Seconds the head''s median saves in the clock and from launch to
+    exit: whole sample -0.2/0.0. The head''s warm-up launch in the clock over its measured median: whole sample 1.10. CPU
+    seconds in the clock per pinned CPU and second, the median base/head: whole sample 0.75/0.75 by process tree, 0.75/0.75
+    by cgroup.'
+  points:
+  - label: whole sample
+    baseline: 2310.5
+    value: 2300.4
+
+ARROWFLOW_SHA256 efdd6d205339c39f6d4a48dc31fb08467f436a163802fc6f821636d8859732af
+ARROWFLOW_RESULT 0 H4sIAJFUFWsC/61cy3IjOZK891eU6dxkAYHAa4572+Ocx8ZoeARU3OJDQ1Jd29vW/76OpChRSVIlVaoOLCozGYAD8XBHIvOv377c7bY/7v7x5e4/P2RjZpxnNR3S7GG3LbLfLzf3s/LwqN3d77hyLYdv29ovHl0znF2lx035Jrt+/mEnD2mXDsvtZjj3uFke+nG0tT+a2lZZ4chfv335crccbP4THfj6z2Mv/mv235v9YfdYDjOyyvef4Mfyx3LfLeLiUrOIt037onTypTC1aEMtzqqovPacmrKW73778ndvDyD2i4flZiO9rX/BnOo2df+g/mH6B/cP2z9c//D9I/SPOFx8/MnwGz38SA+/0sPPtP3ty797Uz/Sbr14fBjgPh7h57SXRdmu18dRyMboYEpK1rnmbWrBVl9j9Tpb0yikEnWuPMC++yapTvntaZB/zcQwU8u2HIatpdVehoPlW9rcy36x/5bIum5UTFaFmWJoRRfNMbXcuIQYXcuRmHwS1sKOY46GS+JoI9rxwVIO1p4m6gh3MF8X9XEH71r0YXxpHUg2bXnfG92X3fLhsP+aBZ63Trvv+687abLDn/L1eNn+65kvztpyIz8kz6Q+zv9M69UwSt+HYRkG6W2DabPdLEtazR/+fPrB8xDfGcNJOU0+KgBStZRSOTYbNBW2hbtPelO841BVIRNdCeyrVqGwtlKGwT56yqeYg7W/f/85pO0aYyPXAElLRpTFrCatG7FPyrQsnKlVVmJc0L6Jxd+G
+ARROWFLOW_RESULT 768 vYpGmg/wqFA0cdOVRoAmm3svoOOk38t6nXhGLs9Sz2kP29lqu0szeQjHiR/DTWK1Y2QPH1tyJDplNJ2dUIxkQ87VSwrCCnOBASYXFAWdKlujKRo9gjvZ3CS4ss5Sa0/eN/E6OFFtHDATEY5WtSURpXzOqSrkAsU1WEaIOnI2tyQmFO9jtTYg27YwwjvZ3CS829ZWiOzZ/Q7zfBOyys6Jy4qzGG2Lo0LinWIThFhMyRGVQ+nCDlWEizJSs7Y1h2b7JI5DdLK5SZB3gjpTb4O1GHFnTEpGR/Qy6Na0DhkZGW7IzeUEByxsSnMheEbhdEobYtQBK86M53eyuUlg97Jqs7rcH5ar1W3IOruUMCHNWTLBt0hVu1JhINaqJGSKWWsWhSzpVM6SpLDoqH1o1WceQZ5sbhrkdgBSujW5UcWGiotJyKKVsUYpoxOSbLGJCwXnLNiRD6xKS4g2OCs6mCt6XnS8mNyJ5j4B6Y05BQ3JIHkkIBDelaKQS1UN5DQ7lIxWE9hEzpxCA7fI0SrMl6B+1BhsjuOYnWxuGtL1W+kJ9TGitVDhPjVEZ1zJ6EW1qUhMWpDS2fsUs3htc9IGiacRaQuqkDA74wo01dwHoT4cZtv9fkYqz8oqQRY0UKWBdN1E7FNDPlSNc4rkfEYJdKahclTToke8kSuEMgGeYJOLTCUXqjVV31yMPEY82dyvI/45vygVHMCCqjnliwQdVWLfeqro1YFaK8ZZh2sSCS4DTe5VJESEnC+U8wjrZHO/jvUd
+ARROWFLOW_RESULT 1536 5IIsil5QjHSCsa+gQTYJKIJlXZyC+8WeXC0Iq9NBgk3ILB7xVYt4X+o4aieb+3Ww72MWpXcrEAhuENA320xMEopC8OEbiiBzM5Ra86gTVFIURcihqSHoTHX+YnInmpuAd3MO90b58Tl6VaRKjiKNxWZNCDvb0C+olsqaMB2BrKngvxGCxYA0OCaDZBQ4jeN2qrlfh/szFoW6X3WwobbIyC0UQkO4NTAfnYuQRUeZtWomge7ppqQQSB8qSbYRJNiNVd1Uc7+O9H0USpHH0EN8GfAdjxgKiLtiIxh9Cy77gv76EjO5mjENtur+p1feqk4Ax1lqsrkJeN/iTyiIwUGWcYNP6YovKXtFBVIMlcOkmmP2mCLx6FeFogklVyTQjAuh3+qYVUw1NxVmmJWbOi86xFWTWGJwBF8qrUB1SfWGTCSjC2RoCxXFvxhj2HBMthryJWvvw4XOm2puMtTrMJEVHFI/SE6wJUpwaBBSE+xURY3UEr1o+B5JRhrJCLAYvPVemWBCKm7suJPNTYP5kHaAqm/MKPuAELKmeaMY6kuBzVYm1L3qnbat5cjZuoyZSd5YnwMXTgrqjGK9IP+TzX0G1BtxCqLhe8l3CcUBAQZ+h1EGGUCtlwgmj05zYEyTJlsgRsDVQf/Ec6JceOy8k819BlSeyeEW3oZiVyU0m1VkFz1EZYRLVc8q+87vFFKlQapBiAXQ1tyTZLFdiDptLnjEZHOfgbfnphtwOfRFsmK9id0Dmwgp41mD2SSxri8nq4pk
+ARROWFLOW_RESULT 2304 qVSqRJGSYJZ0wOWgR7qOg3ayuc+Be3N2NfJ9CNb3BXADFkA656pN0DograA8tqYyN0EUJtZwUgiZ0KBMDVsbi71Yn5ho7lPg3oBaFKETpVLWVlyBoiyNEVK5JAKPJZsLZEjE0egTiJDSoaCfDnTWKDNePJ5sbgLUNzU7lLM4YxVYOpJlIl+DchG1QSwbHaG1Q6oRJcLWZgOHjDrpqVittBdWF1M61dzHcC4338H272m2Xm6Ww6QOGlbfPzzeoIfBd5qmQojaDm6FgPLQWH2dVyepGtwN/AclogKEKiWIKc6jUpqEiRvTw6nmfhHufp1Agp/xIiffkLGmJVA2ckTUOU00WjIXXWMhCK6+MEahxVxtgPomSJiEcxr9JfGYqrGMnWruY3DXIPu7tHpCy+9dJFcxNrICqd3Xbm3TDbSttYqS2cThm3WtdBWaBsbr0GuwXB+aSgaTNZ7iqeamYX6TMzalBO6Gga8Z7petRlcjqaQloe6jSjqTKbYWCVPhcD6I70eDdXBVGVfbqeY+CPVxj7lcLddr2c3MeKmi7etN9R4MKDwyI2oCFbIE/pNQ9bMLEJzG98xpIE0NZ1eNSQE9LSWnbG1O7MawJ5ubCLtP8W2G0Vf4otQKpgcmVEEQooC9puBB44OK/b6FIRLkVW2gVRF/iMDY+XCualyHJpv7BKxvzCwHhfFVIEEWMlq1muBqClLFNkbpROa0mIYCYqTgjg0Rp0POihv65+Uidieb+wS0PylIGWFmbRCq4POOE8LJ
+ARROWFLOW_RESULT 3072 W+MCMmcjjRpqCiX0DLw+Zpv7vXJkXS0FZFe3MGaQk819AuKb9JEa6KsGyTOmUb8rU51DynRQnqERKZsg2SBmfLGhaG0qsqo1vgUyoUanxtVoqrmJWH/I8v7bYbb/c1Pe8ukWxVMEmWXTF1nA7zQnMSZ7nZ1PlFAoFZQLO8vKtIBUW0tsziqxqKTjewSTzf0C6j2o8vfZ9kE276zB0dWCOIrKM8q+LhBxGnlHw8dA88GRUkiOUVua8q6gkmSiEqUxq9ZvVY4XM6aam4b5jGfdwCvkUP5blWqRYkB2wfMQgx6dQyIhoyvoHnQ4lYT0QwxaHPtZ0GVvnIzxTjb3MbwbWW8Pu+1mZuZ2tupOvek3R+pbM0wYbt03RHBWCD4TUxAbcrK2OHB5JBtfVIgu+RglMieHk53jl36X+UL5Tjb3KYjf59yCXjRnPJQ6yqQLJUawIQemG/tCd8oZ/cI1KDoISBCk6pQE8ObadAp1fJd+srlPgf4mzyQXTEbBKDnkCOXiCTqdQyylWY/EqlnDBSFsXNLK2UbNGnENZNiZThvGkz3V3Kchfjuq2SD6bGXDAY5WHTfpd2dTVNaowi7W6qnfcQZ3KtqYfrM9JMgfDY1AbryjarK5z4H95nIAe4vGtI6aIQOQck3fusYlBWKwqQgWgYaqyvBXAW0kjXoEoQMBqGrKF5CnmvsY5Dc3Sl5sQen3ppBUkTEzGRQUbYrXLpdUjSKEmhGJKlSH3vgMGmyoVq26N6ZoZKyNJ5v7GNTnzc6v
+ARROWFLOW_RESULT 3840 ctZtnmmS7veTbVNOc/ZOgSMo3cCWEiJLI7kqJ33JsUWrmTAVnCNiMIa++0KNWchkc7+ItgftbZC1BYs6Cdna92WC0Uqs3HrzOFZS5NbQzb51QlxBkIEKh6JyCArUP6WLvTZTzU0A+RPZwEmT7euGBuJU+RZjEsdCDaqUgkPeoFhBjGtLoqJAyLZOn1SfmJjzhVCaau5XkIafSl8P2V0zhJvHEBMcKlpXXRXD4ASu33dNJTRR1lHp+6JA/ZFdKass2ZkL6TvR3ASMb8iDmBAprEj67mjjsyOUPzSNGBJfUtMxgOsUjDOHvl8R/et3IytIH9mSxjM52dwElDeFn7eQn73EodZXfDEGQltBp1jnYysFZ5Ty0ZiSqRqpGuEWcKRhqkpr4xt+k839AkbUUGPzLJmf3MZFvjOo3p23Wa0SpqGI6Vshig4+9zvOoHely7WIKWBbIdVq31iNLAMwF0tyU839GtSYZ98Pb67BJZYGUurEKAM/crGA0+EDFI1T7RvSILqVNwquVZAnslHQ5p5SX05Neoxzsrn34exP/Vx7VAB0m0rfx4IqPZAtqC+VXb9TAbIi0fc7FGCqpd8kL0IaqtoGjZRZPHp+scdgqrn3ofm23R+uobGg0czsag09MDxIh+p3FlVCKbaOI2nQLqooZUpBeRmGYo5mWCAwUJZjZjPV3PvQ/M9jvQdBvfpoim/wCl1argQ9VJxGDoOrpCYO//u+YE2pb1qJ2sH/0eG+UptjVhU08uLRlKnm3gdolbKs
+ARROWFLOW_RESULT 4608 Vv0hoBteZ1tQyLkebAKxHKDyU4g29p1DCm0zeJQ2XjDefe+RttS3B/qA0K/ZqgtYk829F1Z/Su7GTBWPdgXsqN/xcq0hmpmKaceHgRTSLykOwVTrArUIIpWbaayadi6DPI/3EU419z5ID89fb84VOHsKrEW4E6NmwA2CWK29CZotmG5B2c1WWqromgVJ8hh0b1tu4E4SLoBNNPduYCdBdA0UxtMFZwLYPOgQdKYCDVAJqbYvs1XIFWMLQh8eAgGuVAQxLKaisERJSMUX948mmnsvqO0fskn4ejWVF1+hmZPqG+KpxL6h1BboS2ezYOxKhMNHTqC05JoYlJj+HFp2mI90eQthsrn3YdpJ2e7qjaCqsM3wgYIUjFFzOVSURxAb1wyYK6EvBIKA4UecIP6dx7VcDUNx2nix1jbZ3DshrRZrOeyWZX8NE1MD89aBsxONFFxSgG5yrUJnoRllLBJy8UlHDQGdibKhiHJT+sN1YANjcj/V3DsxbVer7ePhKiI4QYmm32DjFgJh8k3KrHKzCGWTAzIuQoBtX9upSQfiknXflxfAAhJfrHlPNfdeRD+uoqmKUR4FxCtZK95Y+LXLDIdhctYawhiDTaNAJvFcGVEeIpE4/CRWO14dmWzuA2iuLw1A3elMEOwcU9ZcAuoKugG57pFoDfRRcySWUsmCKsr9+WKMpPJOgaCNF7Ymm3vGc5A90PRnm7ebr/Kfx+UfafWUEo4Pi1+dHhRA+LoPDU6M8lhytimTISoZPh5btpb7
+ARROWFLOW_RESULT 5376 o05GVytSvTboKZIY8lUVuNCYEU01dx3Ow3Z3PVaqBueiWhtxzNSfBcZf4CAexhp78Zh425TPjFQFH9eu78BmQdDCd9Q4Viabu959FM/t1dwFMmwMgTtFlVW0BcwdZEpBkmiBm2ch/Nm0R9EofdULP0ixgSVj3MCdx7lrqrmL2FgslpvlYbG40vnN42r1qvl+4K3g+mVbx6F84+fTn7gf3UiZ/gD/NS94C0Epgw7n6o1uRsB8KIECWTheigqKqHjj8Q1uhys8mAJlJHKkcWvw0wu6O9Xcz7PKW2hAYnJVfWWliFDWiO+aEeFwtFZtp6DeO9bU9xxjzBSDCvnQh07DG+2YDk4219E8vVThO/p85T0Od/cPj4tNWsuLN9792O5WdbFf/t/5wT9kN+TS02sSOs3fy2E/6Ka5mh/z+93Dn2n39DYRYhxWp8OHb8e3dpi5pvlxZfHusP0uGzSzG6yoOZmTmcMubfZtu1s/nbNzWNOnF0T0tl/eO/HXcbr+93D2KgoTfOFAoXidkRw0/EGRdn0BU4OkQdlwQB5LKPxgppQrR7Fg2MjSfdXrGBh3bbmSM6N9Y1oWhUBwYN39eVCMN9S8g+wANUc+9/0uE/RhTX2PIpRioV63NUpxLu3UfWRFScPI9XeH3O0P8tD/UMMfImeJ4e5hu9wc9v3dHw8rOfT5OOwe5ezMenl8+8o/vvzr32eHO8VaVlkcp+J4Ct8Xx9NPrz85+u53+XN4j0bqTTw54FrS/nE39OT1iUGR96M/
+ARROWFLOW_RESULT 6144 vm1X8uXp3NHNhkbW6X8XOR3Kt1GPXjU5HLqw8vvN7jT4LjRLXsl6f7L7FCYLnNu/DMtTLF4eHa6FjutDSEaruTVOMRvXd4GfX/I8N727X74QpntuNAWwLNREGl4F8+WGCRyOYR4oGg/9BkFN/eh5b4/Sf7GHWNnU3orTc3N2viAa4XC73k01h5Na6xDX1sNtQzy/8H63fXy4vN6x0g796p900bC8ABtmor94Z/PweOh+sl88yO6pZ32QrgPvQXtIq0U3xH7uI5+OD115xoU8NDfGnk5e4nZzev7lGZZXBli50zV1ObxU6Oth/fB1yDBttf0x28n+cYU0ffSWrx3pbGCGT1n8HTCvT+QrmGb+gn7USeXmSDW3UZ5m9yZKGGCrP46SPohy5JdXUOq5e0HyupccI4ZA34Rp41y9CbMbMMZ/HKZ5gnkWR0N8P0eyUpgA1qiCSN3HtzCdLhlHMmjt3EXURqTjUzDdsIDDHodBdr1nQlSN238jjo9vLxrFpY0OcWQg05Q+v+x6FDtllSUfTdCgLhfNfiSKr4J+Ne88dxRvuDf1IObb7m3m9m337gZeUsS75r0D/XAQX53EURCz1zdgagQH2wlRDANR2Y/D/GgUv3bKKyhpjnl+I1e5N1DC836eq0h/HOWVIN5slyhK0Ef3y83g9Np4SE9Qdad8fwbiqXb9WB6+LTeL4fJX9Xz/AKI0vGFNP+WeOwRG+X7ip6dhfPkbtCPtX5GCF6b9dMUZIz2jfVA8SknfWmV0aa2Q
+ARROWFLOW_RESULT 6912 oCZXE3KtwceK0xbVQxICNrW+f7C4ZCilXIZ74U+71YZOD4PymYzy2TQ4+/cjV9bu+eDlG++Gf6dc/fTuu+EfPX8zz9/4+Zt9/vZs/It//haev8UXy2eNvLSiX5rRL+3ol4b6G/SGf/9+BlGX95BioMCrx/Vmf47jKVCWdf88Dp1A/2cBoXZ/+La/O9k6/v/3adJfKsNff5/H391AXBfHBn/iOK/o6Csj6OirRH0ysloe373HL7Vy7H1Prw08hjIy5/OwPxPyxVrqMm0ueAlA9XsUQzho7X8fWzxFe49zFOvRgJy9I/BaP5T6aUdecuurnih+syd+TqOeXLL818P/aqQH9fBk8Gygy2pbvi/26Q/0sv9uhuwSx2nv+ax6mY4NUsrpN2CFL2XkmKeGE6+Ov6+3vz19nCQSlHRdluf3Dd6nIQU+pbFnXfeiwPT58ZOwO2XEVz/qOmm7WQxUYbtZ/fncr7uWIGXry9+vOvn38ZWVq9V5sreg3y+v9HxVBsJA3e/OfDz89vf/A2lFgRtHVAAA

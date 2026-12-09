@@ -1,0 +1,11 @@
+tests/cpu/data/test_raw_text_batches.py:78:5: PLC0415 `import` should be at the top-level of a file
+   |
+76 | def test_literal_corpus_contract_and_corrupt_digest(tmp_path, monkeypatch):
+77 |     """Check IDs and EOS directly and prove that equal shape and token count do not imply integrity."""
+78 |     from scripts.benchmarks.reference.preparation import digest_rows
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ PLC0415
+79 |
+80 |     monkeypatch.setenv("HF_DATASETS_CACHE", str(tmp_path))
+   |
+
+Found 1 error.

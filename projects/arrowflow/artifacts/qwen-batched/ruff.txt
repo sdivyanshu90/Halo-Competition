@@ -1,0 +1,13 @@
+tests/cpu/data/test_raw_text_batches.py:21:15: C408 Unnecessary `dict()` call (rewrite as a literal)
+   |
+19 |     texts = [None, "", 123, "   ", "é", "a a a", "a a a a", "a " * 2000, "🚀"]
+20 |     texts.extend(" ".join(rng.choices(["a", "é", "猫"], k=rng.randrange(12))) for _ in range(97))
+21 |     options = dict(tokenizer=tokenizer, max_length=4, text_field="body", append_eos=append_eos, truncate=truncate)
+   |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ C408
+22 |     single = build_text_row_processor(**options)
+23 |     batch = build_text_batch_processor(**options)
+   |
+   = help: Rewrite as a literal
+
+Found 1 error.
+No fixes available (1 hidden fix can be enabled with the `--unsafe-fixes` option).
