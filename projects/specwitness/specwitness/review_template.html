@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SpecWitness comparison</title><style>
+body{font:16px/1.5 system-ui,sans-serif;margin:2rem auto;padding:0 1rem;max-width:70rem;color:#16232c;background:#f8faf9}select{max-width:100%;padding:.45rem}main{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr))}section{padding:1rem;background:white;border:1px solid #c8d6d0}pre{white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer}
+</style><h1>SpecWitness comparison</h1><label>Scored case ({{count}} total) <select id="case"></select></label><main></main>
+<script type="application/json" id="cases">{{cases}}</script><script>
+const cases=JSON.parse(document.querySelector('#cases').textContent);
+const select=document.querySelector('select'), main=document.querySelector('main');
+function element(tag,text){const node=document.createElement(tag);node.textContent=text;return node;}
+for(const [i,c] of cases.entries()){select.add(new Option(c.family+' · '+c.id,i));}
+function show(){
+  main.replaceChildren();
+  for(const [name,row] of Object.entries(cases[select.value].sides)){
+    const section=document.createElement('section');
+    section.append(element('h2',name),element('p',row.status==='malformed'?'Malformed prediction':row.correct?'Correct decision':'Incorrect decision'));
+    for(const a of row.assertions){
+      const detail=document.createElement('details');
+      detail.append(element('summary','Assertion · '+a.status),
+        element('pre',JSON.stringify({input:a.inputs,claimed:a.claimed_expected,reference:a.expected,observed:a.actual},null,2)));
+      section.append(detail);
+    }
+    main.append(section);
+  }
+}
+select.addEventListener('change',show);show();
+</script></html>

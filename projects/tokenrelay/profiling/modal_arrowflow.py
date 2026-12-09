@@ -14,6 +14,22 @@ BASE = "b33183caa566f75af85d7d9d71b53f28ac91bd47"
 HEAD = "6ae81330cbb14fa01eadfbff6078d4cd65b68520"
 ROW = "qwen3-4b-data-processing-cpu16"
 IMAGE = "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5"
+TRANSFER_ROWS = (
+    ROW,
+    "gpt-oss-20b-data-processing-cpu16",
+    "gemma4-26b-a4b-data-processing-cpu16",
+    "inkling2-small-data-processing-cpu16",
+    "muse-glimmer-30b-data-processing-cpu16",
+    "nemotron-3.5-lightning-data-processing-cpu16",
+    "mistral-small-4-data-processing-cpu16",
+)
+
+
+def check_row(row):
+    if row not in TRANSFER_ROWS:
+        raise ValueError(f"Unknown data-processing workload: {row}")
+
+
 app = modal.App("tokenrelay-arrowflow-replay", include_source=False)
 image = (
     modal.Image.from_registry(IMAGE)
@@ -31,11 +47,12 @@ image = (
     max_containers=1,
     timeout=1800,
 )
-def replay():
+def replay(row: str = ROW):
+    check_row(row)
     record = {
         "call": modal.current_function_call_id(),
         "image": IMAGE,
-        "row": ROW,
+        "row": row,
         "arms": {},
         "start": time.time(),
         "base": BASE,
@@ -73,7 +90,7 @@ def replay():
                 command = [
                     *kit,
                     "run",
-                    ROW,
+                    row,
                     "--base",
                     BASE,
                     "--repeats",
@@ -123,8 +140,9 @@ def replay():
 
 
 @app.local_entrypoint()
-def start(ticket: str):
+def start(ticket: str, row: str = ROW):
+    check_row(row)
     with Path(ticket).open("x") as stream:
-        call = replay.spawn()
+        call = replay.spawn(row)
         stream.write(call.object_id + "\n")
         print(f"Submitted {call.object_id}", flush=True)

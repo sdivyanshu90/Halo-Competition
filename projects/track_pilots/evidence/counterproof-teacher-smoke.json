@@ -1,0 +1,130 @@
+[
+  {
+    "id": "ef5cea67e0631984eb5d",
+    "provider": "nebius",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "answer": {
+      "status": "refuted",
+      "witness": {
+        "priority": true,
+        "units": 0
+      }
+    },
+    "valid": false,
+    "finish_reason": "stop",
+    "format": "json_object",
+    "world": 3,
+    "prompt_tokens": 100,
+    "completion_tokens": 18,
+    "provider_reported_cost_usd": null
+  },
+  {
+    "id": "c4824e5dc5d8b52e6154",
+    "provider": "nebius",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "answer": {
+      "status": "refuted",
+      "witness": {
+        "priority": true,
+        "units": 1
+      }
+    },
+    "valid": true,
+    "finish_reason": "stop",
+    "format": "json_object",
+    "world": 3,
+    "prompt_tokens": 100,
+    "completion_tokens": 18,
+    "provider_reported_cost_usd": null
+  },
+  {
+    "id": "ef5cea67e0631984eb5d",
+    "provider": "nebius",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "answer": null,
+    "valid": false,
+    "finish_reason": "length",
+    "format": "plain",
+    "world": 3,
+    "prompt_tokens": 94,
+    "completion_tokens": 256,
+    "provider_reported_cost_usd": null
+  },
+  {
+    "id": "c4824e5dc5d8b52e6154",
+    "provider": "nebius",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "answer": null,
+    "valid": false,
+    "finish_reason": "length",
+    "format": "plain",
+    "world": 3,
+    "prompt_tokens": 94,
+    "completion_tokens": 256,
+    "provider_reported_cost_usd": null
+  },
+  {
+    "id": "ef5cea67e0631984eb5d",
+    "provider": "openrouter",
+    "model": "google/gemma-3-27b-it",
+    "answer": {
+      "status": "refuted",
+      "witness": {
+        "priority": true,
+        "units": 0
+      }
+    },
+    "valid": false,
+    "finish_reason": "stop",
+    "format": "json_object",
+    "world": 3,
+    "prompt_tokens": 106,
+    "completion_tokens": 17,
+    "provider_reported_cost_usd": 1.57e-05
+  },
+  {
+    "id": "c4824e5dc5d8b52e6154",
+    "provider": "openrouter",
+    "model": "google/gemma-3-27b-it",
+    "answer": {
+      "status": "refuted",
+      "witness": {
+        "priority": true,
+        "units": 1
+      }
+    },
+    "valid": true,
+    "finish_reason": "stop",
+    "format": "json_object",
+    "world": 3,
+    "prompt_tokens": 106,
+    "completion_tokens": 17,
+    "provider_reported_cost_usd": 1.57e-05
+  },
+  {
+    "id": "ef5cea67e0631984eb5d",
+    "provider": "openrouter",
+    "model": "google/gemma-3-27b-it",
+    "answer": null,
+    "valid": false,
+    "finish_reason": "length",
+    "format": "plain",
+    "world": 3,
+    "prompt_tokens": 100,
+    "completion_tokens": 256,
+    "provider_reported_cost_usd": 8.68e-05
+  },
+  {
+    "id": "c4824e5dc5d8b52e6154",
+    "provider": "openrouter",
+    "model": "google/gemma-3-27b-it",
+    "answer": null,
+    "valid": false,
+    "finish_reason": "stop",
+    "format": "plain",
+    "world": 3,
+    "prompt_tokens": 100,
+    "completion_tokens": 217,
+    "provider_reported_cost_usd": 4.272e-05
+  }
+]
