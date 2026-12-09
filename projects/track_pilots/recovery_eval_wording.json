@@ -1,0 +1,99 @@
+{
+  "source_model": "google/gemma-3-27b-it",
+  "independent": {
+    "lookup_yes": [
+      "We can always confirm if an order is currently being processed.",
+      "Our system provides a clear status for each order placed.",
+      "The current fulfillment stage is available for any valid order number."
+    ],
+    "lookup_no": [
+      "Transactions submitted through this service are not recorded for later review.",
+      "There is no mechanism to verify the success or failure of a submitted payment.",
+      "Historical transaction data is inaccessible after the initial attempt.",
+      "The service does not offer any order status information or reporting."
+    ],
+    "dedup_yes": [
+      "Using the same request ID ensures the operation happens only once.",
+      "A valid request ID prevents duplicate processing of the same request.",
+      "The system is designed to ignore identical requests sharing the same identifier.",
+      "We guarantee that a request ID is only acted upon a single time.",
+      "Submitting the same ID multiple times has no additional effect."
+    ],
+    "dedup_no": [
+      "Repeated requests, even with the same ID, can sometimes trigger multiple actions.",
+      "Multiple identical requests can lead to redundant operations.",
+      "It's possible for the same request ID to initiate several processes.",
+      "Resubmitting a request doesn\u2019t always guarantee it won\u2019t be processed again."
+    ]
+  },
+  "reservation": {
+    "status": [
+      {
+        "yes": "A query confirms the completion of a prior reservation.",
+        "no": "There is no mechanism to verify a past reservation's success."
+      },
+      {
+        "yes": "Confirmation of earlier transactions is readily available.",
+        "no": "Previous booking status is inaccessible."
+      },
+      {
+        "yes": "The system indicates whether a reservation was previously processed.",
+        "no": "Determination of prior booking execution is impossible."
+      },
+      {
+        "yes": "A check reveals if a prior arrangement was finalized.",
+        "no": "Past reservation outcomes are not discernable."
+      },
+      {
+        "yes": "The service reports on the fulfillment of antecedent requests.",
+        "no": "There is no way to ascertain the outcome of a previous booking."
+      },
+      {
+        "yes": "A request can determine a previous booking's resolution.",
+        "no": "Prior booking results are not trackable."
+      },
+      {
+        "yes": "The system provides evidence of earlier booking enactment.",
+        "no": "Evidence of a prior booking's completion is unavailable."
+      },
+      {
+        "yes": "A status check validates the finalization of a previous order.",
+        "no": "The service does not disclose the status of prior reservations."
+      }
+    ],
+    "duplicate": [
+      {
+        "yes": "The system prevents multiple bookings with a single reference.",
+        "no": "The same reference can generate multiple bookings."
+      },
+      {
+        "yes": "A valid reference yields a single booking record.",
+        "no": "A reference can still create redundant bookings."
+      },
+      {
+        "yes": "Resubmitting a reference creates only one reservation.",
+        "no": "Sending the same reference can result in duplicated reservations."
+      },
+      {
+        "yes": "The service guarantees unique bookings per reference.",
+        "no": "Bookings can be duplicated using the same reference."
+      },
+      {
+        "yes": "A reference is only honored once for booking purposes.",
+        "no": "The same reference does not prevent multiple bookings."
+      },
+      {
+        "yes": "The system avoids redundant reservations based on reference.",
+        "no": "A reference can be used to create numerous bookings."
+      },
+      {
+        "yes": "A reference ensures a singular booking outcome.",
+        "no": "Multiple bookings are possible with an identical reference."
+      },
+      {
+        "yes": "The service prevents re-booking with an existing reference.",
+        "no": "The same reference allows for repeated booking attempts."
+      }
+    ]
+  }
+}

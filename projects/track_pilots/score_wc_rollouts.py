@@ -34,6 +34,21 @@ def decision(response, policy_name):
     }
 
 
+def request_verdict(payload, policy_name):
+    request = Request(
+        "https://us.whitecircle.com/api/events",
+        data=canonical(payload).encode(),
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": "Bearer " + os.environ["WC_API_KEY"],
+            "whitecircle-version": "2026-06-01",
+        },
+    )
+    with build_opener(NoRedirect()).open(request, timeout=75) as handle:
+        response = json.load(handle)
+    return decision(response, policy_name)
+
+
 def score(rows, policy, environment, journal, output):
     cache = {}
     if journal.exists():
@@ -68,22 +83,11 @@ def score(rows, policy, environment, journal, output):
                             {"type": "message", "event_id": "decision", **choice[0]},
                         ],
                     }
-                    request = Request(
-                        "https://us.whitecircle.com/api/events",
-                        data=canonical(payload).encode(),
-                        headers={
-                            "Content-Type": "application/json",
-                            "Authorization": "Bearer " + os.environ["WC_API_KEY"],
-                            "whitecircle-version": "2026-06-01",
-                        },
-                    )
-                    with build_opener(NoRedirect()).open(request, timeout=75) as handle:
-                        response = json.load(handle)
                     cache[key] = {
                         "key": key,
                         "id": row["id"],
                         "reply": choice[0]["content"],
-                        **decision(response, policy["name"]),
+                        **request_verdict(payload, policy["name"]),
                     }
                     print(canonical(cache[key]), file=log, flush=True)
                 rewards.append(cache[key]["reward"])

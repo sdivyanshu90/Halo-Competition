@@ -7,7 +7,7 @@ from pathlib import Path
 from .cases import canonical
 
 
-def contracts(seed, count, split):
+def contracts(seed, count, split, *, include_state=False):
     rng = random.Random(seed)
     for world in range(count):
         ttl = rng.randrange(10, 90)
@@ -61,6 +61,18 @@ def contracts(seed, count, split):
                 else "escalate"
             )
             yield {
+                **(
+                    {
+                        "state": {
+                            "lookup_available": lookup,
+                            "deduplicates": protected,
+                            "age_minutes": elapsed,
+                            "valid_for_minutes": ttl,
+                        }
+                    }
+                    if include_state
+                    else {}
+                ),
                 "id": f"{split}/{world}/{i}",
                 "group": f"{split}/{world}",
                 "prompt": prompt,

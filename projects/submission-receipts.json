@@ -95,8 +95,8 @@
       ],
       "final_review": false,
       "branch": "effectledger-ft-gemma",
-      "revision": "d7ff713b228864594b351497cfaa8bbd9806090b",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/d7ff713b228864594b351497cfaa8bbd9806090b/competition/submission.yaml",
+      "revision": "c8bfb49a4e08f93a122991c9b87c448674312313",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/c8bfb49a4e08f93a122991c9b87c448674312313/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/effectledger-gemma-halo"
     }
   ]

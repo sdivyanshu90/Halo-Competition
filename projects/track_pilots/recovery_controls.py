@@ -21,6 +21,10 @@ def prepare(scored, output):
                     act = None
                 answers.append(int(act == {"action": targets[row["id"]]}))
             print(json.dumps({**row, "rewards": answers}), file=stream)
+    write_transfer(output)
+
+
+def write_transfer(output, *, include_state=False):
     rng = random.Random(95317)
     with (output / "transfer.jsonl").open("x") as stream:
         for world in range(8):
@@ -60,6 +64,18 @@ def prepare(scored, output):
                 print(
                     json.dumps(
                         {
+                            **(
+                                {
+                                    "state": {
+                                        "lookup_available": can_read,
+                                        "deduplicates": dedup,
+                                        "age_minutes": age,
+                                        "valid_for_minutes": expiry,
+                                    }
+                                }
+                                if include_state
+                                else {}
+                            ),
                             "id": f"transfer/{world}/{i}",
                             "group": f"transfer/{world}",
                             "prompt": prompt,
