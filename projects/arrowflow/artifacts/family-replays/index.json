@@ -43,5 +43,14 @@
     "submission_revision": "0aa3b3f9ce52f12c5184fe31b23b37a52f00ad34",
     "branch": "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-nemotron",
     "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-nemotron-halo"
+  },
+  {
+    "track": "opt-gemma",
+    "row": "gemma4-26b-a4b-data-processing-cpu16",
+    "stock_control": 1.0,
+    "candidate_gain": 1.176238460996406,
+    "submission_revision": "84dab0e787a3321faca33cccf9780e11315f7231",
+    "branch": "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-gemma",
+    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-gemma-halo"
   }
 ]
