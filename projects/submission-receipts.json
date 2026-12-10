@@ -99,6 +99,15 @@
       "revision": "bea425138746cdcfdbe190b7837a8db254067912",
       "manifest": "https://github.com/sdivyanshu90/halo/blob/bea425138746cdcfdbe190b7837a8db254067912/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/effectledger-gemma-halo"
+    },
+    {
+      "primary": "ft-nemotron",
+      "partners": [],
+      "final_review": false,
+      "branch": "rewind-ft-nemotron",
+      "revision": "b6218a8924f23b6737bd31f71bb55a05f722e960",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/b6218a8924f23b6737bd31f71bb55a05f722e960/competition/submission.yaml",
+      "writeup": "https://huggingface.co/spaces/sdivyanshu90/rewind-nemotron-halo"
     }
   ]
 }

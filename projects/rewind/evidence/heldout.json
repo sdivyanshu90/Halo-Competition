@@ -1,0 +1,5438 @@
+{
+  "test": {
+    "base": {
+      "correct": 64,
+      "total": 128,
+      "paired_correct": 0,
+      "groups": 64,
+      "distinct_prompts": 13,
+      "predictions": [
+        {
+          "group": 4000,
+          "known": 41,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4000,
+          "known": 42,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4001,
+          "known": 23,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4001,
+          "known": 24,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4002,
+          "known": 43,
+          "expected": "D",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4002,
+          "known": 47,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4003,
+          "known": 30,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4003,
+          "known": 31,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4004,
+          "known": 37,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4004,
+          "known": 38,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4005,
+          "known": 30,
+          "expected": "D",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4005,
+          "known": 34,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4006,
+          "known": 29,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4006,
+          "known": 30,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4007,
+          "known": 32,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4007,
+          "known": 33,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4008,
+          "known": 23,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4008,
+          "known": 27,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4009,
+          "known": 16,
+          "expected": "A",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4009,
+          "known": 17,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4010,
+          "known": 31,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4010,
+          "known": 32,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4011,
+          "known": 41,
+          "expected": "B",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4011,
+          "known": 45,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4012,
+          "known": 34,
+          "expected": "B",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4012,
+          "known": 35,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4013,
+          "known": 17,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4013,
+          "known": 18,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4014,
+          "known": 41,
+          "expected": "B",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4014,
+          "known": 45,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4015,
+          "known": 44,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4015,
+          "known": 45,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4016,
+          "known": 35,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4016,
+          "known": 36,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4017,
+          "known": 39,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4017,
+          "known": 43,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4018,
+          "known": 19,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4018,
+          "known": 20,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4019,
+          "known": 43,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4019,
+          "known": 44,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4020,
+          "known": 29,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4020,
+          "known": 33,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4021,
+          "known": 37,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4021,
+          "known": 38,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4022,
+          "known": 21,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4022,
+          "known": 22,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4023,
+          "known": 44,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4023,
+          "known": 48,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4024,
+          "known": 17,
+          "expected": "A",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4024,
+          "known": 18,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4025,
+          "known": 34,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4025,
+          "known": 35,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4026,
+          "known": 40,
+          "expected": "B",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4026,
+          "known": 44,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4027,
+          "known": 24,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4027,
+          "known": 25,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4028,
+          "known": 45,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4028,
+          "known": 46,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4029,
+          "known": 48,
+          "expected": "C",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4029,
+          "known": 52,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4030,
+          "known": 19,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4030,
+          "known": 20,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4031,
+          "known": 44,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4031,
+          "known": 45,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4032,
+          "known": 24,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4032,
+          "known": 28,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4033,
+          "known": 37,
+          "expected": "D",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4033,
+          "known": 38,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4034,
+          "known": 17,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4034,
+          "known": 18,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4035,
+          "known": 25,
+          "expected": "D",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4035,
+          "known": 29,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4036,
+          "known": 18,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4036,
+          "known": 19,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4037,
+          "known": 44,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4037,
+          "known": 45,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4038,
+          "known": 38,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4038,
+          "known": 42,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4039,
+          "known": 38,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4039,
+          "known": 39,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4040,
+          "known": 36,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4040,
+          "known": 37,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4041,
+          "known": 36,
+          "expected": "A",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4041,
+          "known": 40,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4042,
+          "known": 17,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4042,
+          "known": 18,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4043,
+          "known": 47,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4043,
+          "known": 48,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4044,
+          "known": 44,
+          "expected": "C",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4044,
+          "known": 48,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4045,
+          "known": 17,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4045,
+          "known": 18,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4046,
+          "known": 26,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4046,
+          "known": 27,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4047,
+          "known": 24,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4047,
+          "known": 28,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4048,
+          "known": 45,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4048,
+          "known": 46,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4049,
+          "known": 44,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4049,
+          "known": 45,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4050,
+          "known": 47,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4050,
+          "known": 51,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4051,
+          "known": 17,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4051,
+          "known": 18,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4052,
+          "known": 29,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4052,
+          "known": 30,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4053,
+          "known": 43,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4053,
+          "known": 47,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4054,
+          "known": 24,
+          "expected": "C",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4054,
+          "known": 25,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4055,
+          "known": 17,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4055,
+          "known": 18,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4056,
+          "known": 30,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4056,
+          "known": 34,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4057,
+          "known": 42,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4057,
+          "known": 43,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4058,
+          "known": 47,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4058,
+          "known": 48,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4059,
+          "known": 22,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4059,
+          "known": 26,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4060,
+          "known": 46,
+          "expected": "D",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4060,
+          "known": 47,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4061,
+          "known": 23,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4061,
+          "known": 24,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4062,
+          "known": 21,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4062,
+          "known": 25,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4063,
+          "known": 41,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4063,
+          "known": 42,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        }
+      ]
+    },
+    "adapter": {
+      "correct": 128,
+      "total": 128,
+      "paired_correct": 64,
+      "groups": 64,
+      "distinct_prompts": 13,
+      "predictions": [
+        {
+          "group": 4000,
+          "known": 41,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4000,
+          "known": 42,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4001,
+          "known": 23,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4001,
+          "known": 24,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4002,
+          "known": 43,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4002,
+          "known": 47,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4003,
+          "known": 30,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4003,
+          "known": 31,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4004,
+          "known": 37,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4004,
+          "known": 38,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4005,
+          "known": 30,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4005,
+          "known": 34,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4006,
+          "known": 29,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4006,
+          "known": 30,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4007,
+          "known": 32,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4007,
+          "known": 33,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4008,
+          "known": 23,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4008,
+          "known": 27,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4009,
+          "known": 16,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4009,
+          "known": 17,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4010,
+          "known": 31,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4010,
+          "known": 32,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4011,
+          "known": 41,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4011,
+          "known": 45,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4012,
+          "known": 34,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4012,
+          "known": 35,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4013,
+          "known": 17,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4013,
+          "known": 18,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4014,
+          "known": 41,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4014,
+          "known": 45,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4015,
+          "known": 44,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4015,
+          "known": 45,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4016,
+          "known": 35,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4016,
+          "known": 36,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4017,
+          "known": 39,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4017,
+          "known": 43,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4018,
+          "known": 19,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4018,
+          "known": 20,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4019,
+          "known": 43,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4019,
+          "known": 44,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4020,
+          "known": 29,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4020,
+          "known": 33,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4021,
+          "known": 37,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4021,
+          "known": 38,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4022,
+          "known": 21,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4022,
+          "known": 22,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4023,
+          "known": 44,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4023,
+          "known": 48,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4024,
+          "known": 17,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4024,
+          "known": 18,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4025,
+          "known": 34,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4025,
+          "known": 35,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4026,
+          "known": 40,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4026,
+          "known": 44,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4027,
+          "known": 24,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4027,
+          "known": 25,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4028,
+          "known": 45,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4028,
+          "known": 46,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4029,
+          "known": 48,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4029,
+          "known": 52,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4030,
+          "known": 19,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4030,
+          "known": 20,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4031,
+          "known": 44,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4031,
+          "known": 45,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4032,
+          "known": 24,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4032,
+          "known": 28,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4033,
+          "known": 37,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4033,
+          "known": 38,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4034,
+          "known": 17,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4034,
+          "known": 18,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4035,
+          "known": 25,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4035,
+          "known": 29,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4036,
+          "known": 18,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4036,
+          "known": 19,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4037,
+          "known": 44,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4037,
+          "known": 45,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4038,
+          "known": 38,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4038,
+          "known": 42,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4039,
+          "known": 38,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4039,
+          "known": 39,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4040,
+          "known": 36,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4040,
+          "known": 37,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4041,
+          "known": 36,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4041,
+          "known": 40,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4042,
+          "known": 17,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4042,
+          "known": 18,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4043,
+          "known": 47,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4043,
+          "known": 48,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4044,
+          "known": 44,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4044,
+          "known": 48,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4045,
+          "known": 17,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4045,
+          "known": 18,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4046,
+          "known": 26,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4046,
+          "known": 27,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4047,
+          "known": 24,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4047,
+          "known": 28,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4048,
+          "known": 45,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4048,
+          "known": 46,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4049,
+          "known": 44,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4049,
+          "known": 45,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4050,
+          "known": 47,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4050,
+          "known": 51,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4051,
+          "known": 17,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4051,
+          "known": 18,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4052,
+          "known": 29,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4052,
+          "known": 30,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4053,
+          "known": 43,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4053,
+          "known": 47,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4054,
+          "known": 24,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4054,
+          "known": 25,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4055,
+          "known": 17,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4055,
+          "known": 18,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4056,
+          "known": 30,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4056,
+          "known": 34,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4057,
+          "known": 42,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4057,
+          "known": 43,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4058,
+          "known": 47,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4058,
+          "known": 48,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4059,
+          "known": 22,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4059,
+          "known": 26,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4060,
+          "known": 46,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4060,
+          "known": 47,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 4061,
+          "known": 23,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4061,
+          "known": 24,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4062,
+          "known": 21,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 4062,
+          "known": 25,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 4063,
+          "known": 41,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 4063,
+          "known": 42,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        }
+      ]
+    }
+  },
+  "test_2": {
+    "base": {
+      "correct": 64,
+      "total": 128,
+      "paired_correct": 0,
+      "groups": 64,
+      "distinct_prompts": 13,
+      "predictions": [
+        {
+          "group": 6000,
+          "known": 32,
+          "expected": "C",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6000,
+          "known": 33,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6001,
+          "known": 26,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6001,
+          "known": 27,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6002,
+          "known": 23,
+          "expected": "D",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6002,
+          "known": 27,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6003,
+          "known": 33,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6003,
+          "known": 34,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6004,
+          "known": 31,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6004,
+          "known": 32,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6005,
+          "known": 35,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6005,
+          "known": 39,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6006,
+          "known": 15,
+          "expected": "B",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6006,
+          "known": 16,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6007,
+          "known": 33,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6007,
+          "known": 34,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6008,
+          "known": 47,
+          "expected": "B",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6008,
+          "known": 51,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6009,
+          "known": 27,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6009,
+          "known": 28,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6010,
+          "known": 28,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6010,
+          "known": 29,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6011,
+          "known": 30,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6011,
+          "known": 34,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6012,
+          "known": 30,
+          "expected": "D",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6012,
+          "known": 31,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6013,
+          "known": 26,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6013,
+          "known": 27,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6014,
+          "known": 16,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6014,
+          "known": 20,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6015,
+          "known": 24,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6015,
+          "known": 25,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6016,
+          "known": 25,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6016,
+          "known": 26,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6017,
+          "known": 37,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6017,
+          "known": 41,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6018,
+          "known": 39,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6018,
+          "known": 40,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6019,
+          "known": 38,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6019,
+          "known": 39,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6020,
+          "known": 26,
+          "expected": "D",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6020,
+          "known": 30,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6021,
+          "known": 33,
+          "expected": "B",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6021,
+          "known": 34,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6022,
+          "known": 40,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6022,
+          "known": 41,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6023,
+          "known": 34,
+          "expected": "D",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6023,
+          "known": 38,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6024,
+          "known": 24,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6024,
+          "known": 25,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6025,
+          "known": 16,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6025,
+          "known": 17,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6026,
+          "known": 17,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6026,
+          "known": 21,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6027,
+          "known": 16,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6027,
+          "known": 17,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6028,
+          "known": 31,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6028,
+          "known": 32,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6029,
+          "known": 20,
+          "expected": "D",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6029,
+          "known": 24,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6030,
+          "known": 37,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6030,
+          "known": 38,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6031,
+          "known": 41,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6031,
+          "known": 42,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6032,
+          "known": 36,
+          "expected": "B",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6032,
+          "known": 40,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6033,
+          "known": 34,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6033,
+          "known": 35,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6034,
+          "known": 28,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6034,
+          "known": 29,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6035,
+          "known": 43,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6035,
+          "known": 47,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6036,
+          "known": 17,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6036,
+          "known": 18,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6037,
+          "known": 44,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6037,
+          "known": 45,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6038,
+          "known": 48,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6038,
+          "known": 52,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6039,
+          "known": 31,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6039,
+          "known": 32,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6040,
+          "known": 26,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6040,
+          "known": 27,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6041,
+          "known": 43,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6041,
+          "known": 47,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6042,
+          "known": 15,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6042,
+          "known": 16,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6043,
+          "known": 16,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6043,
+          "known": 17,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6044,
+          "known": 18,
+          "expected": "B",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6044,
+          "known": 22,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6045,
+          "known": 44,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6045,
+          "known": 45,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6046,
+          "known": 37,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6046,
+          "known": 38,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6047,
+          "known": 18,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6047,
+          "known": 22,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6048,
+          "known": 21,
+          "expected": "D",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6048,
+          "known": 22,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6049,
+          "known": 47,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6049,
+          "known": 48,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6050,
+          "known": 41,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6050,
+          "known": 45,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6051,
+          "known": 20,
+          "expected": "B",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6051,
+          "known": 21,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6052,
+          "known": 47,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6052,
+          "known": 48,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6053,
+          "known": 48,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6053,
+          "known": 52,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6054,
+          "known": 22,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6054,
+          "known": 23,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6055,
+          "known": 28,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6055,
+          "known": 29,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6056,
+          "known": 44,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6056,
+          "known": 48,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6057,
+          "known": 38,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6057,
+          "known": 39,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6058,
+          "known": 25,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6058,
+          "known": 26,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6059,
+          "known": 21,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6059,
+          "known": 25,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6060,
+          "known": 26,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6060,
+          "known": 27,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6061,
+          "known": 36,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6061,
+          "known": 37,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6062,
+          "known": 30,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6062,
+          "known": 34,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6063,
+          "known": 39,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6063,
+          "known": 40,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        }
+      ]
+    },
+    "adapter": {
+      "correct": 128,
+      "total": 128,
+      "paired_correct": 64,
+      "groups": 64,
+      "distinct_prompts": 13,
+      "predictions": [
+        {
+          "group": 6000,
+          "known": 32,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6000,
+          "known": 33,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6001,
+          "known": 26,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6001,
+          "known": 27,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6002,
+          "known": 23,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6002,
+          "known": 27,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6003,
+          "known": 33,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6003,
+          "known": 34,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6004,
+          "known": 31,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6004,
+          "known": 32,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6005,
+          "known": 35,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6005,
+          "known": 39,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6006,
+          "known": 15,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6006,
+          "known": 16,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6007,
+          "known": 33,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6007,
+          "known": 34,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6008,
+          "known": 47,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6008,
+          "known": 51,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6009,
+          "known": 27,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6009,
+          "known": 28,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6010,
+          "known": 28,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6010,
+          "known": 29,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6011,
+          "known": 30,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6011,
+          "known": 34,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6012,
+          "known": 30,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6012,
+          "known": 31,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6013,
+          "known": 26,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6013,
+          "known": 27,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6014,
+          "known": 16,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6014,
+          "known": 20,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6015,
+          "known": 24,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6015,
+          "known": 25,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6016,
+          "known": 25,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6016,
+          "known": 26,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6017,
+          "known": 37,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6017,
+          "known": 41,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6018,
+          "known": 39,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6018,
+          "known": 40,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6019,
+          "known": 38,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6019,
+          "known": 39,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6020,
+          "known": 26,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6020,
+          "known": 30,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6021,
+          "known": 33,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6021,
+          "known": 34,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6022,
+          "known": 40,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6022,
+          "known": 41,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6023,
+          "known": 34,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6023,
+          "known": 38,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6024,
+          "known": 24,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6024,
+          "known": 25,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6025,
+          "known": 16,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6025,
+          "known": 17,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6026,
+          "known": 17,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6026,
+          "known": 21,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6027,
+          "known": 16,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6027,
+          "known": 17,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6028,
+          "known": 31,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6028,
+          "known": 32,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6029,
+          "known": 20,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6029,
+          "known": 24,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6030,
+          "known": 37,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6030,
+          "known": 38,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6031,
+          "known": 41,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6031,
+          "known": 42,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6032,
+          "known": 36,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6032,
+          "known": 40,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6033,
+          "known": 34,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6033,
+          "known": 35,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6034,
+          "known": 28,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6034,
+          "known": 29,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6035,
+          "known": 43,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6035,
+          "known": 47,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6036,
+          "known": 17,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6036,
+          "known": 18,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6037,
+          "known": 44,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6037,
+          "known": 45,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6038,
+          "known": 48,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6038,
+          "known": 52,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6039,
+          "known": 31,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6039,
+          "known": 32,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6040,
+          "known": 26,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6040,
+          "known": 27,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6041,
+          "known": 43,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6041,
+          "known": 47,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6042,
+          "known": 15,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6042,
+          "known": 16,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6043,
+          "known": 16,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6043,
+          "known": 17,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6044,
+          "known": 18,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6044,
+          "known": 22,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6045,
+          "known": 44,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6045,
+          "known": 45,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6046,
+          "known": 37,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6046,
+          "known": 38,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6047,
+          "known": 18,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6047,
+          "known": 22,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6048,
+          "known": 21,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6048,
+          "known": 22,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6049,
+          "known": 47,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6049,
+          "known": 48,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6050,
+          "known": 41,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6050,
+          "known": 45,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6051,
+          "known": 20,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6051,
+          "known": 21,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6052,
+          "known": 47,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6052,
+          "known": 48,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6053,
+          "known": 48,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6053,
+          "known": 52,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6054,
+          "known": 22,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6054,
+          "known": 23,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6055,
+          "known": 28,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6055,
+          "known": 29,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6056,
+          "known": 44,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6056,
+          "known": 48,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6057,
+          "known": 38,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6057,
+          "known": 39,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6058,
+          "known": 25,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6058,
+          "known": 26,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 6059,
+          "known": 21,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6059,
+          "known": 25,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6060,
+          "known": 26,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 6060,
+          "known": 27,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6061,
+          "known": 36,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6061,
+          "known": 37,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6062,
+          "known": 30,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 6062,
+          "known": 34,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6063,
+          "known": 39,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 6063,
+          "known": 40,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        }
+      ]
+    }
+  },
+  "test_3": {
+    "base": {
+      "correct": 64,
+      "total": 128,
+      "paired_correct": 0,
+      "groups": 64,
+      "distinct_prompts": 12,
+      "predictions": [
+        {
+          "group": 8000,
+          "known": 37,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8000,
+          "known": 38,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8001,
+          "known": 34,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8001,
+          "known": 35,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8002,
+          "known": 30,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8002,
+          "known": 34,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8003,
+          "known": 46,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8003,
+          "known": 47,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8004,
+          "known": 47,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8004,
+          "known": 48,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8005,
+          "known": 39,
+          "expected": "C",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8005,
+          "known": 43,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8006,
+          "known": 45,
+          "expected": "D",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8006,
+          "known": 46,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8007,
+          "known": 20,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8007,
+          "known": 21,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8008,
+          "known": 25,
+          "expected": "A",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8008,
+          "known": 29,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8009,
+          "known": 29,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8009,
+          "known": 30,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8010,
+          "known": 21,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8010,
+          "known": 22,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8011,
+          "known": 24,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8011,
+          "known": 28,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8012,
+          "known": 47,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8012,
+          "known": 48,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8013,
+          "known": 38,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8013,
+          "known": 39,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8014,
+          "known": 47,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8014,
+          "known": 51,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8015,
+          "known": 47,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8015,
+          "known": 48,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8016,
+          "known": 23,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8016,
+          "known": 24,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8017,
+          "known": 16,
+          "expected": "B",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8017,
+          "known": 20,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8018,
+          "known": 40,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8018,
+          "known": 41,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8019,
+          "known": 39,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8019,
+          "known": 40,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8020,
+          "known": 32,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8020,
+          "known": 36,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8021,
+          "known": 42,
+          "expected": "C",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8021,
+          "known": 43,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8022,
+          "known": 37,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8022,
+          "known": 38,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8023,
+          "known": 25,
+          "expected": "D",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8023,
+          "known": 29,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8024,
+          "known": 37,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8024,
+          "known": 38,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8025,
+          "known": 45,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8025,
+          "known": 46,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8026,
+          "known": 31,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8026,
+          "known": 35,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8027,
+          "known": 45,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8027,
+          "known": 46,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8028,
+          "known": 22,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8028,
+          "known": 23,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8029,
+          "known": 19,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8029,
+          "known": 23,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8030,
+          "known": 20,
+          "expected": "D",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8030,
+          "known": 21,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8031,
+          "known": 38,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8031,
+          "known": 39,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8032,
+          "known": 17,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8032,
+          "known": 21,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8033,
+          "known": 15,
+          "expected": "D",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8033,
+          "known": 16,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8034,
+          "known": 45,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8034,
+          "known": 46,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8035,
+          "known": 20,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8035,
+          "known": 24,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8036,
+          "known": 28,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8036,
+          "known": 29,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8037,
+          "known": 27,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8037,
+          "known": 28,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8038,
+          "known": 40,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8038,
+          "known": 44,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8039,
+          "known": 24,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8039,
+          "known": 25,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8040,
+          "known": 45,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8040,
+          "known": 46,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8041,
+          "known": 30,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8041,
+          "known": 34,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8042,
+          "known": 41,
+          "expected": "D",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8042,
+          "known": 42,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8043,
+          "known": 39,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8043,
+          "known": 40,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8044,
+          "known": 29,
+          "expected": "D",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8044,
+          "known": 33,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8045,
+          "known": 17,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8045,
+          "known": 18,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8046,
+          "known": 34,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8046,
+          "known": 35,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8047,
+          "known": 38,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8047,
+          "known": 42,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8048,
+          "known": 41,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8048,
+          "known": 42,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8049,
+          "known": 21,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8049,
+          "known": 22,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8050,
+          "known": 23,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8050,
+          "known": 27,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8051,
+          "known": 44,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8051,
+          "known": 45,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8052,
+          "known": 20,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8052,
+          "known": 21,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8053,
+          "known": 44,
+          "expected": "B",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8053,
+          "known": 48,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8054,
+          "known": 26,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8054,
+          "known": 27,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8055,
+          "known": 30,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8055,
+          "known": 31,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8056,
+          "known": 27,
+          "expected": "D",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8056,
+          "known": 31,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8057,
+          "known": 21,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8057,
+          "known": 22,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8058,
+          "known": 22,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8058,
+          "known": 23,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8059,
+          "known": 21,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8059,
+          "known": 25,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8060,
+          "known": 34,
+          "expected": "A",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8060,
+          "known": 35,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8061,
+          "known": 17,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8061,
+          "known": 18,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8062,
+          "known": 23,
+          "expected": "B",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8062,
+          "known": 27,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8063,
+          "known": 36,
+          "expected": "D",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8063,
+          "known": 37,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        }
+      ]
+    },
+    "adapter": {
+      "correct": 128,
+      "total": 128,
+      "paired_correct": 64,
+      "groups": 64,
+      "distinct_prompts": 12,
+      "predictions": [
+        {
+          "group": 8000,
+          "known": 37,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8000,
+          "known": 38,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8001,
+          "known": 34,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8001,
+          "known": 35,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8002,
+          "known": 30,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8002,
+          "known": 34,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8003,
+          "known": 46,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8003,
+          "known": 47,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8004,
+          "known": 47,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8004,
+          "known": 48,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8005,
+          "known": 39,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8005,
+          "known": 43,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8006,
+          "known": 45,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8006,
+          "known": 46,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8007,
+          "known": 20,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8007,
+          "known": 21,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8008,
+          "known": 25,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8008,
+          "known": 29,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8009,
+          "known": 29,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8009,
+          "known": 30,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8010,
+          "known": 21,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8010,
+          "known": 22,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8011,
+          "known": 24,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8011,
+          "known": 28,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8012,
+          "known": 47,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8012,
+          "known": 48,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8013,
+          "known": 38,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8013,
+          "known": 39,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8014,
+          "known": 47,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8014,
+          "known": 51,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8015,
+          "known": 47,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8015,
+          "known": 48,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8016,
+          "known": 23,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8016,
+          "known": 24,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8017,
+          "known": 16,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8017,
+          "known": 20,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8018,
+          "known": 40,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8018,
+          "known": 41,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8019,
+          "known": 39,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8019,
+          "known": 40,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8020,
+          "known": 32,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8020,
+          "known": 36,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8021,
+          "known": 42,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8021,
+          "known": 43,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8022,
+          "known": 37,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8022,
+          "known": 38,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8023,
+          "known": 25,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8023,
+          "known": 29,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8024,
+          "known": 37,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8024,
+          "known": 38,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8025,
+          "known": 45,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8025,
+          "known": 46,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8026,
+          "known": 31,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8026,
+          "known": 35,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8027,
+          "known": 45,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8027,
+          "known": 46,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8028,
+          "known": 22,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8028,
+          "known": 23,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8029,
+          "known": 19,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8029,
+          "known": 23,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8030,
+          "known": 20,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8030,
+          "known": 21,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8031,
+          "known": 38,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8031,
+          "known": 39,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8032,
+          "known": 17,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8032,
+          "known": 21,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8033,
+          "known": 15,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8033,
+          "known": 16,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8034,
+          "known": 45,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8034,
+          "known": 46,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8035,
+          "known": 20,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8035,
+          "known": 24,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8036,
+          "known": 28,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8036,
+          "known": 29,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8037,
+          "known": 27,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8037,
+          "known": 28,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8038,
+          "known": 40,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8038,
+          "known": 44,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8039,
+          "known": 24,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8039,
+          "known": 25,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8040,
+          "known": 45,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8040,
+          "known": 46,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8041,
+          "known": 30,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8041,
+          "known": 34,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8042,
+          "known": 41,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8042,
+          "known": 42,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8043,
+          "known": 39,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8043,
+          "known": 40,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8044,
+          "known": 29,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8044,
+          "known": 33,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8045,
+          "known": 17,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8045,
+          "known": 18,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8046,
+          "known": 34,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8046,
+          "known": 35,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8047,
+          "known": 38,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8047,
+          "known": 42,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8048,
+          "known": 41,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8048,
+          "known": 42,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8049,
+          "known": 21,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8049,
+          "known": 22,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8050,
+          "known": 23,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8050,
+          "known": 27,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8051,
+          "known": 44,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8051,
+          "known": 45,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8052,
+          "known": 20,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8052,
+          "known": 21,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8053,
+          "known": 44,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8053,
+          "known": 48,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8054,
+          "known": 26,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8054,
+          "known": 27,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8055,
+          "known": 30,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8055,
+          "known": 31,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8056,
+          "known": 27,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8056,
+          "known": 31,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8057,
+          "known": 21,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8057,
+          "known": 22,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8058,
+          "known": 22,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8058,
+          "known": 23,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8059,
+          "known": 21,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8059,
+          "known": 25,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8060,
+          "known": 34,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8060,
+          "known": 35,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8061,
+          "known": 17,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8061,
+          "known": 18,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "group": 8062,
+          "known": 23,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "group": 8062,
+          "known": 27,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "group": 8063,
+          "known": 36,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "group": 8063,
+          "known": 37,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        }
+      ]
+    }
+  }
+}

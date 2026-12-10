@@ -1,0 +1,597 @@
+{
+  "dev": {
+    "base": {
+      "correct": 12,
+      "total": 48,
+      "both_queries_correct": 0,
+      "groups": 24,
+      "predictions": [
+        {
+          "group": 2000,
+          "known": 18,
+          "expected": "A",
+          "predicted": "A"
+        },
+        {
+          "group": 2000,
+          "known": 19,
+          "expected": "B",
+          "predicted": "A"
+        },
+        {
+          "group": 2001,
+          "known": 16,
+          "expected": "N",
+          "predicted": "A"
+        },
+        {
+          "group": 2001,
+          "known": 17,
+          "expected": "D",
+          "predicted": "A"
+        },
+        {
+          "group": 2002,
+          "known": 48,
+          "expected": "D",
+          "predicted": "A"
+        },
+        {
+          "group": 2002,
+          "known": 52,
+          "expected": "C",
+          "predicted": "A"
+        },
+        {
+          "group": 2003,
+          "known": 29,
+          "expected": "D",
+          "predicted": "A"
+        },
+        {
+          "group": 2003,
+          "known": 30,
+          "expected": "B",
+          "predicted": "A"
+        },
+        {
+          "group": 2004,
+          "known": 15,
+          "expected": "N",
+          "predicted": "A"
+        },
+        {
+          "group": 2004,
+          "known": 16,
+          "expected": "C",
+          "predicted": "A"
+        },
+        {
+          "group": 2005,
+          "known": 16,
+          "expected": "A",
+          "predicted": "A"
+        },
+        {
+          "group": 2005,
+          "known": 20,
+          "expected": "D",
+          "predicted": "A"
+        },
+        {
+          "group": 2006,
+          "known": 40,
+          "expected": "B",
+          "predicted": "A"
+        },
+        {
+          "group": 2006,
+          "known": 41,
+          "expected": "D",
+          "predicted": "A"
+        },
+        {
+          "group": 2007,
+          "known": 19,
+          "expected": "N",
+          "predicted": "A"
+        },
+        {
+          "group": 2007,
+          "known": 20,
+          "expected": "C",
+          "predicted": "A"
+        },
+        {
+          "group": 2008,
+          "known": 40,
+          "expected": "A",
+          "predicted": "A"
+        },
+        {
+          "group": 2008,
+          "known": 44,
+          "expected": "C",
+          "predicted": "A"
+        },
+        {
+          "group": 2009,
+          "known": 25,
+          "expected": "A",
+          "predicted": "A"
+        },
+        {
+          "group": 2009,
+          "known": 26,
+          "expected": "C",
+          "predicted": "A"
+        },
+        {
+          "group": 2010,
+          "known": 46,
+          "expected": "N",
+          "predicted": "A"
+        },
+        {
+          "group": 2010,
+          "known": 47,
+          "expected": "A",
+          "predicted": "A"
+        },
+        {
+          "group": 2011,
+          "known": 31,
+          "expected": "C",
+          "predicted": "A"
+        },
+        {
+          "group": 2011,
+          "known": 35,
+          "expected": "B",
+          "predicted": "A"
+        },
+        {
+          "group": 2012,
+          "known": 45,
+          "expected": "C",
+          "predicted": "A"
+        },
+        {
+          "group": 2012,
+          "known": 46,
+          "expected": "B",
+          "predicted": "A"
+        },
+        {
+          "group": 2013,
+          "known": 18,
+          "expected": "N",
+          "predicted": "A"
+        },
+        {
+          "group": 2013,
+          "known": 19,
+          "expected": "A",
+          "predicted": "A"
+        },
+        {
+          "group": 2014,
+          "known": 41,
+          "expected": "A",
+          "predicted": "A"
+        },
+        {
+          "group": 2014,
+          "known": 45,
+          "expected": "D",
+          "predicted": "A"
+        },
+        {
+          "group": 2015,
+          "known": 17,
+          "expected": "A",
+          "predicted": "A"
+        },
+        {
+          "group": 2015,
+          "known": 18,
+          "expected": "D",
+          "predicted": "A"
+        },
+        {
+          "group": 2016,
+          "known": 31,
+          "expected": "N",
+          "predicted": "A"
+        },
+        {
+          "group": 2016,
+          "known": 32,
+          "expected": "D",
+          "predicted": "A"
+        },
+        {
+          "group": 2017,
+          "known": 44,
+          "expected": "B",
+          "predicted": "A"
+        },
+        {
+          "group": 2017,
+          "known": 48,
+          "expected": "D",
+          "predicted": "A"
+        },
+        {
+          "group": 2018,
+          "known": 23,
+          "expected": "A",
+          "predicted": "A"
+        },
+        {
+          "group": 2018,
+          "known": 24,
+          "expected": "C",
+          "predicted": "A"
+        },
+        {
+          "group": 2019,
+          "known": 30,
+          "expected": "N",
+          "predicted": "A"
+        },
+        {
+          "group": 2019,
+          "known": 31,
+          "expected": "B",
+          "predicted": "A"
+        },
+        {
+          "group": 2020,
+          "known": 27,
+          "expected": "A",
+          "predicted": "A"
+        },
+        {
+          "group": 2020,
+          "known": 31,
+          "expected": "C",
+          "predicted": "A"
+        },
+        {
+          "group": 2021,
+          "known": 32,
+          "expected": "A",
+          "predicted": "A"
+        },
+        {
+          "group": 2021,
+          "known": 33,
+          "expected": "D",
+          "predicted": "A"
+        },
+        {
+          "group": 2022,
+          "known": 33,
+          "expected": "N",
+          "predicted": "A"
+        },
+        {
+          "group": 2022,
+          "known": 34,
+          "expected": "B",
+          "predicted": "A"
+        },
+        {
+          "group": 2023,
+          "known": 44,
+          "expected": "B",
+          "predicted": "A"
+        },
+        {
+          "group": 2023,
+          "known": 48,
+          "expected": "A",
+          "predicted": "A"
+        }
+      ]
+    },
+    "data_sha256": "61f36e64a348636cb71c6f9c1946055ea10c345df7d184f2f307c478b66a0e7c",
+    "adapter": {
+      "correct": 9,
+      "total": 48,
+      "both_queries_correct": 0,
+      "groups": 24,
+      "predictions": [
+        {
+          "group": 2000,
+          "known": 18,
+          "expected": "A",
+          "predicted": "C"
+        },
+        {
+          "group": 2000,
+          "known": 19,
+          "expected": "B",
+          "predicted": "C"
+        },
+        {
+          "group": 2001,
+          "known": 16,
+          "expected": "N",
+          "predicted": "C"
+        },
+        {
+          "group": 2001,
+          "known": 17,
+          "expected": "D",
+          "predicted": "C"
+        },
+        {
+          "group": 2002,
+          "known": 48,
+          "expected": "D",
+          "predicted": "B"
+        },
+        {
+          "group": 2002,
+          "known": 52,
+          "expected": "C",
+          "predicted": "C"
+        },
+        {
+          "group": 2003,
+          "known": 29,
+          "expected": "D",
+          "predicted": "C"
+        },
+        {
+          "group": 2003,
+          "known": 30,
+          "expected": "B",
+          "predicted": "C"
+        },
+        {
+          "group": 2004,
+          "known": 15,
+          "expected": "N",
+          "predicted": "C"
+        },
+        {
+          "group": 2004,
+          "known": 16,
+          "expected": "C",
+          "predicted": "C"
+        },
+        {
+          "group": 2005,
+          "known": 16,
+          "expected": "A",
+          "predicted": "C"
+        },
+        {
+          "group": 2005,
+          "known": 20,
+          "expected": "D",
+          "predicted": "C"
+        },
+        {
+          "group": 2006,
+          "known": 40,
+          "expected": "B",
+          "predicted": "C"
+        },
+        {
+          "group": 2006,
+          "known": 41,
+          "expected": "D",
+          "predicted": "C"
+        },
+        {
+          "group": 2007,
+          "known": 19,
+          "expected": "N",
+          "predicted": "C"
+        },
+        {
+          "group": 2007,
+          "known": 20,
+          "expected": "C",
+          "predicted": "C"
+        },
+        {
+          "group": 2008,
+          "known": 40,
+          "expected": "A",
+          "predicted": "C"
+        },
+        {
+          "group": 2008,
+          "known": 44,
+          "expected": "C",
+          "predicted": "C"
+        },
+        {
+          "group": 2009,
+          "known": 25,
+          "expected": "A",
+          "predicted": "C"
+        },
+        {
+          "group": 2009,
+          "known": 26,
+          "expected": "C",
+          "predicted": "C"
+        },
+        {
+          "group": 2010,
+          "known": 46,
+          "expected": "N",
+          "predicted": "C"
+        },
+        {
+          "group": 2010,
+          "known": 47,
+          "expected": "A",
+          "predicted": "C"
+        },
+        {
+          "group": 2011,
+          "known": 31,
+          "expected": "C",
+          "predicted": "C"
+        },
+        {
+          "group": 2011,
+          "known": 35,
+          "expected": "B",
+          "predicted": "C"
+        },
+        {
+          "group": 2012,
+          "known": 45,
+          "expected": "C",
+          "predicted": "C"
+        },
+        {
+          "group": 2012,
+          "known": 46,
+          "expected": "B",
+          "predicted": "C"
+        },
+        {
+          "group": 2013,
+          "known": 18,
+          "expected": "N",
+          "predicted": "C"
+        },
+        {
+          "group": 2013,
+          "known": 19,
+          "expected": "A",
+          "predicted": "C"
+        },
+        {
+          "group": 2014,
+          "known": 41,
+          "expected": "A",
+          "predicted": "C"
+        },
+        {
+          "group": 2014,
+          "known": 45,
+          "expected": "D",
+          "predicted": "B"
+        },
+        {
+          "group": 2015,
+          "known": 17,
+          "expected": "A",
+          "predicted": "C"
+        },
+        {
+          "group": 2015,
+          "known": 18,
+          "expected": "D",
+          "predicted": "C"
+        },
+        {
+          "group": 2016,
+          "known": 31,
+          "expected": "N",
+          "predicted": "C"
+        },
+        {
+          "group": 2016,
+          "known": 32,
+          "expected": "D",
+          "predicted": "C"
+        },
+        {
+          "group": 2017,
+          "known": 44,
+          "expected": "B",
+          "predicted": "C"
+        },
+        {
+          "group": 2017,
+          "known": 48,
+          "expected": "D",
+          "predicted": "C"
+        },
+        {
+          "group": 2018,
+          "known": 23,
+          "expected": "A",
+          "predicted": "C"
+        },
+        {
+          "group": 2018,
+          "known": 24,
+          "expected": "C",
+          "predicted": "C"
+        },
+        {
+          "group": 2019,
+          "known": 30,
+          "expected": "N",
+          "predicted": "C"
+        },
+        {
+          "group": 2019,
+          "known": 31,
+          "expected": "B",
+          "predicted": "C"
+        },
+        {
+          "group": 2020,
+          "known": 27,
+          "expected": "A",
+          "predicted": "C"
+        },
+        {
+          "group": 2020,
+          "known": 31,
+          "expected": "C",
+          "predicted": "C"
+        },
+        {
+          "group": 2021,
+          "known": 32,
+          "expected": "A",
+          "predicted": "C"
+        },
+        {
+          "group": 2021,
+          "known": 33,
+          "expected": "D",
+          "predicted": "C"
+        },
+        {
+          "group": 2022,
+          "known": 33,
+          "expected": "N",
+          "predicted": "C"
+        },
+        {
+          "group": 2022,
+          "known": 34,
+          "expected": "B",
+          "predicted": "C"
+        },
+        {
+          "group": 2023,
+          "known": 44,
+          "expected": "B",
+          "predicted": "C"
+        },
+        {
+          "group": 2023,
+          "known": 48,
+          "expected": "A",
+          "predicted": "C"
+        }
+      ]
+    }
+  }
+}

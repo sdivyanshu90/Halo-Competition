@@ -1,0 +1,9 @@
+{
+  "job": "https://huggingface.co/jobs/sdivyanshu90/6b1a0bf627757469b9713346",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 620.73.04 elapsed 19.68",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "local_device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "identical_per_query_outputs": true,
+  "adapter_revision": "cf49dcf937bb42519b3cf0855619c29eca08b920",
+  "dataset_revision": "188f68d6f1a567dc1bc680616a9e7636ea1cc922"
+}
