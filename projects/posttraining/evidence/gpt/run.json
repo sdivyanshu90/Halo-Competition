@@ -1,0 +1,10 @@
+{
+  "training_job": "https://huggingface.co/jobs/sdivyanshu90/6b1a1089521aa6716e05d0fd",
+  "replay_job": "https://huggingface.co/jobs/sdivyanshu90/6b1a1113521aa6716e05d24c",
+  "gpu": "NVIDIA H200, 595.112.13",
+  "identical_predictions": true,
+  "model": "openai/gpt-oss-20b",
+  "model_revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "adapter_revision": "267819b74d229a4dbc3aa15a0330eb2aee4d454a",
+  "dataset_revision": "cbde8bbc5e49f892d104b7b4ed3d21445b25e031"
+}

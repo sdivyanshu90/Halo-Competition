@@ -108,6 +108,33 @@
       "revision": "b6218a8924f23b6737bd31f71bb55a05f722e960",
       "manifest": "https://github.com/sdivyanshu90/halo/blob/b6218a8924f23b6737bd31f71bb55a05f722e960/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/rewind-nemotron-halo"
+    },
+    {
+      "primary": "ft-inkling",
+      "partners": [],
+      "final_review": false,
+      "branch": "looptutor-inkling",
+      "revision": "3b7d45cc3899afcbbed9b4cb057aef3d1fe2805a",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/3b7d45cc3899afcbbed9b4cb057aef3d1fe2805a/competition/submission.yaml",
+      "writeup": "https://huggingface.co/spaces/sdivyanshu90/looptutor-inkling-halo"
+    },
+    {
+      "primary": "ft-gpt-oss",
+      "partners": [],
+      "final_review": false,
+      "branch": "counterproof-gpt-oss",
+      "revision": "3cee1fb4755de8197c9df77317d44458077c3eb1",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/3cee1fb4755de8197c9df77317d44458077c3eb1/competition/submission.yaml",
+      "writeup": "https://huggingface.co/spaces/sdivyanshu90/counterproof-gpt-oss-halo"
+    },
+    {
+      "primary": "ft-meta",
+      "partners": [],
+      "final_review": false,
+      "branch": "visualdelta-muse",
+      "revision": "7107ff69c9a0361ae6bc5a4740d69b8d4171ecbe",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/7107ff69c9a0361ae6bc5a4740d69b8d4171ecbe/competition/submission.yaml",
+      "writeup": "https://huggingface.co/spaces/sdivyanshu90/visualdelta-muse-halo"
     }
   ]
 }

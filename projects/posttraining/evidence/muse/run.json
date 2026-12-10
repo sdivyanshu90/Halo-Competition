@@ -1,0 +1,10 @@
+{
+  "training_job": "https://huggingface.co/jobs/sdivyanshu90/6b1a1088521aa6716e05d0fa",
+  "replay_job": "https://huggingface.co/jobs/sdivyanshu90/6b1a1170521aa6716e05d30f",
+  "gpu": "NVIDIA H200, 580.196.07",
+  "identical_predictions": true,
+  "model": "meta-models/Muse-Glimmer-30B",
+  "model_revision": "1297fd7dfeac4598948a5d15886968435c81c2b7",
+  "adapter_revision": "1d81dc87102ae843dbca24af6b235013eb84dcb2",
+  "dataset_revision": "a11bcf33a0cae0c9f2ae2bdbca83281a3cd9e499"
+}

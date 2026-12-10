@@ -1,0 +1,16 @@
+{
+  "job": "https://huggingface.co/jobs/sdivyanshu90/6b1a1173521aa6716e05d316",
+  "cases": 96,
+  "base": {
+    "correct_for_swapped_images": 59,
+    "agree_with_original_answer": 39,
+    "mixed_state_queries": 48,
+    "follow_image_on_mixed_state_queries": 34
+  },
+  "adapter": {
+    "correct_for_swapped_images": 96,
+    "agree_with_original_answer": 48,
+    "mixed_state_queries": 48,
+    "follow_image_on_mixed_state_queries": 48
+  }
+}

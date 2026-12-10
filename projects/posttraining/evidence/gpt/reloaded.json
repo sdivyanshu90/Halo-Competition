@@ -1,0 +1,1354 @@
+{
+  "base": [
+    {
+      "id": "5236aa6a7490",
+      "seed": 10711,
+      "group": 0,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "f6ba747d3526",
+      "seed": 10711,
+      "group": 0,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "ad971c520363",
+      "seed": 10711,
+      "group": 1,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "f2c7a5b21e98",
+      "seed": 10711,
+      "group": 1,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "c472bf3bd434",
+      "seed": 10711,
+      "group": 2,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "1ce1a757fa65",
+      "seed": 10711,
+      "group": 2,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "326829eb69f3",
+      "seed": 10711,
+      "group": 3,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "43313c559271",
+      "seed": 10711,
+      "group": 3,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "49874d911f79",
+      "seed": 10711,
+      "group": 4,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "5009e2a19990",
+      "seed": 10711,
+      "group": 4,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "ddacc62477af",
+      "seed": 10711,
+      "group": 5,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "7028b764931f",
+      "seed": 10711,
+      "group": 5,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "cc8ac2ab3cb2",
+      "seed": 10711,
+      "group": 6,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "0a7113939996",
+      "seed": 10711,
+      "group": 6,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "2532f85ff72f",
+      "seed": 10711,
+      "group": 7,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "fed6e058c6c4",
+      "seed": 10711,
+      "group": 7,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "32db2b49414e",
+      "seed": 10711,
+      "group": 8,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "e270ff750f50",
+      "seed": 10711,
+      "group": 8,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "42e548ef24c1",
+      "seed": 10711,
+      "group": 9,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "a3e04333a0ee",
+      "seed": 10711,
+      "group": 9,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "7e43d65b28b1",
+      "seed": 10711,
+      "group": 10,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "abec473e4fd5",
+      "seed": 10711,
+      "group": 10,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "55550fe28130",
+      "seed": 10711,
+      "group": 11,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "550a209e6000",
+      "seed": 10711,
+      "group": 11,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "485dc940847d",
+      "seed": 10711,
+      "group": 12,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "bfc03240f8ed",
+      "seed": 10711,
+      "group": 12,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "0ca8dc80119d",
+      "seed": 10711,
+      "group": 13,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "63ce067e0eab",
+      "seed": 10711,
+      "group": 13,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "c220a16e58fb",
+      "seed": 10711,
+      "group": 14,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "2863a772862e",
+      "seed": 10711,
+      "group": 14,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "a0b1a37a6e75",
+      "seed": 10711,
+      "group": 15,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "6430b91b1633",
+      "seed": 10711,
+      "group": 15,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "2fdadd672098",
+      "seed": 20717,
+      "group": 0,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "4565fbee5a1d",
+      "seed": 20717,
+      "group": 0,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "e28d856040e3",
+      "seed": 20717,
+      "group": 1,
+      "expected": "N",
+      "predicted": "Y"
+    },
+    {
+      "id": "381037231b16",
+      "seed": 20717,
+      "group": 1,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "967c0bfd7685",
+      "seed": 20717,
+      "group": 2,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "2bf7567345f4",
+      "seed": 20717,
+      "group": 2,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "cca08d4b3c19",
+      "seed": 20717,
+      "group": 3,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "ffd5139f161d",
+      "seed": 20717,
+      "group": 3,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "b7ed39ceaf6e",
+      "seed": 20717,
+      "group": 4,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "eff76e6f766a",
+      "seed": 20717,
+      "group": 4,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "75c25e772637",
+      "seed": 20717,
+      "group": 5,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "db1574cec537",
+      "seed": 20717,
+      "group": 5,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "2bfb01ebc150",
+      "seed": 20717,
+      "group": 6,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "a04d94809ed2",
+      "seed": 20717,
+      "group": 6,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "ab9f28efd3fc",
+      "seed": 20717,
+      "group": 7,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "15d79294acae",
+      "seed": 20717,
+      "group": 7,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "152010db3b81",
+      "seed": 20717,
+      "group": 8,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "a730b82d1563",
+      "seed": 20717,
+      "group": 8,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "2b39af0412c4",
+      "seed": 20717,
+      "group": 9,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "53292b933b95",
+      "seed": 20717,
+      "group": 9,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "5473cd9479eb",
+      "seed": 20717,
+      "group": 10,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "146e81f07d53",
+      "seed": 20717,
+      "group": 10,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "354548953831",
+      "seed": 20717,
+      "group": 11,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "4ba80c0d6603",
+      "seed": 20717,
+      "group": 11,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "b09f21592daf",
+      "seed": 20717,
+      "group": 12,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "66598b67ff97",
+      "seed": 20717,
+      "group": 12,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "30b69d9c2eac",
+      "seed": 20717,
+      "group": 13,
+      "expected": "N",
+      "predicted": "Y"
+    },
+    {
+      "id": "2b321dff9721",
+      "seed": 20717,
+      "group": 13,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "44c33c0f6105",
+      "seed": 20717,
+      "group": 14,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "df6687c9dc80",
+      "seed": 20717,
+      "group": 14,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "8ac8ffc2c3f7",
+      "seed": 20717,
+      "group": 15,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "014e91e18f4d",
+      "seed": 20717,
+      "group": 15,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "ab382f3578b3",
+      "seed": 30727,
+      "group": 0,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "7b8b0406ab92",
+      "seed": 30727,
+      "group": 0,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "841175c0643c",
+      "seed": 30727,
+      "group": 1,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "69c976ce1a95",
+      "seed": 30727,
+      "group": 1,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "2c656493af0d",
+      "seed": 30727,
+      "group": 2,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "93c75674d6c8",
+      "seed": 30727,
+      "group": 2,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "1846a88eb27c",
+      "seed": 30727,
+      "group": 3,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "591fd2dff5d8",
+      "seed": 30727,
+      "group": 3,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "51f908488d8f",
+      "seed": 30727,
+      "group": 4,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "0802d40f0465",
+      "seed": 30727,
+      "group": 4,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "e56d9388e483",
+      "seed": 30727,
+      "group": 5,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "fcea94c95510",
+      "seed": 30727,
+      "group": 5,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "42f309dedce6",
+      "seed": 30727,
+      "group": 6,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "0bf1ba402134",
+      "seed": 30727,
+      "group": 6,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "2c5b9ce3777f",
+      "seed": 30727,
+      "group": 7,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "597282bdb16c",
+      "seed": 30727,
+      "group": 7,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "fc5374ab32f3",
+      "seed": 30727,
+      "group": 8,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "ef9126617923",
+      "seed": 30727,
+      "group": 8,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "f005960134cd",
+      "seed": 30727,
+      "group": 9,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "014a869a3eed",
+      "seed": 30727,
+      "group": 9,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "d0160f507d92",
+      "seed": 30727,
+      "group": 10,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "ef0d84d415ed",
+      "seed": 30727,
+      "group": 10,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "ea980568963c",
+      "seed": 30727,
+      "group": 11,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "e49382b97da8",
+      "seed": 30727,
+      "group": 11,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "c52559684697",
+      "seed": 30727,
+      "group": 12,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "29f010b072f1",
+      "seed": 30727,
+      "group": 12,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "b77fe56ff98d",
+      "seed": 30727,
+      "group": 13,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "0198b4b3e6e5",
+      "seed": 30727,
+      "group": 13,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "1cc5dae00131",
+      "seed": 30727,
+      "group": 14,
+      "expected": "N",
+      "predicted": "Y"
+    },
+    {
+      "id": "da34877b9952",
+      "seed": 30727,
+      "group": 14,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "181000d34c53",
+      "seed": 30727,
+      "group": 15,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "aac6034d43d6",
+      "seed": 30727,
+      "group": 15,
+      "expected": "Y",
+      "predicted": "N"
+    }
+  ],
+  "adapter": [
+    {
+      "id": "5236aa6a7490",
+      "seed": 10711,
+      "group": 0,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "f6ba747d3526",
+      "seed": 10711,
+      "group": 0,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "ad971c520363",
+      "seed": 10711,
+      "group": 1,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "f2c7a5b21e98",
+      "seed": 10711,
+      "group": 1,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "c472bf3bd434",
+      "seed": 10711,
+      "group": 2,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "1ce1a757fa65",
+      "seed": 10711,
+      "group": 2,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "326829eb69f3",
+      "seed": 10711,
+      "group": 3,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "43313c559271",
+      "seed": 10711,
+      "group": 3,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "49874d911f79",
+      "seed": 10711,
+      "group": 4,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "5009e2a19990",
+      "seed": 10711,
+      "group": 4,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "ddacc62477af",
+      "seed": 10711,
+      "group": 5,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "7028b764931f",
+      "seed": 10711,
+      "group": 5,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "cc8ac2ab3cb2",
+      "seed": 10711,
+      "group": 6,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "0a7113939996",
+      "seed": 10711,
+      "group": 6,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "2532f85ff72f",
+      "seed": 10711,
+      "group": 7,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "fed6e058c6c4",
+      "seed": 10711,
+      "group": 7,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "32db2b49414e",
+      "seed": 10711,
+      "group": 8,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "e270ff750f50",
+      "seed": 10711,
+      "group": 8,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "42e548ef24c1",
+      "seed": 10711,
+      "group": 9,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "a3e04333a0ee",
+      "seed": 10711,
+      "group": 9,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "7e43d65b28b1",
+      "seed": 10711,
+      "group": 10,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "abec473e4fd5",
+      "seed": 10711,
+      "group": 10,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "55550fe28130",
+      "seed": 10711,
+      "group": 11,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "550a209e6000",
+      "seed": 10711,
+      "group": 11,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "485dc940847d",
+      "seed": 10711,
+      "group": 12,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "bfc03240f8ed",
+      "seed": 10711,
+      "group": 12,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "0ca8dc80119d",
+      "seed": 10711,
+      "group": 13,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "63ce067e0eab",
+      "seed": 10711,
+      "group": 13,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "c220a16e58fb",
+      "seed": 10711,
+      "group": 14,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "2863a772862e",
+      "seed": 10711,
+      "group": 14,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "a0b1a37a6e75",
+      "seed": 10711,
+      "group": 15,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "6430b91b1633",
+      "seed": 10711,
+      "group": 15,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "2fdadd672098",
+      "seed": 20717,
+      "group": 0,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "4565fbee5a1d",
+      "seed": 20717,
+      "group": 0,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "e28d856040e3",
+      "seed": 20717,
+      "group": 1,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "381037231b16",
+      "seed": 20717,
+      "group": 1,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "967c0bfd7685",
+      "seed": 20717,
+      "group": 2,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "2bf7567345f4",
+      "seed": 20717,
+      "group": 2,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "cca08d4b3c19",
+      "seed": 20717,
+      "group": 3,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "ffd5139f161d",
+      "seed": 20717,
+      "group": 3,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "b7ed39ceaf6e",
+      "seed": 20717,
+      "group": 4,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "eff76e6f766a",
+      "seed": 20717,
+      "group": 4,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "75c25e772637",
+      "seed": 20717,
+      "group": 5,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "db1574cec537",
+      "seed": 20717,
+      "group": 5,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "2bfb01ebc150",
+      "seed": 20717,
+      "group": 6,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "a04d94809ed2",
+      "seed": 20717,
+      "group": 6,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "ab9f28efd3fc",
+      "seed": 20717,
+      "group": 7,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "15d79294acae",
+      "seed": 20717,
+      "group": 7,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "152010db3b81",
+      "seed": 20717,
+      "group": 8,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "a730b82d1563",
+      "seed": 20717,
+      "group": 8,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "2b39af0412c4",
+      "seed": 20717,
+      "group": 9,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "53292b933b95",
+      "seed": 20717,
+      "group": 9,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "5473cd9479eb",
+      "seed": 20717,
+      "group": 10,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "146e81f07d53",
+      "seed": 20717,
+      "group": 10,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "354548953831",
+      "seed": 20717,
+      "group": 11,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "4ba80c0d6603",
+      "seed": 20717,
+      "group": 11,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "b09f21592daf",
+      "seed": 20717,
+      "group": 12,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "66598b67ff97",
+      "seed": 20717,
+      "group": 12,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "30b69d9c2eac",
+      "seed": 20717,
+      "group": 13,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "2b321dff9721",
+      "seed": 20717,
+      "group": 13,
+      "expected": "Y",
+      "predicted": "N"
+    },
+    {
+      "id": "44c33c0f6105",
+      "seed": 20717,
+      "group": 14,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "df6687c9dc80",
+      "seed": 20717,
+      "group": 14,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "8ac8ffc2c3f7",
+      "seed": 20717,
+      "group": 15,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "014e91e18f4d",
+      "seed": 20717,
+      "group": 15,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "ab382f3578b3",
+      "seed": 30727,
+      "group": 0,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "7b8b0406ab92",
+      "seed": 30727,
+      "group": 0,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "841175c0643c",
+      "seed": 30727,
+      "group": 1,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "69c976ce1a95",
+      "seed": 30727,
+      "group": 1,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "2c656493af0d",
+      "seed": 30727,
+      "group": 2,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "93c75674d6c8",
+      "seed": 30727,
+      "group": 2,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "1846a88eb27c",
+      "seed": 30727,
+      "group": 3,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "591fd2dff5d8",
+      "seed": 30727,
+      "group": 3,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "51f908488d8f",
+      "seed": 30727,
+      "group": 4,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "0802d40f0465",
+      "seed": 30727,
+      "group": 4,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "e56d9388e483",
+      "seed": 30727,
+      "group": 5,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "fcea94c95510",
+      "seed": 30727,
+      "group": 5,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "42f309dedce6",
+      "seed": 30727,
+      "group": 6,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "0bf1ba402134",
+      "seed": 30727,
+      "group": 6,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "2c5b9ce3777f",
+      "seed": 30727,
+      "group": 7,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "597282bdb16c",
+      "seed": 30727,
+      "group": 7,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "fc5374ab32f3",
+      "seed": 30727,
+      "group": 8,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "ef9126617923",
+      "seed": 30727,
+      "group": 8,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "f005960134cd",
+      "seed": 30727,
+      "group": 9,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "014a869a3eed",
+      "seed": 30727,
+      "group": 9,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "d0160f507d92",
+      "seed": 30727,
+      "group": 10,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "ef0d84d415ed",
+      "seed": 30727,
+      "group": 10,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "ea980568963c",
+      "seed": 30727,
+      "group": 11,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "e49382b97da8",
+      "seed": 30727,
+      "group": 11,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "c52559684697",
+      "seed": 30727,
+      "group": 12,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "29f010b072f1",
+      "seed": 30727,
+      "group": 12,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "b77fe56ff98d",
+      "seed": 30727,
+      "group": 13,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "0198b4b3e6e5",
+      "seed": 30727,
+      "group": 13,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "1cc5dae00131",
+      "seed": 30727,
+      "group": 14,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "da34877b9952",
+      "seed": 30727,
+      "group": 14,
+      "expected": "Y",
+      "predicted": "Y"
+    },
+    {
+      "id": "181000d34c53",
+      "seed": 30727,
+      "group": 15,
+      "expected": "N",
+      "predicted": "N"
+    },
+    {
+      "id": "aac6034d43d6",
+      "seed": 30727,
+      "group": 15,
+      "expected": "Y",
+      "predicted": "Y"
+    }
+  ],
+  "model": "openai/gpt-oss-20b",
+  "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "steps": 256,
+  "gpu": "NVIDIA H200, 595.112.13"
+}
