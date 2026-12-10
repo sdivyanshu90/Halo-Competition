@@ -1,16 +1,17 @@
 {
-  "verified_utc_date": "2026-12-09",
-  "final_review_track_count": 12,
+  "verified_utc_date": "2026-12-10",
+  "final_review_track_count": 15,
   "entries": [
     {
       "primary": "opt-hf",
       "partners": [
-        "modal"
+        "modal",
+        "firecrawl"
       ],
       "final_review": true,
       "branch": "arrowflow-opt-hf",
-      "revision": "953123f24592aeb4e6f3328f8b841d2e72af4098",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/953123f24592aeb4e6f3328f8b841d2e72af4098/competition/submission.yaml",
+      "revision": "9d82ad1fcd024a9ae23b72d0e4f90365fcb6ef56",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/9d82ad1fcd024a9ae23b72d0e4f90365fcb6ef56/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-halo"
     },
     {
@@ -93,10 +94,10 @@
       "partners": [
         "white-circle"
       ],
-      "final_review": false,
+      "final_review": true,
       "branch": "effectledger-ft-gemma",
-      "revision": "c8bfb49a4e08f93a122991c9b87c448674312313",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/c8bfb49a4e08f93a122991c9b87c448674312313/competition/submission.yaml",
+      "revision": "bea425138746cdcfdbe190b7837a8db254067912",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/bea425138746cdcfdbe190b7837a8db254067912/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/effectledger-gemma-halo"
     }
   ]

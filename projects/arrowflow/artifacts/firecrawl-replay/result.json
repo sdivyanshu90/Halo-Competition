@@ -1,0 +1,142 @@
+{
+  "collector": "firecrawl-local 0.1.1",
+  "cloud_fallback": false,
+  "tokenizer": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "stock_sha256": "4364b3a9831402be93b5e704e439f0f155ce4449f474f1a2f57a28fa98f6d4d0",
+  "tokenizer_json_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "sources": [
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/itertools.html",
+      "sha256": "c31a1d9c7e08729d34a252625fc7f394a340af09679aeb192b069ccaee3086c6",
+      "markdown_bytes": 44348,
+      "blocks": 228
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/csv.html",
+      "sha256": "88ff1d2be9d8ec3e16fe372c71d14dd2e5b64bf3b5f75754af2b67d3a6549424",
+      "markdown_bytes": 29921,
+      "blocks": 178
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/decimal.html",
+      "sha256": "fc2ca01074bf189d6dbc9247c78336e489798deede2bfb7cec0f3773e9e6304b",
+      "markdown_bytes": 90505,
+      "blocks": 576
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/datetime.html",
+      "sha256": "418daca564d8c5268c3e4c6510f800d36bd84b60fedbad850cb04d34a96cdcd4",
+      "markdown_bytes": 135788,
+      "blocks": 664
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/json.html",
+      "sha256": "860b57aaf7258f76d4c672e16c76888b9d2183470507395220ddb8686c46b4b2",
+      "markdown_bytes": 33927,
+      "blocks": 201
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/pathlib.html",
+      "sha256": "fc5287f453f8cf8620b693e80aa314fbecd5a4ca5abced693874ad02c3d0e93a",
+      "markdown_bytes": 75981,
+      "blocks": 489
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/statistics.html",
+      "sha256": "1ef2d0dd60cdad6ab899a547b9d96e09aade2c574f1494b1f3eb885f665c568c",
+      "markdown_bytes": 48165,
+      "blocks": 297
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/tomllib.html",
+      "sha256": "08f3ea911f743dfa2710d15820c78399d1c9e8846b9bf9d68e8e7a15d6ad5978",
+      "markdown_bytes": 6119,
+      "blocks": 43
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/fractions.html",
+      "sha256": "f4c498a92482d05bb7788c33e98f9838d18fb6a85042ed9c84dca5345866c448",
+      "markdown_bytes": 13797,
+      "blocks": 73
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/textwrap.html",
+      "sha256": "02b57c4c698605e1cc4fd2f904f883e12d81992f0984b4b9653c26f3362be96f",
+      "markdown_bytes": 15906,
+      "blocks": 95
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/zoneinfo.html",
+      "sha256": "3998dfac4ea7156c55cd3fcc1c7b9edf309bee3f91d0d20702db24bd1d74847d",
+      "markdown_bytes": 20941,
+      "blocks": 119
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/bisect.html",
+      "sha256": "46cd41c9cf03e818b84f565efbaac0c90aa8696187f3e01d373816f86b155e2c",
+      "markdown_bytes": 11698,
+      "blocks": 66
+    }
+  ],
+  "rows": 3041,
+  "batch_size": 64,
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "modes": [
+    {
+      "truncate": true,
+      "matched_rows": 3041,
+      "content_tokens_without_eos": {
+        "whole_pages": 3060,
+        "blocks": 134197
+      },
+      "tokens": 140298,
+      "ordered_sha256": "0e0e233ff5d0545c264266e151d3644c3245898f8cde1a7344d0996871ae69a1",
+      "wall_seconds": {
+        "stock": [
+          0.4210178810026264,
+          0.5162032139996882,
+          0.451022108005418,
+          0.37820880400249735
+        ],
+        "candidate": [
+          0.4154819499963196,
+          0.35110152000561357,
+          0.3910424490022706,
+          0.35476141000253847
+        ]
+      },
+      "stock_to_candidate_median_time_ratio": 1.1692618353727522
+    },
+    {
+      "truncate": false,
+      "matched_rows": 3041,
+      "content_tokens_without_eos": {
+        "whole_pages": 141428,
+        "blocks": 140560
+      },
+      "tokens": 285029,
+      "ordered_sha256": "d3ec27258a2c01234a3e1c1ca09f7537cd3dbfca7cf85a08e11bc18c873cd78f",
+      "wall_seconds": {
+        "stock": [
+          0.3960145070013823,
+          0.3650381719999132,
+          0.3482649189973017,
+          0.4200843739963602
+        ],
+        "candidate": [
+          0.41077085900178645,
+          0.34250055799930124,
+          0.5013306469991221,
+          0.3656267309997929
+        ]
+      },
+      "stock_to_candidate_median_time_ratio": 0.9802357565274608
+    }
+  ]
+}

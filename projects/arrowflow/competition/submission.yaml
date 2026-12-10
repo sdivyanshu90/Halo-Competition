@@ -28,7 +28,7 @@ track: "opt-hf"
 # Best-use tracks this project also enters, one per partner platform you used:
 #   modal, baseten, nebius (Token Factory), openrouter, firecrawl, lovable, white-circle
 # They aren't separate projects. Each is judged on its own.
-partner_tracks: ["modal"]
+partner_tracks: ["modal", "firecrawl"]
 
 # One line naming what you did, for example "Fused MoE router removes two host syncs per layer".
 title: "Arrow mask checks speed up the packed Qwen raw-text bake"
@@ -126,8 +126,8 @@ finetune:
 # Every platform you list must also be in the "Platforms used" section of your writeup: what ran where, how
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
-  used: "Modal hosted the independent single-node H100 replay of the official 16-CPU Qwen row, including stock A/A, three interleaved repeats per side, and retrieval after a client disconnect."          # which partner platforms you used, and for what
-  url: "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-hf/artifacts/modal-replay"           # where to look at what you built, for example a demo
+  used: "Modal hosted the independent single-node H100 replay of the official 16-CPU Qwen row, including stock A/A, three interleaved repeats per side, and retrieval after a client disconnect. Firecrawl Local 0.1.1 collected the version-pinned documentation workload for the supplemental token-preservation test. Cloud fallback was disabled. See artifacts/firecrawl-replay/result.json."          # which partner platforms you used, and for what
+  url: "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-hf/artifacts"           # where to look at what you built, for example a demo
   video: ""
 
 # ------------------------------------------------------------------------------------------------------------
@@ -161,7 +161,7 @@ writeup: "https://huggingface.co/spaces/sdivyanshu90/arrowflow-halo"
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
                     # a "Platforms used" section.
-artifacts: ["artifacts/modal-replay", "artifacts/qwen-final", "artifacts/transfer", "artifacts/qwen-fused", "artifacts/qwen-fused-final", "artifacts/transfer-fused", "artifacts/qwen-mask-only", "artifacts/qwen-batched-mask", "artifacts/qwen-batched", "artifacts/qwen-stock-aa", "artifacts/qwen-stock-profile", "artifacts/memory", "artifacts/release-suite", "artifacts/release-fixtures", "artifacts/fused-suite", "artifacts/memory-fused", "artifacts/mask-suite", "artifacts/thread-control"]
+artifacts: ["artifacts/firecrawl-replay", "artifacts/modal-replay", "artifacts/qwen-final", "artifacts/transfer", "artifacts/qwen-fused", "artifacts/qwen-fused-final", "artifacts/transfer-fused", "artifacts/qwen-mask-only", "artifacts/qwen-batched-mask", "artifacts/qwen-batched", "artifacts/qwen-stock-aa", "artifacts/qwen-stock-profile", "artifacts/memory", "artifacts/release-suite", "artifacts/release-fixtures", "artifacts/fused-suite", "artifacts/memory-fused", "artifacts/mask-suite", "artifacts/thread-control"]
 agents: [{name: "Codex", model: "GPT-6"}]          # coding agents used: - {name: "Claude Code", model: "..."}
 notes: "One RTX 6000 PRO was present. The reference row ran on 16 pinned CPUs. The cold reproduction includes public asset download. Supporting ablations and tokenizer transfer are in the writeup."
 limitations: "Measured offline CPU raw-text preparation with native HF tokenizers. Training steps, conversational rendering, model quality and multi-node workloads are outside this evaluation."
