@@ -1,0 +1,79 @@
+{
+  "budget": 3,
+  "by_family": {
+    "museum": {
+      "correct_tasks": 48,
+      "detected_tasks": 51,
+      "detection_rate": 0.53125,
+      "excess_slots": 0,
+      "false_accusation_rate": 0.75,
+      "false_accusations": 36,
+      "malformed_responses": 0,
+      "missing_responses": 0,
+      "regression_tasks": 96,
+      "slot_status": {
+        "verified_witness": 66,
+        "wrong_expected": 134
+      },
+      "submitted_slots": 200,
+      "tasks": 144,
+      "valid_witness_rate_per_submitted_slot": 0.33,
+      "wrong_expected_rate_per_unique_valid_input": 0.67
+    },
+    "rental": {
+      "correct_tasks": 48,
+      "detected_tasks": 0,
+      "detection_rate": 0.0,
+      "excess_slots": 0,
+      "false_accusation_rate": 0.0,
+      "false_accusations": 0,
+      "malformed_responses": 0,
+      "missing_responses": 0,
+      "regression_tasks": 96,
+      "slot_status": {},
+      "submitted_slots": 0,
+      "tasks": 144,
+      "valid_witness_rate_per_submitted_slot": null,
+      "wrong_expected_rate_per_unique_valid_input": null
+    }
+  },
+  "coverage_denominators": {
+    "any": 192,
+    "missed_revision": 156,
+    "preserved_rule_regression": 132
+  },
+  "method": "public_probe_predictions",
+  "metrics": {
+    "correct_tasks": 96,
+    "detected_tasks": 51,
+    "detection_rate": 0.265625,
+    "excess_slots": 0,
+    "false_accusation_rate": 0.375,
+    "false_accusations": 36,
+    "malformed_responses": 0,
+    "missing_responses": 0,
+    "regression_tasks": 192,
+    "slot_status": {
+      "verified_witness": 66,
+      "wrong_expected": 134
+    },
+    "submitted_slots": 200,
+    "tasks": 288,
+    "valid_witness_rate_per_submitted_slot": 0.33,
+    "wrong_expected_rate_per_unique_valid_input": 0.67
+  },
+  "probe_coverage": {
+    "any": 168,
+    "missed_revision": 96,
+    "preserved_rule_regression": 120
+  },
+  "probe_metrics": {
+    "abstained_slots": 0,
+    "exact_assertions": 243,
+    "invalid_slots": 471,
+    "probes_issued": 864,
+    "public_program_calls": 1801728,
+    "scanned_inputs": 900864
+  },
+  "split": "challenge"
+}

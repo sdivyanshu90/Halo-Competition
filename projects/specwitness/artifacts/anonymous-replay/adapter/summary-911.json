@@ -1,0 +1,82 @@
+{
+  "budget": 3,
+  "by_family": {
+    "museum": {
+      "correct_tasks": 48,
+      "detected_tasks": 76,
+      "detection_rate": 0.7916666666666666,
+      "excess_slots": 0,
+      "false_accusation_rate": 0.14583333333333334,
+      "false_accusations": 7,
+      "malformed_responses": 0,
+      "missing_responses": 0,
+      "regression_tasks": 96,
+      "slot_status": {
+        "verified_witness": 111,
+        "wrong_expected": 17
+      },
+      "submitted_slots": 128,
+      "tasks": 144,
+      "valid_witness_rate_per_submitted_slot": 0.8671875,
+      "wrong_expected_rate_per_unique_valid_input": 0.1328125
+    },
+    "rental": {
+      "correct_tasks": 48,
+      "detected_tasks": 84,
+      "detection_rate": 0.875,
+      "excess_slots": 0,
+      "false_accusation_rate": 0.125,
+      "false_accusations": 6,
+      "malformed_responses": 0,
+      "missing_responses": 0,
+      "regression_tasks": 96,
+      "slot_status": {
+        "verified_witness": 118,
+        "wrong_expected": 33
+      },
+      "submitted_slots": 151,
+      "tasks": 144,
+      "valid_witness_rate_per_submitted_slot": 0.7814569536423841,
+      "wrong_expected_rate_per_unique_valid_input": 0.2185430463576159
+    }
+  },
+  "coverage_denominators": {
+    "any": 192,
+    "missed_revision": 156,
+    "preserved_rule_regression": 132
+  },
+  "method": "public_probe_predictions",
+  "metrics": {
+    "correct_tasks": 96,
+    "detected_tasks": 160,
+    "detection_rate": 0.8333333333333334,
+    "excess_slots": 0,
+    "false_accusation_rate": 0.13541666666666666,
+    "false_accusations": 13,
+    "malformed_responses": 0,
+    "missing_responses": 0,
+    "regression_tasks": 192,
+    "slot_status": {
+      "verified_witness": 229,
+      "wrong_expected": 50
+    },
+    "submitted_slots": 279,
+    "tasks": 288,
+    "valid_witness_rate_per_submitted_slot": 0.8207885304659498,
+    "wrong_expected_rate_per_unique_valid_input": 0.17921146953405018
+  },
+  "probe_coverage": {
+    "any": 168,
+    "missed_revision": 96,
+    "preserved_rule_regression": 120
+  },
+  "probe_metrics": {
+    "abstained_slots": 0,
+    "exact_assertions": 811,
+    "invalid_slots": 0,
+    "probes_issued": 864,
+    "public_program_calls": 1801728,
+    "scanned_inputs": 900864
+  },
+  "split": "challenge"
+}

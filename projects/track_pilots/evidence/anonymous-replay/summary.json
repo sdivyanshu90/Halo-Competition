@@ -1,0 +1,57 @@
+{
+  "run": {
+    "job": "6b1cfd5a83f78225c4a06ae6",
+    "halo_base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "elapsed_seconds": 57.71,
+    "commands": [
+      {
+        "command": [
+          "python",
+          "-m",
+          "projects.track_pilots.reproduce_recovery",
+          "eval",
+          "{out}/base",
+          "--adapter",
+          "base"
+        ],
+        "seconds": 34.5
+      },
+      {
+        "command": [
+          "python",
+          "-m",
+          "projects.track_pilots.reproduce_recovery",
+          "eval",
+          "{out}/adapter",
+          "--adapter",
+          "sdivyanshu90/effectledger-gemma-270m"
+        ],
+        "seconds": 20.59
+      }
+    ]
+  },
+  "device": "RTX PRO 6000",
+  "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.0",
+  "exact_actions": {
+    "base": {
+      "73": 0,
+      "193": 0,
+      "911": 0
+    },
+    "adapter": {
+      "73": 29,
+      "193": 31,
+      "911": 30
+    }
+  },
+  "per_seed": 36,
+  "model_source": "https://huggingface.co/daniel-dona/gemma-3-270m-it/tree/99073d6b6edb0e298d163f964ec2b9d970b3408d",
+  "blackwell_recheck": {
+    "job": "6b1d048c83f78225c4a08b75",
+    "image_digest": "828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "same_predictions": {
+      "adapter": true,
+      "base": true
+    }
+  }
+}

@@ -1,0 +1,49 @@
+# experiment.py regenerates this recipe. The local model snapshot and temporary
+# data and output paths are represented here by the Hub ID and scratch paths.
+assistant_message_template: <|start|>assistant<|channel|>final<|message|>
+attn_implementation: eager
+chat_template: jinja-templates/gpt-oss/gpt-oss-multiturn.jinja
+conversation_field: messages
+dataloader_num_workers: 0
+dataset:
+- scratch/data
+dataset_num_proc: 1
+ep_scope: global
+eval_steps: 300
+eval_strategy: 'no'
+expert_parallel_size: 1
+force_chat_template: true
+gradient_accumulation_steps: 1
+gradient_checkpointing: false
+learning_rate: 0.00025
+logging_steps: 8
+lora_alpha: 16
+lora_r: 8
+lora_target_modules:
+- q_proj
+- v_proj
+lr_scheduler_type: cosine
+max_concurrent_loading: 2
+max_length: 512
+max_steps: 720
+model_init_kwargs:
+  output_router_logits: true
+  router_aux_loss_coef: 0.001
+model_name_or_path: openai/gpt-oss-20b
+num_train_epochs: 1.0
+output_dir: scratch/adapter
+packing: false
+per_device_eval_batch_size: 1
+per_device_train_batch_size: 4
+report_to: none
+save_only_model: true
+save_steps: 720
+save_strategy: steps
+save_total_limit: 1
+seed: 73
+test_size: null
+use_grouped_gemm: false
+use_liger_kernel: false
+use_peft: true
+warmup_steps: 4
+model_revision: 6cee5e81ee83917806bbde320786a8fb61efebee

@@ -1,0 +1,3153 @@
+{
+  "dev": {
+    "base": {
+      "correct": 30,
+      "total": 96,
+      "paired_correct": 0,
+      "groups": 48,
+      "document_correct": 102,
+      "distinct_prompts": 384,
+      "predictions": [
+        {
+          "profile": "new_cutoff",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11000,
+          "known": 737502,
+          "expected": "D",
+          "predicted": "B",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "B",
+            "D"
+          ],
+          "group": 11000,
+          "known": 737506,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11001,
+          "known": 737918,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11001,
+          "known": 737920,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11002,
+          "known": 738142,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C",
+            "D"
+          ],
+          "group": 11002,
+          "known": 738142,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "D"
+          ],
+          "group": 11003,
+          "known": 737652,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11003,
+          "known": 737652,
+          "expected": "A",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11004,
+          "known": 737475,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11004,
+          "known": 737481,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11005,
+          "known": 738516,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "C"
+          ],
+          "group": 11005,
+          "known": 738516,
+          "expected": "A",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11006,
+          "known": 737911,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11006,
+          "known": 737917,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "B"
+          ],
+          "group": 11007,
+          "known": 738095,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11007,
+          "known": 738095,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11008,
+          "known": 738236,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C",
+            "D"
+          ],
+          "group": 11008,
+          "known": 738237,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11009,
+          "known": 737636,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11009,
+          "known": 737639,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11010,
+          "known": 738322,
+          "expected": "C",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "B",
+            "C"
+          ],
+          "group": 11010,
+          "known": 738322,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "B",
+            "D"
+          ],
+          "group": 11011,
+          "known": 738072,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "B"
+          ],
+          "group": 11011,
+          "known": 738072,
+          "expected": "B",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11012,
+          "known": 737915,
+          "expected": "A",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11012,
+          "known": 737916,
+          "expected": "A",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11013,
+          "known": 737767,
+          "expected": "D",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C",
+            "D"
+          ],
+          "group": 11013,
+          "known": 737767,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11014,
+          "known": 737807,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11014,
+          "known": 737812,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11015,
+          "known": 738144,
+          "expected": "D",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11015,
+          "known": 738144,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11016,
+          "known": 737745,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "B"
+          ],
+          "group": 11016,
+          "known": 737747,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11017,
+          "known": 738646,
+          "expected": "N",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11017,
+          "known": 738650,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "B"
+          ],
+          "group": 11018,
+          "known": 738276,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "B",
+            "C"
+          ],
+          "group": 11018,
+          "known": 738276,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "D"
+          ],
+          "group": 11019,
+          "known": 737720,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11019,
+          "known": 737720,
+          "expected": "A",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11020,
+          "known": 738267,
+          "expected": "D",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11020,
+          "known": 738273,
+          "expected": "D",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11021,
+          "known": 738218,
+          "expected": "D",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C",
+            "D"
+          ],
+          "group": 11021,
+          "known": 738218,
+          "expected": "C",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11022,
+          "known": 737829,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11022,
+          "known": 737830,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11023,
+          "known": 737906,
+          "expected": "A",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11023,
+          "known": 737906,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11024,
+          "known": 737769,
+          "expected": "D",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "D"
+          ],
+          "group": 11024,
+          "known": 737775,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11025,
+          "known": 737953,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11025,
+          "known": 737958,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11026,
+          "known": 737646,
+          "expected": "D",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "D"
+          ],
+          "group": 11026,
+          "known": 737646,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C",
+            "D"
+          ],
+          "group": 11027,
+          "known": 738171,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11027,
+          "known": 738171,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11028,
+          "known": 737493,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11028,
+          "known": 737498,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11029,
+          "known": 737761,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "C"
+          ],
+          "group": 11029,
+          "known": 737761,
+          "expected": "C",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11030,
+          "known": 738646,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11030,
+          "known": 738651,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "B"
+          ],
+          "group": 11031,
+          "known": 738231,
+          "expected": "B",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11031,
+          "known": 738231,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11032,
+          "known": 738307,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "B"
+          ],
+          "group": 11032,
+          "known": 738308,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11033,
+          "known": 737698,
+          "expected": "N",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "B"
+          ],
+          "group": 11033,
+          "known": 737704,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "B"
+          ],
+          "group": 11034,
+          "known": 737722,
+          "expected": "B",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "B",
+            "C"
+          ],
+          "group": 11034,
+          "known": 737722,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C",
+            "D"
+          ],
+          "group": 11035,
+          "known": 737886,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11035,
+          "known": 737886,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11036,
+          "known": 737783,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11036,
+          "known": 737789,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11037,
+          "known": 738393,
+          "expected": "D",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "D"
+          ],
+          "group": 11037,
+          "known": 738393,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11038,
+          "known": 737575,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11038,
+          "known": 737578,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11039,
+          "known": 738299,
+          "expected": "D",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "B"
+          ],
+          "group": 11039,
+          "known": 738299,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11040,
+          "known": 738556,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "C"
+          ],
+          "group": 11040,
+          "known": 738557,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11041,
+          "known": 738643,
+          "expected": "N",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11041,
+          "known": 738646,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11042,
+          "known": 738424,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "C"
+          ],
+          "group": 11042,
+          "known": 738424,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C",
+            "D"
+          ],
+          "group": 11043,
+          "known": 737562,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11043,
+          "known": 737562,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11044,
+          "known": 738224,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11044,
+          "known": 738229,
+          "expected": "C",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11045,
+          "known": 738225,
+          "expected": "C",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "C"
+          ],
+          "group": 11045,
+          "known": 738225,
+          "expected": "A",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11046,
+          "known": 738543,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [],
+          "group": 11046,
+          "known": 738546,
+          "expected": "N",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11047,
+          "known": 738080,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11047,
+          "known": 738080,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        }
+      ]
+    },
+    "adapter": {
+      "correct": 93,
+      "total": 96,
+      "paired_correct": 45,
+      "groups": 48,
+      "document_correct": 381,
+      "distinct_prompts": 384,
+      "predictions": [
+        {
+          "profile": "new_cutoff",
+          "interval_only": "B",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11000,
+          "known": 737502,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "B",
+          "admitted": [
+            "B",
+            "D"
+          ],
+          "eligible": [
+            "B",
+            "D"
+          ],
+          "group": 11000,
+          "known": 737506,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "A",
+          "admitted": [],
+          "eligible": [],
+          "group": 11001,
+          "known": 737918,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "A",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11001,
+          "known": 737920,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11002,
+          "known": 738142,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "C",
+          "admitted": [
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C",
+            "D"
+          ],
+          "group": 11002,
+          "known": 738142,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "D"
+          ],
+          "group": 11003,
+          "known": 737652,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "A",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11003,
+          "known": 737652,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11004,
+          "known": 737475,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11004,
+          "known": 737481,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "C",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11005,
+          "known": 738516,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "A",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "A",
+            "C"
+          ],
+          "group": 11005,
+          "known": 738516,
+          "expected": "A",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [],
+          "eligible": [],
+          "group": 11006,
+          "known": 737911,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [],
+          "eligible": [],
+          "group": 11006,
+          "known": 737917,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "B",
+          "admitted": [
+            "B"
+          ],
+          "eligible": [
+            "B"
+          ],
+          "group": 11007,
+          "known": 738095,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "C",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11007,
+          "known": 738095,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "D",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11008,
+          "known": 738236,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "D",
+          "admitted": [
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C",
+            "D"
+          ],
+          "group": 11008,
+          "known": 738237,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "A",
+          "admitted": [],
+          "eligible": [],
+          "group": 11009,
+          "known": 737636,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "A",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11009,
+          "known": 737639,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "C",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11010,
+          "known": 738322,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "B",
+          "admitted": [
+            "B",
+            "C"
+          ],
+          "eligible": [
+            "B",
+            "C"
+          ],
+          "group": 11010,
+          "known": 738322,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "D",
+          "admitted": [
+            "B",
+            "D"
+          ],
+          "eligible": [
+            "B",
+            "D"
+          ],
+          "group": 11011,
+          "known": 738072,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "B",
+          "admitted": [
+            "B"
+          ],
+          "eligible": [
+            "B"
+          ],
+          "group": 11011,
+          "known": 738072,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "A",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11012,
+          "known": 737915,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "A",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11012,
+          "known": 737916,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11013,
+          "known": 737767,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "C",
+          "admitted": [
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C",
+            "D"
+          ],
+          "group": 11013,
+          "known": 737767,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [],
+          "eligible": [],
+          "group": 11014,
+          "known": 737807,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [],
+          "eligible": [],
+          "group": 11014,
+          "known": 737812,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11015,
+          "known": 738144,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "A",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11015,
+          "known": 738144,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "B",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11016,
+          "known": 737745,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B"
+          ],
+          "eligible": [
+            "A",
+            "B"
+          ],
+          "group": 11016,
+          "known": 737747,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "D",
+          "admitted": [],
+          "eligible": [],
+          "group": 11017,
+          "known": 738646,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11017,
+          "known": 738650,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "B",
+          "admitted": [
+            "B"
+          ],
+          "eligible": [
+            "B"
+          ],
+          "group": 11018,
+          "known": 738276,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "C",
+          "admitted": [
+            "B",
+            "C"
+          ],
+          "eligible": [
+            "B",
+            "C"
+          ],
+          "group": 11018,
+          "known": 738276,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "D",
+          "admitted": [
+            "A",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "D"
+          ],
+          "group": 11019,
+          "known": 737720,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "A",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11019,
+          "known": 737720,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11020,
+          "known": 738267,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11020,
+          "known": 738273,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11021,
+          "known": 738218,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "C",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "C",
+            "D"
+          ],
+          "group": 11021,
+          "known": 738218,
+          "expected": "C",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [],
+          "eligible": [],
+          "group": 11022,
+          "known": 737829,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [],
+          "eligible": [],
+          "group": 11022,
+          "known": 737830,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "A",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11023,
+          "known": 737906,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11023,
+          "known": 737906,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "A",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11024,
+          "known": 737769,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "D"
+          ],
+          "group": 11024,
+          "known": 737775,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "C",
+          "admitted": [],
+          "eligible": [],
+          "group": 11025,
+          "known": 737953,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "C",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11025,
+          "known": 737958,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11026,
+          "known": 737646,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "D"
+          ],
+          "group": 11026,
+          "known": 737646,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "C",
+          "admitted": [
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C",
+            "D"
+          ],
+          "group": 11027,
+          "known": 738171,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11027,
+          "known": 738171,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "C",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11028,
+          "known": 737493,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "C",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11028,
+          "known": 737498,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "A",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11029,
+          "known": 737761,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "C",
+          "admitted": [
+            "A",
+            "C"
+          ],
+          "eligible": [
+            "A",
+            "C"
+          ],
+          "group": 11029,
+          "known": 737761,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [],
+          "eligible": [],
+          "group": 11030,
+          "known": 738646,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [],
+          "eligible": [],
+          "group": 11030,
+          "known": 738651,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "B",
+          "admitted": [
+            "B"
+          ],
+          "eligible": [
+            "B"
+          ],
+          "group": 11031,
+          "known": 738231,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11031,
+          "known": 738231,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "B",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11032,
+          "known": 738307,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "B",
+          "admitted": [
+            "A",
+            "B"
+          ],
+          "eligible": [
+            "A",
+            "B"
+          ],
+          "group": 11032,
+          "known": 738308,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "B",
+          "admitted": [],
+          "eligible": [],
+          "group": 11033,
+          "known": 737698,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "B",
+          "admitted": [
+            "B"
+          ],
+          "eligible": [
+            "B"
+          ],
+          "group": 11033,
+          "known": 737704,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "B",
+          "admitted": [
+            "B"
+          ],
+          "eligible": [
+            "B"
+          ],
+          "group": 11034,
+          "known": 737722,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "C",
+          "admitted": [
+            "B",
+            "C"
+          ],
+          "eligible": [
+            "B",
+            "C"
+          ],
+          "group": 11034,
+          "known": 737722,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "C",
+          "admitted": [
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C",
+            "D"
+          ],
+          "group": 11035,
+          "known": 737886,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11035,
+          "known": 737886,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "A",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11036,
+          "known": 737783,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "A",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11036,
+          "known": 737789,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11037,
+          "known": 738393,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "A",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "A",
+            "D"
+          ],
+          "group": 11037,
+          "known": 738393,
+          "expected": "A",
+          "predicted": "D",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [],
+          "eligible": [],
+          "group": 11038,
+          "known": 737575,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [],
+          "eligible": [],
+          "group": 11038,
+          "known": 737578,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "D",
+          "admitted": [
+            "D"
+          ],
+          "eligible": [
+            "D"
+          ],
+          "group": 11039,
+          "known": 738299,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "B",
+          "admitted": [
+            "B"
+          ],
+          "eligible": [
+            "B"
+          ],
+          "group": 11039,
+          "known": 738299,
+          "expected": "B",
+          "predicted": "B",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "A",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11040,
+          "known": 738556,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "new_cutoff",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "C"
+          ],
+          "eligible": [
+            "A",
+            "C"
+          ],
+          "group": 11040,
+          "known": 738557,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "A",
+          "admitted": [],
+          "eligible": [],
+          "group": 11041,
+          "known": 738643,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "first_available",
+          "interval_only": "A",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11041,
+          "known": 738646,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "C",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11042,
+          "known": 738424,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "opens",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "C"
+          ],
+          "eligible": [
+            "A",
+            "C"
+          ],
+          "group": 11042,
+          "known": 738424,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "D",
+          "admitted": [
+            "C",
+            "D"
+          ],
+          "eligible": [
+            "C",
+            "D"
+          ],
+          "group": 11043,
+          "known": 737562,
+          "expected": "D",
+          "predicted": "D",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "expires",
+          "interval_only": "C",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11043,
+          "known": 737562,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "C",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11044,
+          "known": 738224,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "same_winner",
+          "interval_only": "C",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11044,
+          "known": 738229,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "A"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "C",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11045,
+          "known": 738225,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "one_day",
+          "interval_only": "A",
+          "admitted": [
+            "A",
+            "C"
+          ],
+          "eligible": [
+            "A",
+            "C"
+          ],
+          "group": 11045,
+          "known": 738225,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "B"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [],
+          "eligible": [],
+          "group": 11046,
+          "known": 738543,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "D"
+        },
+        {
+          "profile": "still_empty",
+          "interval_only": "N",
+          "admitted": [],
+          "eligible": [],
+          "group": 11046,
+          "known": 738546,
+          "expected": "N",
+          "predicted": "N",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "A",
+          "admitted": [
+            "A"
+          ],
+          "eligible": [
+            "A"
+          ],
+          "group": 11047,
+          "known": 738080,
+          "expected": "A",
+          "predicted": "A",
+          "knowledge_only": "C"
+        },
+        {
+          "profile": "replacement",
+          "interval_only": "C",
+          "admitted": [
+            "C"
+          ],
+          "eligible": [
+            "C"
+          ],
+          "group": 11047,
+          "known": 738080,
+          "expected": "C",
+          "predicted": "C",
+          "knowledge_only": "C"
+        }
+      ]
+    }
+  }
+}

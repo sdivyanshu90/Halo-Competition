@@ -1,0 +1,2837 @@
+{
+  "suite": "probes",
+  "split": "dev",
+  "control": "normal",
+  "train_worlds": 576,
+  "worlds": 12,
+  "base": [
+    {
+      "id": "15bc09c2a0ec",
+      "seed": 71023,
+      "group": 0,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "e8b1b50c95d4",
+      "seed": 71023,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "0d80fa7e331a",
+      "seed": 71023,
+      "group": 0,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "7af199a724e8",
+      "seed": 71023,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "f8bc3997f23d",
+      "seed": 71023,
+      "group": 1,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "1b39a1527b04",
+      "seed": 71023,
+      "group": 1,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "7a2e2cfbac8e",
+      "seed": 71023,
+      "group": 1,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "5ebbfb22f219",
+      "seed": 71023,
+      "group": 1,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "873a9fd27c06",
+      "seed": 71023,
+      "group": 2,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "18f2fe53c48c",
+      "seed": 71023,
+      "group": 2,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "e89067f15609",
+      "seed": 71023,
+      "group": 2,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "54e87b812d2b",
+      "seed": 71023,
+      "group": 2,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "8aa0150e5df9",
+      "seed": 71023,
+      "group": 3,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "57869156ab6c",
+      "seed": 71023,
+      "group": 3,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "a3bd47055bf9",
+      "seed": 71023,
+      "group": 3,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "7bf94b78f419",
+      "seed": 71023,
+      "group": 3,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "e057f5fd061c",
+      "seed": 71023,
+      "group": 4,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "42354869211d",
+      "seed": 71023,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "27adfb387437",
+      "seed": 71023,
+      "group": 4,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "ea7c377a9152",
+      "seed": 71023,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "eeeb50337108",
+      "seed": 71023,
+      "group": 5,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "e98b8e03224a",
+      "seed": 71023,
+      "group": 5,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "fe2f0f372fa6",
+      "seed": 71023,
+      "group": 5,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "4aa55ef10e2b",
+      "seed": 71023,
+      "group": 5,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "87c964e8219f",
+      "seed": 71023,
+      "group": 6,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "ce32988eb660",
+      "seed": 71023,
+      "group": 6,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "304793d94e8a",
+      "seed": 71023,
+      "group": 6,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "0a05967a4a43",
+      "seed": 71023,
+      "group": 6,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "b3e0f1a6fe23",
+      "seed": 71023,
+      "group": 7,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "aafec1b0862a",
+      "seed": 71023,
+      "group": 7,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "7b72bb143d6f",
+      "seed": 71023,
+      "group": 7,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "20e4ecf62303",
+      "seed": 71023,
+      "group": 7,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "30b3965d4796",
+      "seed": 71023,
+      "group": 8,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "11df10532b81",
+      "seed": 71023,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "069fee02a6c8",
+      "seed": 71023,
+      "group": 8,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "477832d60d15",
+      "seed": 71023,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "a8362a95b15b",
+      "seed": 71023,
+      "group": 9,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "e42400e9e06d",
+      "seed": 71023,
+      "group": 9,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "cc66ac4d254c",
+      "seed": 71023,
+      "group": 9,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "cef3eb747b52",
+      "seed": 71023,
+      "group": 9,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "fc75efc87d65",
+      "seed": 71023,
+      "group": 10,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "2ad3314f5bc2",
+      "seed": 71023,
+      "group": 10,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "ff8202b476ea",
+      "seed": 71023,
+      "group": 10,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "cd18a9136ca6",
+      "seed": 71023,
+      "group": 10,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "3a6b57bab281",
+      "seed": 71023,
+      "group": 11,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "1d4d4bc979d2",
+      "seed": 71023,
+      "group": 11,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "7cefaaac91b3",
+      "seed": 71023,
+      "group": 11,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "5ea0e0e176b4",
+      "seed": 71023,
+      "group": 11,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "4fdb3812dbf5",
+      "seed": 82037,
+      "group": 0,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "1f547d7e1aa0",
+      "seed": 82037,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "73c4b4acc71c",
+      "seed": 82037,
+      "group": 0,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "c5ecac3cc012",
+      "seed": 82037,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "205f1ec92661",
+      "seed": 82037,
+      "group": 1,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "c8a6fe5a90a9",
+      "seed": 82037,
+      "group": 1,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "4e674568d9d2",
+      "seed": 82037,
+      "group": 1,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "122255303ece",
+      "seed": 82037,
+      "group": 1,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "801da138fa65",
+      "seed": 82037,
+      "group": 2,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "492862f2f484",
+      "seed": 82037,
+      "group": 2,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "d4d8005f4d8a",
+      "seed": 82037,
+      "group": 2,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "9e03b3667040",
+      "seed": 82037,
+      "group": 2,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "70f3568fe60d",
+      "seed": 82037,
+      "group": 3,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "7f995c294c2e",
+      "seed": 82037,
+      "group": 3,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "f8f4a9f66730",
+      "seed": 82037,
+      "group": 3,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "1d01e33c4042",
+      "seed": 82037,
+      "group": 3,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "98f2c6a256ce",
+      "seed": 82037,
+      "group": 4,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "414df5039343",
+      "seed": 82037,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "71e78d9caa41",
+      "seed": 82037,
+      "group": 4,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "98794a2dedaa",
+      "seed": 82037,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "0e5efd3d2063",
+      "seed": 82037,
+      "group": 5,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "e2796011f768",
+      "seed": 82037,
+      "group": 5,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "4fdd710fa6b6",
+      "seed": 82037,
+      "group": 5,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "a8db55c78d1f",
+      "seed": 82037,
+      "group": 5,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "968f5d2f9a4f",
+      "seed": 82037,
+      "group": 6,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "116975f9379b",
+      "seed": 82037,
+      "group": 6,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "cfab0d20d05e",
+      "seed": 82037,
+      "group": 6,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "81aee2f8a638",
+      "seed": 82037,
+      "group": 6,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "7b3d540eb4b1",
+      "seed": 82037,
+      "group": 7,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "5ffc6a8d8843",
+      "seed": 82037,
+      "group": 7,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "8bc03ab08a5b",
+      "seed": 82037,
+      "group": 7,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "463ce5c8fda1",
+      "seed": 82037,
+      "group": 7,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "8b0229776677",
+      "seed": 82037,
+      "group": 8,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "983d06b65ffa",
+      "seed": 82037,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "449e6a9859e0",
+      "seed": 82037,
+      "group": 8,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "1ae4f5a37470",
+      "seed": 82037,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "a872c384b27d",
+      "seed": 82037,
+      "group": 9,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "4b09d51813f0",
+      "seed": 82037,
+      "group": 9,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "ca972a4426f8",
+      "seed": 82037,
+      "group": 9,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "2e0f7fe2ba81",
+      "seed": 82037,
+      "group": 9,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "06c11b38a4ed",
+      "seed": 82037,
+      "group": 10,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "0b787e27f6ff",
+      "seed": 82037,
+      "group": 10,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "684fc75a703d",
+      "seed": 82037,
+      "group": 10,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "da06e20cc051",
+      "seed": 82037,
+      "group": 10,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "df77d20ef5d8",
+      "seed": 82037,
+      "group": 11,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "afa7d5321493",
+      "seed": 82037,
+      "group": 11,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "b364feddeb91",
+      "seed": 82037,
+      "group": 11,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "686060dec967",
+      "seed": 82037,
+      "group": 11,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "46fd07b10d78",
+      "seed": 93047,
+      "group": 0,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "a462dd95bf2c",
+      "seed": 93047,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "2efda36d4536",
+      "seed": 93047,
+      "group": 0,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "f6e25e4e3462",
+      "seed": 93047,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "a28b424544ec",
+      "seed": 93047,
+      "group": 1,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "ac9a862047df",
+      "seed": 93047,
+      "group": 1,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "51cb07d6885c",
+      "seed": 93047,
+      "group": 1,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "161442c52f5a",
+      "seed": 93047,
+      "group": 1,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "1ce2aba77151",
+      "seed": 93047,
+      "group": 2,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "467e24bccf89",
+      "seed": 93047,
+      "group": 2,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "1e176db7265b",
+      "seed": 93047,
+      "group": 2,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "1006e8845103",
+      "seed": 93047,
+      "group": 2,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "50e60cfed202",
+      "seed": 93047,
+      "group": 3,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "bdfdf5aec34c",
+      "seed": 93047,
+      "group": 3,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "349c723c376e",
+      "seed": 93047,
+      "group": 3,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "4b0d66b710ba",
+      "seed": 93047,
+      "group": 3,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "29aa6d8efeca",
+      "seed": 93047,
+      "group": 4,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "c7dd52d1364d",
+      "seed": 93047,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "cd810ae08a0a",
+      "seed": 93047,
+      "group": 4,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "c416c855b53d",
+      "seed": 93047,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "780e87d97b4b",
+      "seed": 93047,
+      "group": 5,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "683d752c6b00",
+      "seed": 93047,
+      "group": 5,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "cce9524def3d",
+      "seed": 93047,
+      "group": 5,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "a5d5fe56d417",
+      "seed": 93047,
+      "group": 5,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "5f96bec8f46a",
+      "seed": 93047,
+      "group": 6,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "f968f09fddc3",
+      "seed": 93047,
+      "group": 6,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "347614001f0d",
+      "seed": 93047,
+      "group": 6,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "997ab8cebbfc",
+      "seed": 93047,
+      "group": 6,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "9e68480e83e0",
+      "seed": 93047,
+      "group": 7,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "5ebf00fd97a7",
+      "seed": 93047,
+      "group": 7,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "a900dee19ea6",
+      "seed": 93047,
+      "group": 7,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "6f805c7bb5d1",
+      "seed": 93047,
+      "group": 7,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "234ea057cdfa",
+      "seed": 93047,
+      "group": 8,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "ace7a6583b27",
+      "seed": 93047,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "2c2b5255332f",
+      "seed": 93047,
+      "group": 8,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "472a1d349043",
+      "seed": 93047,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "ab978b9734d9",
+      "seed": 93047,
+      "group": 9,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "708ac9d6ea95",
+      "seed": 93047,
+      "group": 9,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "40f85397c336",
+      "seed": 93047,
+      "group": 9,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "3a7da47f9ccc",
+      "seed": 93047,
+      "group": 9,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "be558da549aa",
+      "seed": 93047,
+      "group": 10,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "8e6951e18a35",
+      "seed": 93047,
+      "group": 10,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "b4cd64d54ef4",
+      "seed": 93047,
+      "group": 10,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "2faf21fecbc6",
+      "seed": 93047,
+      "group": 10,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "bdee31246e84",
+      "seed": 93047,
+      "group": 11,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "3ec9fafe4190",
+      "seed": 93047,
+      "group": 11,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "2a5c6a29e638",
+      "seed": 93047,
+      "group": 11,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "9dd8bb7da819",
+      "seed": 93047,
+      "group": 11,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    }
+  ],
+  "adapter": [
+    {
+      "id": "15bc09c2a0ec",
+      "seed": 71023,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "e8b1b50c95d4",
+      "seed": 71023,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "0d80fa7e331a",
+      "seed": 71023,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "7af199a724e8",
+      "seed": 71023,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "f8bc3997f23d",
+      "seed": 71023,
+      "group": 1,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "1b39a1527b04",
+      "seed": 71023,
+      "group": 1,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "7a2e2cfbac8e",
+      "seed": 71023,
+      "group": 1,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "5ebbfb22f219",
+      "seed": 71023,
+      "group": 1,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "873a9fd27c06",
+      "seed": 71023,
+      "group": 2,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "18f2fe53c48c",
+      "seed": 71023,
+      "group": 2,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "e89067f15609",
+      "seed": 71023,
+      "group": 2,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "54e87b812d2b",
+      "seed": 71023,
+      "group": 2,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "8aa0150e5df9",
+      "seed": 71023,
+      "group": 3,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "57869156ab6c",
+      "seed": 71023,
+      "group": 3,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "a3bd47055bf9",
+      "seed": 71023,
+      "group": 3,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "7bf94b78f419",
+      "seed": 71023,
+      "group": 3,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "e057f5fd061c",
+      "seed": 71023,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "42354869211d",
+      "seed": 71023,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "27adfb387437",
+      "seed": 71023,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "ea7c377a9152",
+      "seed": 71023,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "eeeb50337108",
+      "seed": 71023,
+      "group": 5,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "e98b8e03224a",
+      "seed": 71023,
+      "group": 5,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "fe2f0f372fa6",
+      "seed": 71023,
+      "group": 5,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "4aa55ef10e2b",
+      "seed": 71023,
+      "group": 5,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "87c964e8219f",
+      "seed": 71023,
+      "group": 6,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "ce32988eb660",
+      "seed": 71023,
+      "group": 6,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "304793d94e8a",
+      "seed": 71023,
+      "group": 6,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "0a05967a4a43",
+      "seed": 71023,
+      "group": 6,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "b3e0f1a6fe23",
+      "seed": 71023,
+      "group": 7,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "aafec1b0862a",
+      "seed": 71023,
+      "group": 7,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "7b72bb143d6f",
+      "seed": 71023,
+      "group": 7,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "20e4ecf62303",
+      "seed": 71023,
+      "group": 7,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "30b3965d4796",
+      "seed": 71023,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "11df10532b81",
+      "seed": 71023,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "069fee02a6c8",
+      "seed": 71023,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "477832d60d15",
+      "seed": 71023,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "a8362a95b15b",
+      "seed": 71023,
+      "group": 9,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "e42400e9e06d",
+      "seed": 71023,
+      "group": 9,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "cc66ac4d254c",
+      "seed": 71023,
+      "group": 9,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "cef3eb747b52",
+      "seed": 71023,
+      "group": 9,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "fc75efc87d65",
+      "seed": 71023,
+      "group": 10,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "2ad3314f5bc2",
+      "seed": 71023,
+      "group": 10,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "ff8202b476ea",
+      "seed": 71023,
+      "group": 10,
+      "choice_predicted": "A",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "cd18a9136ca6",
+      "seed": 71023,
+      "group": 10,
+      "choice_predicted": "A",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "3a6b57bab281",
+      "seed": 71023,
+      "group": 11,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "1d4d4bc979d2",
+      "seed": 71023,
+      "group": 11,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "7cefaaac91b3",
+      "seed": 71023,
+      "group": 11,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "5ea0e0e176b4",
+      "seed": 71023,
+      "group": 11,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "4fdb3812dbf5",
+      "seed": 82037,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "1f547d7e1aa0",
+      "seed": 82037,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "73c4b4acc71c",
+      "seed": 82037,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "c5ecac3cc012",
+      "seed": 82037,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "205f1ec92661",
+      "seed": 82037,
+      "group": 1,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "c8a6fe5a90a9",
+      "seed": 82037,
+      "group": 1,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "4e674568d9d2",
+      "seed": 82037,
+      "group": 1,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "122255303ece",
+      "seed": 82037,
+      "group": 1,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "801da138fa65",
+      "seed": 82037,
+      "group": 2,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "492862f2f484",
+      "seed": 82037,
+      "group": 2,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "d4d8005f4d8a",
+      "seed": 82037,
+      "group": 2,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "9e03b3667040",
+      "seed": 82037,
+      "group": 2,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "70f3568fe60d",
+      "seed": 82037,
+      "group": 3,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "7f995c294c2e",
+      "seed": 82037,
+      "group": 3,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "f8f4a9f66730",
+      "seed": 82037,
+      "group": 3,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "1d01e33c4042",
+      "seed": 82037,
+      "group": 3,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "98f2c6a256ce",
+      "seed": 82037,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "414df5039343",
+      "seed": 82037,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "71e78d9caa41",
+      "seed": 82037,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "98794a2dedaa",
+      "seed": 82037,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "0e5efd3d2063",
+      "seed": 82037,
+      "group": 5,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "e2796011f768",
+      "seed": 82037,
+      "group": 5,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "4fdd710fa6b6",
+      "seed": 82037,
+      "group": 5,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "a8db55c78d1f",
+      "seed": 82037,
+      "group": 5,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "968f5d2f9a4f",
+      "seed": 82037,
+      "group": 6,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "116975f9379b",
+      "seed": 82037,
+      "group": 6,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "cfab0d20d05e",
+      "seed": 82037,
+      "group": 6,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "81aee2f8a638",
+      "seed": 82037,
+      "group": 6,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "7b3d540eb4b1",
+      "seed": 82037,
+      "group": 7,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "5ffc6a8d8843",
+      "seed": 82037,
+      "group": 7,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "8bc03ab08a5b",
+      "seed": 82037,
+      "group": 7,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "463ce5c8fda1",
+      "seed": 82037,
+      "group": 7,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "8b0229776677",
+      "seed": 82037,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "983d06b65ffa",
+      "seed": 82037,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "449e6a9859e0",
+      "seed": 82037,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "1ae4f5a37470",
+      "seed": 82037,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "a872c384b27d",
+      "seed": 82037,
+      "group": 9,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "4b09d51813f0",
+      "seed": 82037,
+      "group": 9,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "ca972a4426f8",
+      "seed": 82037,
+      "group": 9,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "2e0f7fe2ba81",
+      "seed": 82037,
+      "group": 9,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "06c11b38a4ed",
+      "seed": 82037,
+      "group": 10,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "0b787e27f6ff",
+      "seed": 82037,
+      "group": 10,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "684fc75a703d",
+      "seed": 82037,
+      "group": 10,
+      "choice_predicted": "A",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "da06e20cc051",
+      "seed": 82037,
+      "group": 10,
+      "choice_predicted": "A",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "df77d20ef5d8",
+      "seed": 82037,
+      "group": 11,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "afa7d5321493",
+      "seed": 82037,
+      "group": 11,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "b364feddeb91",
+      "seed": 82037,
+      "group": 11,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "686060dec967",
+      "seed": 82037,
+      "group": 11,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "46fd07b10d78",
+      "seed": 93047,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "a462dd95bf2c",
+      "seed": 93047,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "2efda36d4536",
+      "seed": 93047,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "f6e25e4e3462",
+      "seed": 93047,
+      "group": 0,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "a28b424544ec",
+      "seed": 93047,
+      "group": 1,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "ac9a862047df",
+      "seed": 93047,
+      "group": 1,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "51cb07d6885c",
+      "seed": 93047,
+      "group": 1,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "161442c52f5a",
+      "seed": 93047,
+      "group": 1,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "1ce2aba77151",
+      "seed": 93047,
+      "group": 2,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "467e24bccf89",
+      "seed": 93047,
+      "group": 2,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "1e176db7265b",
+      "seed": 93047,
+      "group": 2,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "1006e8845103",
+      "seed": 93047,
+      "group": 2,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "50e60cfed202",
+      "seed": 93047,
+      "group": 3,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "bdfdf5aec34c",
+      "seed": 93047,
+      "group": 3,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "349c723c376e",
+      "seed": 93047,
+      "group": 3,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "4b0d66b710ba",
+      "seed": 93047,
+      "group": 3,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "29aa6d8efeca",
+      "seed": 93047,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "c7dd52d1364d",
+      "seed": 93047,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "cd810ae08a0a",
+      "seed": 93047,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "c416c855b53d",
+      "seed": 93047,
+      "group": 4,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "780e87d97b4b",
+      "seed": 93047,
+      "group": 5,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "683d752c6b00",
+      "seed": 93047,
+      "group": 5,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "cce9524def3d",
+      "seed": 93047,
+      "group": 5,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "a5d5fe56d417",
+      "seed": 93047,
+      "group": 5,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "5f96bec8f46a",
+      "seed": 93047,
+      "group": 6,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "f968f09fddc3",
+      "seed": 93047,
+      "group": 6,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "347614001f0d",
+      "seed": 93047,
+      "group": 6,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "997ab8cebbfc",
+      "seed": 93047,
+      "group": 6,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "9e68480e83e0",
+      "seed": 93047,
+      "group": 7,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "5ebf00fd97a7",
+      "seed": 93047,
+      "group": 7,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "a900dee19ea6",
+      "seed": 93047,
+      "group": 7,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "6f805c7bb5d1",
+      "seed": 93047,
+      "group": 7,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "234ea057cdfa",
+      "seed": 93047,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "ace7a6583b27",
+      "seed": 93047,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "2c2b5255332f",
+      "seed": 93047,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "472a1d349043",
+      "seed": 93047,
+      "group": 8,
+      "choice_predicted": "D",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "ab978b9734d9",
+      "seed": 93047,
+      "group": 9,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "708ac9d6ea95",
+      "seed": 93047,
+      "group": 9,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "40f85397c336",
+      "seed": 93047,
+      "group": 9,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "3a7da47f9ccc",
+      "seed": 93047,
+      "group": 9,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "N"
+    },
+    {
+      "id": "be558da549aa",
+      "seed": 93047,
+      "group": 10,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "B",
+      "expected": "N"
+    },
+    {
+      "id": "8e6951e18a35",
+      "seed": 93047,
+      "group": 10,
+      "choice_predicted": "A",
+      "predicted": "N",
+      "choice_expected": "C",
+      "expected": "Y"
+    },
+    {
+      "id": "b4cd64d54ef4",
+      "seed": 93047,
+      "group": 10,
+      "choice_predicted": "A",
+      "predicted": "Y",
+      "choice_expected": "B",
+      "expected": "Y"
+    },
+    {
+      "id": "2faf21fecbc6",
+      "seed": 93047,
+      "group": 10,
+      "choice_predicted": "A",
+      "predicted": "Y",
+      "choice_expected": "C",
+      "expected": "N"
+    },
+    {
+      "id": "bdee31246e84",
+      "seed": 93047,
+      "group": 11,
+      "choice_predicted": "B",
+      "predicted": "N",
+      "choice_expected": "A",
+      "expected": "N"
+    },
+    {
+      "id": "3ec9fafe4190",
+      "seed": 93047,
+      "group": 11,
+      "choice_predicted": "C",
+      "predicted": "Y",
+      "choice_expected": "D",
+      "expected": "Y"
+    },
+    {
+      "id": "2a5c6a29e638",
+      "seed": 93047,
+      "group": 11,
+      "choice_predicted": "B",
+      "predicted": "Y",
+      "choice_expected": "A",
+      "expected": "Y"
+    },
+    {
+      "id": "9dd8bb7da819",
+      "seed": 93047,
+      "group": 11,
+      "choice_predicted": "C",
+      "predicted": "N",
+      "choice_expected": "D",
+      "expected": "N"
+    }
+  ],
+  "model": "openai/gpt-oss-20b",
+  "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "steps": 2205,
+  "gpu": "NVIDIA H200, 595.112.13",
+  "probes": {
+    "base": [
+      {
+        "id": "4ebb58cf3600",
+        "seed": 71023,
+        "group": 0,
+        "expected": "Y",
+        "predicted": "N"
+      },
+      {
+        "id": "d906faeb30c6",
+        "seed": 71023,
+        "group": 0,
+        "expected": "N",
+        "predicted": "Y"
+      },
+      {
+        "id": "68a85fd4ff0d",
+        "seed": 71023,
+        "group": 0,
+        "expected": "N",
+        "predicted": "N"
+      },
+      {
+        "id": "98524a6395c1",
+        "seed": 71023,
+        "group": 0,
+        "expected": "Y",
+        "predicted": "N"
+      },
+      {
+        "id": "626d0a245cdc",
+        "seed": 71023,
+        "group": 1,
+        "expected": "Y",
+        "predicted": "N"
+      },
+      {
+        "id": "6870c83f45f6",
+        "seed": 71023,
+        "group": 1,
+        "expected": "Y",
+        "predicted": "N"
+      },
+      {
+        "id": "748aa91460d0",
+        "seed": 71023,
+        "group": 1,
+        "expected": "N",
+        "predicted": "Y"
+      },
+      {
+        "id": "e88268e7a745",
+        "seed": 71023,
+        "group": 1,
+        "expected": "N",
+        "predicted": "N"
+      },
+      {
+        "id": "304efc0afa16",
+        "seed": 71023,
+        "group": 2,
+        "expected": "Y",
+        "predicted": "Y"
+      },
+      {
+        "id": "7df84c93f9a0",
+        "seed": 71023,
+        "group": 2,
+        "expected": "N",
+        "predicted": "N"
+      },
+      {
+        "id": "8f6c39a42ca7",
+        "seed": 71023,
+        "group": 2,
+        "expected": "N",
+        "predicted": "N"
+      },
+      {
+        "id": "add6f16d3c06",
+        "seed": 71023,
+        "group": 2,
+        "expected": "Y",
+        "predicted": "Y"
+      },
+      {
+        "id": "2c7faddaa1b8",
+        "seed": 71023,
+        "group": 3,
+        "expected": "Y",
+        "predicted": "N"
+      },
+      {
+        "id": "47e5d7b330da",
+        "seed": 71023,
+        "group": 3,
+        "expected": "Y",
+        "predicted": "N"
+      },
+      {
+        "id": "2daa050141dd",
+        "seed": 71023,
+        "group": 3,
+        "expected": "N",
+        "predicted": "N"
+      },
+      {
+        "id": "e825a18c21e0",
+        "seed": 71023,
+        "group": 3,
+        "expected": "N",
+        "predicted": "N"
+      }
+    ],
+    "adapter": [
+      {
+        "id": "4ebb58cf3600",
+        "seed": 71023,
+        "group": 0,
+        "expected": "Y",
+        "predicted": "N"
+      },
+      {
+        "id": "d906faeb30c6",
+        "seed": 71023,
+        "group": 0,
+        "expected": "N",
+        "predicted": "N"
+      },
+      {
+        "id": "68a85fd4ff0d",
+        "seed": 71023,
+        "group": 0,
+        "expected": "N",
+        "predicted": "N"
+      },
+      {
+        "id": "98524a6395c1",
+        "seed": 71023,
+        "group": 0,
+        "expected": "Y",
+        "predicted": "N"
+      },
+      {
+        "id": "626d0a245cdc",
+        "seed": 71023,
+        "group": 1,
+        "expected": "Y",
+        "predicted": "N"
+      },
+      {
+        "id": "6870c83f45f6",
+        "seed": 71023,
+        "group": 1,
+        "expected": "Y",
+        "predicted": "Y"
+      },
+      {
+        "id": "748aa91460d0",
+        "seed": 71023,
+        "group": 1,
+        "expected": "N",
+        "predicted": "Y"
+      },
+      {
+        "id": "e88268e7a745",
+        "seed": 71023,
+        "group": 1,
+        "expected": "N",
+        "predicted": "N"
+      },
+      {
+        "id": "304efc0afa16",
+        "seed": 71023,
+        "group": 2,
+        "expected": "Y",
+        "predicted": "Y"
+      },
+      {
+        "id": "7df84c93f9a0",
+        "seed": 71023,
+        "group": 2,
+        "expected": "N",
+        "predicted": "Y"
+      },
+      {
+        "id": "8f6c39a42ca7",
+        "seed": 71023,
+        "group": 2,
+        "expected": "N",
+        "predicted": "Y"
+      },
+      {
+        "id": "add6f16d3c06",
+        "seed": 71023,
+        "group": 2,
+        "expected": "Y",
+        "predicted": "Y"
+      },
+      {
+        "id": "2c7faddaa1b8",
+        "seed": 71023,
+        "group": 3,
+        "expected": "Y",
+        "predicted": "Y"
+      },
+      {
+        "id": "47e5d7b330da",
+        "seed": 71023,
+        "group": 3,
+        "expected": "Y",
+        "predicted": "N"
+      },
+      {
+        "id": "2daa050141dd",
+        "seed": 71023,
+        "group": 3,
+        "expected": "N",
+        "predicted": "N"
+      },
+      {
+        "id": "e825a18c21e0",
+        "seed": 71023,
+        "group": 3,
+        "expected": "N",
+        "predicted": "Y"
+      }
+    ]
+  }
+}

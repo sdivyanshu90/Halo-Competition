@@ -1,0 +1,949 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "model_revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "gpu": "NVIDIA H200, 595.112.13",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:3defddf3fa00265119fd36cb1914f045ac9ea94c78027fb5acd050e0c30eb112",
+  "training_seed": 73,
+  "adapter_revision": "dd6f924c8e9bd3e57dc483d9ab454acd7cfc3afc",
+  "dataset_revision": "6fd030bf9b05df93515e0c14100b4e50719da1d9",
+  "checked_splits": {
+    "challenge.jsonl": "088212985284c3bea7737b058c0b7c9a851c1abbfae00107c5b5b1b2b08cfa3a",
+    "dev.jsonl": "26a573eb85aa84f429d9cd02fca103c60bf0d3296c1094acfa124f075290c975",
+    "test.jsonl": "e39f2345737b835f05d6c9eee18e3b5b7f420721efe6131489a94f53c25344f3",
+    "train.jsonl": "f47b1e59bbd134cc23374e14e7832e3c9008e55dc6f82ab10b77d7f2bb8eda74"
+  },
+  "prior_development_runs": [
+    {
+      "job": "6b1cfdd9cc12545d6564b8bd",
+      "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+      "elapsed_seconds": 160.31,
+      "commands": [
+        {
+          "command": [
+            "python",
+            "projects/posttraining/experiment.py",
+            "gpt",
+            "--suite",
+            "v2",
+            "--split",
+            "dev",
+            "--steps",
+            "720",
+            "--train-worlds",
+            "240",
+            "--worlds",
+            "12",
+            "--out",
+            "{out}/run"
+          ],
+          "seconds": 157.25
+        }
+      ],
+      "results": {
+        "base": {
+          "n": 144,
+          "correct": 72,
+          "choice_correct": 72,
+          "groups": 36,
+          "complete_groups": 0,
+          "per_seed": {
+            "6701": 24,
+            "6703": 24,
+            "6709": 24
+          }
+        },
+        "adapter": {
+          "n": 144,
+          "correct": 72,
+          "choice_correct": 72,
+          "groups": 36,
+          "complete_groups": 0,
+          "per_seed": {
+            "6701": 24,
+            "6703": 24,
+            "6709": 24
+          }
+        }
+      }
+    },
+    {
+      "job": "6b1cfedacc12545d6564befd",
+      "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+      "elapsed_seconds": 130.23,
+      "commands": [
+        {
+          "command": [
+            "python",
+            "projects/posttraining/experiment.py",
+            "gpt",
+            "--suite",
+            "v2",
+            "--split",
+            "dev",
+            "--steps",
+            "720",
+            "--train-worlds",
+            "240",
+            "--worlds",
+            "12",
+            "--out",
+            "{out}/run"
+          ],
+          "seconds": 127.6
+        }
+      ],
+      "results": {
+        "base": {
+          "n": 144,
+          "correct": 70,
+          "choice_correct": 70,
+          "groups": 36,
+          "complete_groups": 0,
+          "per_seed": {
+            "6701": 24,
+            "6703": 22,
+            "6709": 24
+          }
+        },
+        "adapter": {
+          "n": 144,
+          "correct": 72,
+          "choice_correct": 72,
+          "groups": 36,
+          "complete_groups": 1,
+          "per_seed": {
+            "6701": 25,
+            "6703": 20,
+            "6709": 27
+          }
+        }
+      }
+    },
+    {
+      "job": "6b1cffd583f78225c4a07996",
+      "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+      "elapsed_seconds": 176.18,
+      "commands": [
+        {
+          "command": [
+            "python",
+            "projects/posttraining/experiment.py",
+            "gpt",
+            "--suite",
+            "v2",
+            "--split",
+            "dev",
+            "--steps",
+            "864",
+            "--train-worlds",
+            "288",
+            "--worlds",
+            "12",
+            "--out",
+            "{out}/run"
+          ],
+          "seconds": 173.41
+        }
+      ],
+      "results": {
+        "base": {
+          "n": 144,
+          "correct": 71,
+          "choice_correct": 71,
+          "groups": 36,
+          "complete_groups": 0,
+          "per_seed": {
+            "6701": 24,
+            "6703": 24,
+            "6709": 23
+          }
+        },
+        "adapter": {
+          "n": 144,
+          "correct": 79,
+          "choice_correct": 79,
+          "groups": 36,
+          "complete_groups": 0,
+          "per_seed": {
+            "6701": 27,
+            "6703": 25,
+            "6709": 27
+          }
+        }
+      }
+    },
+    {
+      "job": "6b1d012dcc12545d6564cb19",
+      "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+      "elapsed_seconds": 142.64,
+      "commands": [
+        {
+          "command": [
+            "python",
+            "projects/posttraining/experiment.py",
+            "gpt",
+            "--suite",
+            "v2",
+            "--split",
+            "dev",
+            "--steps",
+            "504",
+            "--train-worlds",
+            "288",
+            "--worlds",
+            "12",
+            "--out",
+            "{out}/run"
+          ],
+          "seconds": 139.25
+        }
+      ],
+      "results": {
+        "base": {
+          "n": 144,
+          "correct": 63,
+          "choice_correct": 26,
+          "groups": 36,
+          "complete_groups": 1,
+          "per_seed": {
+            "6701": 26,
+            "6703": 20,
+            "6709": 17
+          }
+        },
+        "adapter": {
+          "n": 144,
+          "correct": 74,
+          "choice_correct": 44,
+          "groups": 36,
+          "complete_groups": 0,
+          "per_seed": {
+            "6701": 25,
+            "6703": 25,
+            "6709": 24
+          }
+        }
+      }
+    }
+  ],
+  "training_and_development": {
+    "job": "6b1d0216cc12545d6564ce30",
+    "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+    "elapsed_seconds": 159.48,
+    "commands": [
+      {
+        "command": [
+          "python",
+          "projects/posttraining/experiment.py",
+          "gpt",
+          "--suite",
+          "v2",
+          "--split",
+          "dev",
+          "--steps",
+          "720",
+          "--train-worlds",
+          "144",
+          "--worlds",
+          "12",
+          "--out",
+          "{out}/run"
+        ],
+        "seconds": 156.06
+      }
+    ]
+  },
+  "evaluation": {
+    "job": "6b1d03b583f78225c4a088a7",
+    "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+    "elapsed_seconds": 129.0,
+    "commands": [
+      {
+        "command": [
+          "python",
+          "-c",
+          "from huggingface_hub import snapshot_download as d; import subprocess,sys,tempfile; p=d(\"sdivyanshu90/counterproof-gpt-oss-cases\",repo_type=\"dataset\",revision=\"6fd030bf9b05df93515e0c14100b4e50719da1d9\",allow_patterns=[\"runner/**\"],local_dir=tempfile.mkdtemp(),token=False)+\"/runner\"; subprocess.run([sys.executable,p+\"/projects/posttraining/experiment.py\",*sys.argv[1:]],check=True)",
+          "gpt",
+          "--suite",
+          "v2",
+          "--split",
+          "test",
+          "--steps",
+          "720",
+          "--train-worlds",
+          "144",
+          "--worlds",
+          "36",
+          "--out",
+          "{out}/run",
+          "--adapter",
+          "sdivyanshu90/counterproof-gpt-oss-adapter",
+          "--adapter-revision",
+          "dd6f924c8e9bd3e57dc483d9ab454acd7cfc3afc"
+        ],
+        "seconds": 84.8
+      },
+      {
+        "command": [
+          "python",
+          "-c",
+          "from huggingface_hub import snapshot_download as d; import subprocess,sys,tempfile; p=d(\"sdivyanshu90/counterproof-gpt-oss-cases\",repo_type=\"dataset\",revision=\"6fd030bf9b05df93515e0c14100b4e50719da1d9\",allow_patterns=[\"runner/**\"],local_dir=tempfile.mkdtemp(),token=False)+\"/runner\"; subprocess.run([sys.executable,p+\"/projects/posttraining/experiment.py\",*sys.argv[1:]],check=True)",
+          "gpt",
+          "--suite",
+          "v2",
+          "--split",
+          "challenge",
+          "--steps",
+          "720",
+          "--train-worlds",
+          "144",
+          "--worlds",
+          "12",
+          "--out",
+          "{out}/challenge",
+          "--adapter",
+          "sdivyanshu90/counterproof-gpt-oss-adapter",
+          "--adapter-revision",
+          "dd6f924c8e9bd3e57dc483d9ab454acd7cfc3afc"
+        ],
+        "seconds": 40.8
+      }
+    ]
+  },
+  "metrics": {
+    "development": {
+      "base": {
+        "n": 144,
+        "correct": 74,
+        "choice_correct": 41,
+        "groups": 36,
+        "complete_groups": 2,
+        "per_seed": {
+          "6701": 23,
+          "6703": 24,
+          "6709": 27
+        }
+      },
+      "adapter": {
+        "n": 144,
+        "correct": 144,
+        "choice_correct": 144,
+        "groups": 36,
+        "complete_groups": 36,
+        "per_seed": {
+          "6701": 48,
+          "6703": 48,
+          "6709": 48
+        }
+      }
+    },
+    "heldout": {
+      "base": {
+        "n": 432,
+        "correct": 219,
+        "choice_correct": 110,
+        "groups": 108,
+        "complete_groups": 1,
+        "per_seed": {
+          "40111": 77,
+          "50311": 72,
+          "60521": 70
+        }
+      },
+      "adapter": {
+        "n": 432,
+        "correct": 406,
+        "choice_correct": 372,
+        "groups": 108,
+        "complete_groups": 84,
+        "per_seed": {
+          "40111": 136,
+          "50311": 133,
+          "60521": 137
+        }
+      }
+    },
+    "challenge": {
+      "base": {
+        "n": 144,
+        "correct": 68,
+        "choice_correct": 37,
+        "groups": 36,
+        "complete_groups": 0,
+        "per_seed": {
+          "71023": 23,
+          "82037": 22,
+          "93047": 23
+        }
+      },
+      "adapter": {
+        "n": 144,
+        "correct": 67,
+        "choice_correct": 46,
+        "groups": 36,
+        "complete_groups": 1,
+        "per_seed": {
+          "71023": 24,
+          "82037": 21,
+          "93047": 22
+        }
+      }
+    }
+  },
+  "explicit_actions": {
+    "job": "6b1d0eadcc12545d6564f39e",
+    "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+    "elapsed_seconds": 158.3,
+    "commands": [
+      {
+        "command": [
+          "python",
+          "projects/posttraining/experiment.py",
+          "gpt",
+          "--suite",
+          "v2",
+          "--split",
+          "test",
+          "--steps",
+          "720",
+          "--train-worlds",
+          "144",
+          "--worlds",
+          "48",
+          "--out",
+          "{out}/raw",
+          "--adapter",
+          "sdivyanshu90/counterproof-gpt-oss-adapter",
+          "--adapter-revision",
+          "dd6f924c8e9bd3e57dc483d9ab454acd7cfc3afc",
+          "--action-clauses",
+          "raw"
+        ],
+        "seconds": 105.97
+      },
+      {
+        "command": [
+          "python",
+          "projects/posttraining/experiment.py",
+          "gpt",
+          "--suite",
+          "v2",
+          "--split",
+          "test",
+          "--steps",
+          "720",
+          "--train-worlds",
+          "144",
+          "--worlds",
+          "48",
+          "--out",
+          "{out}/factored",
+          "--adapter",
+          "sdivyanshu90/counterproof-gpt-oss-adapter",
+          "--adapter-revision",
+          "dd6f924c8e9bd3e57dc483d9ab454acd7cfc3afc",
+          "--action-clauses",
+          "factored"
+        ],
+        "seconds": 48.97
+      }
+    ],
+    "data_sha256": "363292204c17311a875fe088b240abdb09c3bc7532e48654614c5767f829a0be"
+  },
+  "wording_audit": {
+    "job": "6b1d0d89cc12545d6564f07f",
+    "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+    "elapsed_seconds": 86.38,
+    "commands": [
+      {
+        "command": [
+          "python",
+          "projects/posttraining/experiment.py",
+          "gpt",
+          "--suite",
+          "v2",
+          "--split",
+          "test",
+          "--steps",
+          "720",
+          "--train-worlds",
+          "144",
+          "--worlds",
+          "36",
+          "--out",
+          "{out}/run",
+          "--adapter",
+          "sdivyanshu90/counterproof-gpt-oss-adapter",
+          "--adapter-revision",
+          "dd6f924c8e9bd3e57dc483d9ab454acd7cfc3afc",
+          "--fresh-clauses"
+        ],
+        "seconds": 83.45
+      }
+    ],
+    "data_sha256": "44f3e26e588937f3ddf410006948a62a5816a7e44bad9c699d010e073ba192a3",
+    "metrics": {
+      "base": {
+        "n": 432,
+        "correct": 220,
+        "choice_correct": 103,
+        "groups": 108,
+        "complete_groups": 0,
+        "per_seed": {
+          "110017": 73,
+          "120043": 74,
+          "130051": 73
+        }
+      },
+      "adapter": {
+        "n": 432,
+        "correct": 225,
+        "choice_correct": 165,
+        "groups": 108,
+        "complete_groups": 33,
+        "per_seed": {
+          "110017": 72,
+          "120043": 78,
+          "130051": 75
+        }
+      }
+    },
+    "review_below_probability": 0.95
+  },
+  "checks": {
+    "development": {
+      "clause_templates": 8,
+      "base": {
+        "operator_correct": 41,
+        "decisions_correct": 74,
+        "rows": 144,
+        "wrong_operator_correct_decision": 33,
+        "at_boundary": 48,
+        "at_boundary_correct": 25,
+        "groups": 36,
+        "complete_groups": 2,
+        "consistent_operator_pairs": 47,
+        "operator_pairs": 72
+      },
+      "adapter": {
+        "operator_correct": 144,
+        "decisions_correct": 144,
+        "rows": 144,
+        "wrong_operator_correct_decision": 0,
+        "at_boundary": 48,
+        "at_boundary_correct": 48,
+        "groups": 36,
+        "complete_groups": 36,
+        "consistent_operator_pairs": 72,
+        "operator_pairs": 72
+      }
+    },
+    "heldout": {
+      "clause_templates": 12,
+      "base": {
+        "operator_correct": 110,
+        "decisions_correct": 219,
+        "rows": 432,
+        "wrong_operator_correct_decision": 109,
+        "at_boundary": 144,
+        "at_boundary_correct": 72,
+        "groups": 108,
+        "complete_groups": 1,
+        "consistent_operator_pairs": 147,
+        "operator_pairs": 216
+      },
+      "adapter": {
+        "operator_correct": 372,
+        "decisions_correct": 406,
+        "rows": 432,
+        "wrong_operator_correct_decision": 34,
+        "at_boundary": 144,
+        "at_boundary_correct": 126,
+        "groups": 108,
+        "complete_groups": 84,
+        "consistent_operator_pairs": 200,
+        "operator_pairs": 216
+      }
+    },
+    "challenge": {
+      "clause_templates": 8,
+      "base": {
+        "operator_correct": 37,
+        "decisions_correct": 68,
+        "rows": 144,
+        "wrong_operator_correct_decision": 31,
+        "at_boundary": 48,
+        "at_boundary_correct": 23,
+        "groups": 36,
+        "complete_groups": 0,
+        "consistent_operator_pairs": 50,
+        "operator_pairs": 72
+      },
+      "adapter": {
+        "operator_correct": 46,
+        "decisions_correct": 67,
+        "rows": 144,
+        "wrong_operator_correct_decision": 21,
+        "at_boundary": 48,
+        "at_boundary_correct": 25,
+        "groups": 36,
+        "complete_groups": 1,
+        "consistent_operator_pairs": 54,
+        "operator_pairs": 72
+      }
+    },
+    "fresh": {
+      "clause_templates": 24,
+      "base": {
+        "operator_correct": 103,
+        "decisions_correct": 220,
+        "rows": 432,
+        "wrong_operator_correct_decision": 117,
+        "at_boundary": 144,
+        "at_boundary_correct": 72,
+        "at_least_95": 82,
+        "at_least_95_correct": 43,
+        "groups": 108,
+        "complete_groups": 0,
+        "consistent_operator_pairs": 159,
+        "operator_pairs": 216
+      },
+      "adapter": {
+        "operator_correct": 165,
+        "decisions_correct": 225,
+        "rows": 432,
+        "wrong_operator_correct_decision": 60,
+        "at_least_95": 234,
+        "at_least_95_correct": 131,
+        "at_boundary": 144,
+        "at_boundary_correct": 75,
+        "groups": 108,
+        "complete_groups": 33,
+        "consistent_operator_pairs": 182,
+        "operator_pairs": 216
+      }
+    },
+    "actions-raw": {
+      "clause_templates": 96,
+      "base": {
+        "operator_correct": 148,
+        "decisions_correct": 297,
+        "rows": 576,
+        "wrong_operator_correct_decision": 149,
+        "at_boundary": 192,
+        "at_boundary_correct": 94,
+        "groups": 144,
+        "complete_groups": 1,
+        "consistent_operator_pairs": 225,
+        "operator_pairs": 288
+      },
+      "adapter": {
+        "operator_correct": 254,
+        "decisions_correct": 297,
+        "rows": 576,
+        "wrong_operator_correct_decision": 43,
+        "at_boundary": 192,
+        "at_boundary_correct": 104,
+        "groups": 144,
+        "complete_groups": 0,
+        "consistent_operator_pairs": 247,
+        "operator_pairs": 288
+      }
+    },
+    "actions-factored": {
+      "clause_templates": 96,
+      "base": {
+        "operator_correct": 146,
+        "decisions_correct": 278,
+        "rows": 576,
+        "wrong_operator_correct_decision": 132,
+        "at_boundary": 192,
+        "at_boundary_correct": 100,
+        "groups": 144,
+        "complete_groups": 37,
+        "consistent_operator_pairs": 208,
+        "operator_pairs": 288
+      },
+      "adapter": {
+        "operator_correct": 536,
+        "decisions_correct": 562,
+        "rows": 576,
+        "wrong_operator_correct_decision": 26,
+        "at_boundary": 192,
+        "at_boundary_correct": 178,
+        "groups": 144,
+        "complete_groups": 137,
+        "consistent_operator_pairs": 276,
+        "operator_pairs": 288
+      }
+    }
+  },
+  "development_notes": [
+    "Direct violation",
+    "Signed arithmetic difference",
+    "Explicit relation",
+    "Operator selection with the limit repeated",
+    "Short operator prompt"
+  ],
+  "diagnostic_reused_as_development": [
+    {
+      "job": "6b1d04f883f78225c4a08cc8",
+      "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+      "elapsed_seconds": 222.58,
+      "commands": [
+        {
+          "command": [
+            "python",
+            "projects/posttraining/experiment.py",
+            "gpt",
+            "--suite",
+            "polarity",
+            "--split",
+            "dev",
+            "--steps",
+            "1296",
+            "--train-worlds",
+            "288",
+            "--worlds",
+            "12",
+            "--out",
+            "{out}/run"
+          ],
+          "seconds": 219.14
+        }
+      ],
+      "description": "Additional rejection rules",
+      "train_rows": 1152,
+      "steps": 1296,
+      "learning_rate": 0.00025,
+      "train_sha256": "c02ad6345fa2b4d6213d259bad0c66fc7c48a587ae0f89314302260a225622fd",
+      "metrics": {
+        "base": {
+          "n": 144,
+          "correct": 68,
+          "choice_correct": 37,
+          "groups": 36,
+          "complete_groups": 0,
+          "per_seed": {
+            "71023": 23,
+            "82037": 22,
+            "93047": 23
+          }
+        },
+        "adapter": {
+          "n": 144,
+          "correct": 74,
+          "choice_correct": 40,
+          "groups": 36,
+          "complete_groups": 0,
+          "per_seed": {
+            "71023": 26,
+            "82037": 24,
+            "93047": 24
+          }
+        }
+      }
+    },
+    {
+      "job": "6b1d06b0cc12545d6564db4d",
+      "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+      "elapsed_seconds": 281.08,
+      "commands": [
+        {
+          "command": [
+            "python",
+            "projects/posttraining/experiment.py",
+            "gpt",
+            "--suite",
+            "contrast",
+            "--split",
+            "dev",
+            "--steps",
+            "2016",
+            "--train-worlds",
+            "576",
+            "--worlds",
+            "12",
+            "--out",
+            "{out}/run"
+          ],
+          "seconds": 278.43
+        }
+      ],
+      "description": "Contrastive language",
+      "train_rows": 2304,
+      "steps": 2016,
+      "learning_rate": 0.00025,
+      "train_sha256": "a812ed4d9b319c0ae8f63a8a4712daa789e5bfe1655df2b47b817eb700d29c19",
+      "metrics": {
+        "base": {
+          "n": 144,
+          "correct": 68,
+          "choice_correct": 37,
+          "groups": 36,
+          "complete_groups": 0,
+          "per_seed": {
+            "71023": 23,
+            "82037": 22,
+            "93047": 23
+          }
+        },
+        "adapter": {
+          "n": 144,
+          "correct": 70,
+          "choice_correct": 51,
+          "groups": 36,
+          "complete_groups": 0,
+          "per_seed": {
+            "71023": 23,
+            "82037": 23,
+            "93047": 24
+          }
+        }
+      }
+    },
+    {
+      "job": "6b1d08dccc12545d6564e104",
+      "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+      "elapsed_seconds": 445.99,
+      "commands": [
+        {
+          "command": [
+            "python",
+            "projects/posttraining/experiment.py",
+            "gpt",
+            "--suite",
+            "contrast",
+            "--split",
+            "dev",
+            "--steps",
+            "2880",
+            "--train-worlds",
+            "576",
+            "--worlds",
+            "12",
+            "--out",
+            "{out}/run",
+            "--learning-rate",
+            "0.00005"
+          ],
+          "seconds": 443.07
+        }
+      ],
+      "description": "Lower learning rate",
+      "train_rows": 2304,
+      "steps": 2880,
+      "learning_rate": 5e-05,
+      "train_sha256": "a812ed4d9b319c0ae8f63a8a4712daa789e5bfe1655df2b47b817eb700d29c19",
+      "metrics": {
+        "base": {
+          "n": 144,
+          "correct": 68,
+          "choice_correct": 37,
+          "groups": 36,
+          "complete_groups": 0,
+          "per_seed": {
+            "71023": 23,
+            "82037": 22,
+            "93047": 23
+          }
+        },
+        "adapter": {
+          "n": 144,
+          "correct": 77,
+          "choice_correct": 33,
+          "groups": 36,
+          "complete_groups": 2,
+          "per_seed": {
+            "71023": 27,
+            "82037": 22,
+            "93047": 28
+          }
+        }
+      }
+    },
+    {
+      "job": "6b1d0bab83f78225c4a0a1df",
+      "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+      "elapsed_seconds": 316.68,
+      "commands": [
+        {
+          "command": [
+            "python",
+            "projects/posttraining/experiment.py",
+            "gpt",
+            "--suite",
+            "probes",
+            "--split",
+            "dev",
+            "--steps",
+            "2205",
+            "--train-worlds",
+            "576",
+            "--worlds",
+            "12",
+            "--out",
+            "{out}/run",
+            "--learning-rate",
+            "0.0001"
+          ],
+          "seconds": 313.58
+        }
+      ],
+      "description": "Two binary questions on normalized clauses",
+      "train_rows": 1764,
+      "steps": 2205,
+      "learning_rate": 0.0001,
+      "train_sha256": "e0f58a6309019b561f872a93c8981e50af9fe4e9b0b31b1e6ca9fda16ec497fa",
+      "metrics": {
+        "base": {
+          "n": 144,
+          "correct": 72,
+          "choice_correct": 54,
+          "groups": 36,
+          "complete_groups": 9,
+          "per_seed": {
+            "71023": 24,
+            "82037": 24,
+            "93047": 24
+          }
+        },
+        "adapter": {
+          "n": 144,
+          "correct": 72,
+          "choice_correct": 0,
+          "groups": 36,
+          "complete_groups": 3,
+          "per_seed": {
+            "71023": 24,
+            "82037": 24,
+            "93047": 24
+          }
+        }
+      },
+      "probes": {
+        "base": {
+          "n": 16,
+          "correct": 8,
+          "choice_correct": 8,
+          "groups": 4,
+          "complete_groups": 1,
+          "per_seed": {
+            "71023": 8
+          }
+        },
+        "adapter": {
+          "n": 16,
+          "correct": 8,
+          "choice_correct": 8,
+          "groups": 4,
+          "complete_groups": 0,
+          "per_seed": {
+            "71023": 8
+          }
+        }
+      }
+    }
+  ],
+  "supplemental_dataset_revision": "0197ccae69bdd7938c69f7f1803ca6198c607fc3"
+}

@@ -54,11 +54,11 @@ base_commit: "b33183caa566f75af85d7d9d71b53f28ac91bd47"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: "bash specwitness/configs/reproduce-challenge.sh sdivyanshu90/specwitness-halo"
+  command: "python -c 'from huggingface_hub import snapshot_download as d; import subprocess,sys,tempfile; p=d(\"sdivyanshu90/specwitness-halo-data\",repo_type=\"dataset\",revision=\"0ebc4d4fbad09859d2c49858014b9d2fa4657a9d\",allow_patterns=[\"runner/**\"],local_dir=tempfile.mkdtemp(),token=False)+\"/runner\"; a=d(\"sdivyanshu90/specwitness-halo\",revision=\"88b228883b3871100fb36e23dc8ea7c5316b7cfb\",token=False,allow_patterns=[\"adapter*\"]); subprocess.run([\"bash\",p+\"/specwitness/configs/reproduce-challenge.sh\",a],cwd=p,check=True)'"
   config: "specwitness/configs/qwen3-4b-sft.yaml"
   gpus: 1           # GPUs it needs, 1 to 8, on one node
   hardware: "RTX 6000 PRO"      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: 5.7      # Measured two-arm GPU evaluation. Clean replay adds local data and scoring work.
+  minutes: 8      # Measured two-arm GPU evaluation. Clean replay adds local data and scoring work.
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -152,19 +152,21 @@ final_review: true
 #      https://huggingface.co/ address here. An archive under 10 MB can be committed instead: list its path,
 #      for example trajectories.tar.gz.
 trajectories: []
-builds_on: []       # anyone else's published work you reused. You only get credit for what you add on top.
+builds_on: ["White Circle Halo 1.3.0", "Qwen/Qwen3-4B-Instruct-2507", "Hugging Face Transformers and PEFT", "Gemma 3 27B and GPT-OSS 20B via OpenRouter", "Qwen3 30B A3B via Nebius Token Factory"]       # anyone else's published work you reused. You only get credit for what you add on top.
 writeup: "https://huggingface.co/spaces/sdivyanshu90/specwitness-halo"
                     # without signing in. Required with final_review: true. Keep it online until results
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
                     # a "Platforms used" section.
-artifacts: ["artifacts/partner-audit"]       # paths with logs, traces or profiles
-agents: []          # coding agents used: - {name: "Claude Code", model: "..."}
-notes: "Development only across seeds 73, 193 and 911. The base detected 128/288 regressions and falsely accused 108/144 controls. Step 216 detected 269/288 and falsely accused 11/144. Final model revision 88b228883b3871100fb36e23dc8ea7c5316b7cfb and dataset revision 1f8c657243225c148d073b02982673f63a33c722."
+artifacts: ["artifacts/partner-audit", "artifacts/anonymous-replay"]       # paths with logs, traces or profiles
+agents: [{name: "Codex", model: "GPT-6"}]          # coding agents used: - {name: "Claude Code", model: "..."}
+notes: "Development only across seeds 73, 193 and 911. The base detected 128/288 regressions and falsely accused 108/144 controls. Step 216 detected 269/288 and falsely accused 11/144. Final model revision 88b228883b3871100fb36e23dc8ea7c5316b7cfb and dataset revision 1f8c657243225c148d073b02982673f63a33c722. The signed-out rerun scores the released step-216 adapter and the pinned Qwen base from the same checkout. The first GPU evaluation took 5.7 minutes. The independent replay took 425 seconds including setup."
 limitations: "The method assumes bounded executable domains. The public prepass scans the domain before selecting three probes. The deterministic literal-replacement comparator detected 120/192 held-out regressions and falsely accused 48/96 controls. Step 216 still falsely accused 38/288 held-out controls."
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
 extra:
   model: "Qwen/Qwen3-4B-Instruct-2507"
+  replay_job: "6b1d048c83f78225c4a08b75"
   assertion_audit: "On 45 assertions from 24 held-out task groups, two OpenRouter reviewers and a Nebius repair model raised exact assertions from 24 to 33. Applying the Nebius model on every case yielded 34. Both reviewers had to accept to keep an assertion. Otherwise the rule routed it to the independently generated correction. All 45 corrections were generated for comparison. Replay selected 20 of them, correcting nine original errors with zero exact assertions lost. This follow-up selected up to one exact and one incorrect assertion per group from the frozen seed-73 step-216 ledger. The sample deliberately overrepresents errors. It measures assertion repair, a different outcome from the original regression-detection benchmark."
+  public_run_record: "https://github.com/sdivyanshu90/halo/blob/work/artifacts/anonymous-replay/run.json"

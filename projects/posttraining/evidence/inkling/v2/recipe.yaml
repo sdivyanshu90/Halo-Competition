@@ -1,0 +1,42 @@
+# experiment.py regenerates this recipe. The local model snapshot and temporary
+# data and output paths are represented here by the Hub ID and scratch paths.
+assistant_message_template: <|message_model|>
+conversation_field: messages
+dataloader_num_workers: 0
+dataset:
+- scratch/data
+dataset_num_proc: 1
+eval_steps: 500
+eval_strategy: 'no'
+gradient_accumulation_steps: 1
+gradient_checkpointing: false
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+learning_rate: 0.0002
+logging_steps: 8
+lora_alpha: 16
+lora_dropout: 0.0
+lora_r: 8
+lora_target_modules: .*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear
+lr_scheduler_type: cosine
+max_length: 512
+max_steps: 270
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+moe_balancing: none
+num_train_epochs: 1.0
+output_dir: scratch/adapter
+packing: false
+pad_token: <|endoftext|>
+per_device_eval_batch_size: 1
+per_device_train_batch_size: 2
+report_to: none
+save_only_model: true
+save_steps: 270
+save_strategy: steps
+save_total_limit: 2
+seed: 73
+test_size: null
+use_liger_kernel: false
+use_peft: true
+warmup_steps: 12
+model_revision: fcd43a4241eb71e9f56f5f4d4bb125438cc613d9

@@ -1,0 +1,50 @@
+{
+  "hf_job_id": "6b1d0532cc12545d6564d721",
+  "status": "COMPLETED",
+  "halo_base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+  "hardware": "RTX 6000 PRO",
+  "model": "mistralai/Ministral-3-14B-Instruct-2512-BF16",
+  "command": "python -c 'from huggingface_hub import snapshot_download as d; import subprocess,sys,os; p=d(\"sdivyanshu90/datasuture-mistral-data\",repo_type=\"dataset\",token=False,revision=\"4c7b0313c01f3341c56e0673d2edeff1e391bbec\",allow_patterns=[\"runner/**\",\"evidence/**\",\"evaluation/transfer.jsonl\"]); [subprocess.run([sys.executable,p+\"/runner/run.py\",\"live\"],env={**os.environ,\"MODEL\":arm},check=True) for arm in [\"base\",\"sdivyanshu90/datasuture-ministral-14b\"]]'",
+  "elapsed_seconds": 170.79,
+  "seeds": [
+    73,
+    193,
+    911
+  ],
+  "counts": [
+    {
+      "arm": "base",
+      "seeds": [
+        73,
+        193,
+        911
+      ],
+      "successes": [
+        0,
+        0,
+        0
+      ],
+      "cases_per_seed": 10,
+      "accuracy": 0.0
+    },
+    {
+      "arm": "layout",
+      "seeds": [
+        73,
+        193,
+        911
+      ],
+      "successes": [
+        7,
+        7,
+        8
+      ],
+      "cases_per_seed": 10,
+      "accuracy": 0.7333333333333333
+    }
+  ],
+  "adapter_revision": "2521a2e1ceeac890ecfcd6ee8da6ce2cd40c19c0",
+  "model_revision": "e4cc03482199411cf0051723b3303e2c6a93c8b6",
+  "tokenizer": "Both arms used the same pinned tokenizer and original settings. Transformers warned about the Mistral regex. No regex override was applied."
+}

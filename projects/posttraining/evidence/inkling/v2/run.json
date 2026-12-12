@@ -1,0 +1,349 @@
+{
+  "model": "thinkingmachines/Inkling-2-Mini",
+  "model_revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+  "gpu": "NVIDIA H200, 595.112.13",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:3defddf3fa00265119fd36cb1914f045ac9ea94c78027fb5acd050e0c30eb112",
+  "training_seed": 73,
+  "adapter_revision": "290992b0cd2aba5a4ee1847cf1f8c556b218f604",
+  "dataset_revision": "0859fae891ed50fea2830336a96cfb0e0717aba4",
+  "checked_splits": {
+    "dev.jsonl": "10d32ed6a9bcf5020a4e0ece5acb980bd7a2c20fe67ac8ecbed56a1793e9cf8a",
+    "test.jsonl": "b34119e0e11650f4b3f859509ba97584f536d59f6c3820cca5306f702c5ad800",
+    "train.jsonl": "e8d754fbf90f62e8053a9bb49c447c4c77420a66def8e0d8e2baa277e4c45720"
+  },
+  "prior_development_runs": [
+    {
+      "job": "6b1d007b83f78225c4a07d7b",
+      "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+      "elapsed_seconds": 273.44,
+      "commands": [
+        {
+          "command": [
+            "python",
+            "projects/posttraining/experiment.py",
+            "inkling",
+            "--steps",
+            "80",
+            "--adapter",
+            "sdivyanshu90/looptutor-inkling-adapter",
+            "--adapter-revision",
+            "d9a89f856730bc12b709c195e70b409bd869ce9f",
+            "--out",
+            "{out}/core"
+          ],
+          "seconds": 123.04
+        },
+        {
+          "command": [
+            "python",
+            "projects/posttraining/experiment.py",
+            "inkling",
+            "--steps",
+            "80",
+            "--adapter",
+            "sdivyanshu90/looptutor-inkling-adapter",
+            "--adapter-revision",
+            "d9a89f856730bc12b709c195e70b409bd869ce9f",
+            "--suite",
+            "v2",
+            "--worlds",
+            "24",
+            "--out",
+            "{out}/run"
+          ],
+          "seconds": 147.01
+        }
+      ],
+      "results": {
+        "base": {
+          "n": 216,
+          "correct": 59,
+          "choice_correct": 59,
+          "groups": 72,
+          "complete_groups": 0,
+          "per_seed": {
+            "1187": 17,
+            "2203": 19,
+            "3299": 23
+          }
+        },
+        "adapter": {
+          "n": 216,
+          "correct": 170,
+          "choice_correct": 170,
+          "groups": 72,
+          "complete_groups": 28,
+          "per_seed": {
+            "1187": 54,
+            "2203": 56,
+            "3299": 60
+          }
+        }
+      }
+    }
+  ],
+  "training_and_development": {
+    "job": "6b1d0264cc12545d6564ceee",
+    "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+    "elapsed_seconds": 408.77,
+    "commands": [
+      {
+        "command": [
+          "python",
+          "projects/posttraining/experiment.py",
+          "inkling",
+          "--suite",
+          "v2",
+          "--split",
+          "dev",
+          "--steps",
+          "270",
+          "--train-worlds",
+          "120",
+          "--worlds",
+          "24",
+          "--out",
+          "{out}/run"
+        ],
+        "seconds": 406.66
+      }
+    ]
+  },
+  "evaluation": {
+    "job": "6b1d0489cc12545d6564d52b",
+    "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+    "elapsed_seconds": 396.39,
+    "commands": [
+      {
+        "command": [
+          "python",
+          "-c",
+          "from huggingface_hub import snapshot_download as d; import subprocess,sys,tempfile; p=d(\"sdivyanshu90/looptutor-inkling-cases\",repo_type=\"dataset\",revision=\"0859fae891ed50fea2830336a96cfb0e0717aba4\",allow_patterns=[\"runner/**\"],local_dir=tempfile.mkdtemp(),token=False)+\"/runner\"; subprocess.run([sys.executable,p+\"/projects/posttraining/experiment.py\",*sys.argv[1:]],check=True)",
+          "inkling",
+          "--suite",
+          "v2",
+          "--split",
+          "test",
+          "--steps",
+          "270",
+          "--train-worlds",
+          "120",
+          "--worlds",
+          "32",
+          "--out",
+          "{out}/run",
+          "--adapter",
+          "sdivyanshu90/looptutor-inkling-adapter",
+          "--adapter-revision",
+          "290992b0cd2aba5a4ee1847cf1f8c556b218f604"
+        ],
+        "seconds": 211.44
+      },
+      {
+        "command": [
+          "python",
+          "-c",
+          "from huggingface_hub import snapshot_download as d; import subprocess,sys,tempfile; p=d(\"sdivyanshu90/looptutor-inkling-cases\",repo_type=\"dataset\",revision=\"0859fae891ed50fea2830336a96cfb0e0717aba4\",allow_patterns=[\"runner/**\"],local_dir=tempfile.mkdtemp(),token=False)+\"/runner\"; subprocess.run([sys.executable,p+\"/projects/posttraining/experiment.py\",*sys.argv[1:]],check=True)",
+          "inkling",
+          "--suite",
+          "v2",
+          "--split",
+          "test",
+          "--steps",
+          "270",
+          "--train-worlds",
+          "120",
+          "--worlds",
+          "32",
+          "--out",
+          "{out}/original",
+          "--adapter",
+          "sdivyanshu90/looptutor-inkling-adapter",
+          "--adapter-revision",
+          "7d98ed31b2198b8884669efde83a792360e574d5"
+        ],
+        "seconds": 182.96
+      }
+    ]
+  },
+  "metrics": {
+    "development": {
+      "base": {
+        "n": 216,
+        "correct": 59,
+        "choice_correct": 59,
+        "groups": 72,
+        "complete_groups": 0,
+        "per_seed": {
+          "1187": 17,
+          "2203": 19,
+          "3299": 23
+        }
+      },
+      "adapter": {
+        "n": 216,
+        "correct": 203,
+        "choice_correct": 203,
+        "groups": 72,
+        "complete_groups": 59,
+        "per_seed": {
+          "1187": 65,
+          "2203": 69,
+          "3299": 69
+        }
+      }
+    },
+    "heldout": {
+      "base": {
+        "n": 288,
+        "correct": 80,
+        "choice_correct": 80,
+        "groups": 96,
+        "complete_groups": 0,
+        "per_seed": {
+          "4217": 29,
+          "5231": 26,
+          "6277": 25
+        }
+      },
+      "adapter": {
+        "n": 288,
+        "correct": 275,
+        "choice_correct": 275,
+        "groups": 96,
+        "complete_groups": 83,
+        "per_seed": {
+          "4217": 92,
+          "5231": 89,
+          "6277": 94
+        }
+      }
+    }
+  },
+  "previous_checkpoint_on_test": {
+    "base": {
+      "n": 288,
+      "correct": 80,
+      "choice_correct": 80,
+      "groups": 96,
+      "complete_groups": 0,
+      "per_seed": {
+        "4217": 29,
+        "5231": 26,
+        "6277": 25
+      }
+    },
+    "adapter": {
+      "n": 288,
+      "correct": 218,
+      "choice_correct": 218,
+      "groups": 96,
+      "complete_groups": 33,
+      "per_seed": {
+        "4217": 74,
+        "5231": 69,
+        "6277": 75
+      }
+    }
+  },
+  "previous_checkpoint_on_dev": {
+    "base": {
+      "n": 216,
+      "correct": 59,
+      "choice_correct": 59,
+      "groups": 72,
+      "complete_groups": 0,
+      "per_seed": {
+        "1187": 17,
+        "2203": 19,
+        "3299": 23
+      }
+    },
+    "adapter": {
+      "n": 216,
+      "correct": 170,
+      "choice_correct": 170,
+      "groups": 72,
+      "complete_groups": 28,
+      "per_seed": {
+        "1187": 54,
+        "2203": 56,
+        "3299": 60
+      }
+    }
+  },
+  "original_checkpoint_reproduced": true,
+  "previous_adapter_revision": "7d98ed31b2198b8884669efde83a792360e574d5",
+  "per_category": {
+    "dev": {
+      "base": {
+        "kind": {
+          "saturated": 9,
+          "propagated": 44,
+          "control": 6
+        },
+        "direction": {
+          "up": 29,
+          "down": 30
+        }
+      },
+      "original": {
+        "kind": {
+          "control": 72,
+          "propagated": 31,
+          "saturated": 67
+        },
+        "direction": {
+          "up": 88,
+          "down": 82
+        }
+      },
+      "revised": {
+        "kind": {
+          "control": 72,
+          "saturated": 69,
+          "propagated": 62
+        },
+        "direction": {
+          "up": 102,
+          "down": 101
+        }
+      }
+    },
+    "test": {
+      "base": {
+        "kind": {
+          "propagated": 49,
+          "control": 14,
+          "saturated": 17
+        },
+        "direction": {
+          "up": 44,
+          "down": 36
+        }
+      },
+      "original": {
+        "kind": {
+          "control": 96,
+          "saturated": 82,
+          "propagated": 40
+        },
+        "direction": {
+          "up": 116,
+          "down": 102
+        }
+      },
+      "revised": {
+        "kind": {
+          "control": 96,
+          "saturated": 92,
+          "propagated": 87
+        },
+        "direction": {
+          "up": 138,
+          "down": 137
+        }
+      }
+    }
+  }
+}

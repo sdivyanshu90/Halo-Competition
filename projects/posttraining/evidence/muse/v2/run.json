@@ -1,0 +1,363 @@
+{
+  "model": "meta-models/Muse-Glimmer-30B",
+  "model_revision": "1297fd7dfeac4598948a5d15886968435c81c2b7",
+  "gpu": "NVIDIA H200, 595.112.13",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:3defddf3fa00265119fd36cb1914f045ac9ea94c78027fb5acd050e0c30eb112",
+  "training_seed": 73,
+  "adapter_revision": "535dad268dc8262e75bc08405e9448483aec7a35",
+  "dataset_revision": "0608ff9e07b244f8659ae65272d4527f78eaa214",
+  "checked_splits": {
+    "challenge.jsonl": "5793579e31ab588a7652dd7e5fc7f81eb41f887a17738e0669bf599d2b286094",
+    "dev.jsonl": "488abc59e1ab320e57ce77cf5620b4448ccb24e2c485d546608c217b98cd6d23",
+    "test.jsonl": "1c1afee12dcfdc5834484d4f8cb8d11517424b2286400d9ceef6c2486205f73c",
+    "train.jsonl": "7ea5c5c018ae63c79003a12067533745cbd8827ac40578e9b6e760318b651741"
+  },
+  "prior_development_runs": [
+    {
+      "job": "6b1cff0c83f78225c4a07528",
+      "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+      "elapsed_seconds": 395.44,
+      "commands": [
+        {
+          "command": [
+            "python",
+            "projects/posttraining/experiment.py",
+            "muse",
+            "--suite",
+            "v2",
+            "--split",
+            "dev",
+            "--steps",
+            "640",
+            "--train-worlds",
+            "192",
+            "--worlds",
+            "16",
+            "--out",
+            "{out}/run"
+          ],
+          "seconds": 391.71
+        }
+      ],
+      "results": {
+        "base": {
+          "n": 96,
+          "correct": 48,
+          "choice_correct": 48,
+          "groups": 48,
+          "complete_groups": 12,
+          "per_seed": {
+            "2027": 16,
+            "2039": 16,
+            "2053": 16
+          }
+        },
+        "adapter": {
+          "n": 96,
+          "correct": 48,
+          "choice_correct": 48,
+          "groups": 48,
+          "complete_groups": 12,
+          "per_seed": {
+            "2027": 16,
+            "2039": 16,
+            "2053": 16
+          }
+        }
+      },
+      "method": "Direct binary route supervision. The adapter returned Y on all 96 development questions."
+    }
+  ],
+  "training_and_development": {
+    "job": "6b1d013083f78225c4a080b4",
+    "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+    "elapsed_seconds": 336.89,
+    "commands": [
+      {
+        "command": [
+          "python",
+          "projects/posttraining/experiment.py",
+          "muse",
+          "--suite",
+          "v2",
+          "--split",
+          "dev",
+          "--steps",
+          "600",
+          "--train-worlds",
+          "160",
+          "--worlds",
+          "16",
+          "--out",
+          "{out}/run"
+        ],
+        "seconds": 334.07
+      }
+    ]
+  },
+  "evaluation": {
+    "job": "6b1d03df83f78225c4a08968",
+    "halo_base": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+    "elapsed_seconds": 385.01,
+    "commands": [
+      {
+        "command": [
+          "python",
+          "-c",
+          "from huggingface_hub import snapshot_download as d; import subprocess,sys,tempfile; p=d(\"sdivyanshu90/visualdelta-muse-cases\",repo_type=\"dataset\",revision=\"0608ff9e07b244f8659ae65272d4527f78eaa214\",allow_patterns=[\"runner/**\"],local_dir=tempfile.mkdtemp(),token=False)+\"/runner\"; subprocess.run([sys.executable,p+\"/projects/posttraining/experiment.py\",*sys.argv[1:]],check=True)",
+          "muse",
+          "--suite",
+          "v2",
+          "--split",
+          "test",
+          "--steps",
+          "600",
+          "--train-worlds",
+          "160",
+          "--worlds",
+          "32",
+          "--out",
+          "{out}/run",
+          "--adapter",
+          "sdivyanshu90/visualdelta-muse-adapter",
+          "--adapter-revision",
+          "535dad268dc8262e75bc08405e9448483aec7a35"
+        ],
+        "seconds": 129.48
+      },
+      {
+        "command": [
+          "python",
+          "-c",
+          "from huggingface_hub import snapshot_download as d; import subprocess,sys,tempfile; p=d(\"sdivyanshu90/visualdelta-muse-cases\",repo_type=\"dataset\",revision=\"0608ff9e07b244f8659ae65272d4527f78eaa214\",allow_patterns=[\"runner/**\"],local_dir=tempfile.mkdtemp(),token=False)+\"/runner\"; subprocess.run([sys.executable,p+\"/projects/posttraining/experiment.py\",*sys.argv[1:]],check=True)",
+          "muse",
+          "--suite",
+          "v2",
+          "--split",
+          "challenge",
+          "--steps",
+          "600",
+          "--train-worlds",
+          "160",
+          "--worlds",
+          "16",
+          "--out",
+          "{out}/challenge",
+          "--adapter",
+          "sdivyanshu90/visualdelta-muse-adapter",
+          "--adapter-revision",
+          "535dad268dc8262e75bc08405e9448483aec7a35"
+        ],
+        "seconds": 67.37
+      },
+      {
+        "command": [
+          "python",
+          "-c",
+          "from huggingface_hub import snapshot_download as d; import subprocess,sys,tempfile; p=d(\"sdivyanshu90/visualdelta-muse-cases\",repo_type=\"dataset\",revision=\"0608ff9e07b244f8659ae65272d4527f78eaa214\",allow_patterns=[\"runner/**\"],local_dir=tempfile.mkdtemp(),token=False)+\"/runner\"; subprocess.run([sys.executable,p+\"/projects/posttraining/experiment.py\",*sys.argv[1:]],check=True)",
+          "muse",
+          "--suite",
+          "v2",
+          "--split",
+          "test",
+          "--steps",
+          "600",
+          "--train-worlds",
+          "160",
+          "--worlds",
+          "32",
+          "--out",
+          "{out}/swapped",
+          "--adapter",
+          "sdivyanshu90/visualdelta-muse-adapter",
+          "--adapter-revision",
+          "535dad268dc8262e75bc08405e9448483aec7a35",
+          "--vision-control",
+          "swapped"
+        ],
+        "seconds": 91.27
+      },
+      {
+        "command": [
+          "python",
+          "-c",
+          "from huggingface_hub import snapshot_download as d; import subprocess,sys,tempfile; p=d(\"sdivyanshu90/visualdelta-muse-cases\",repo_type=\"dataset\",revision=\"0608ff9e07b244f8659ae65272d4527f78eaa214\",allow_patterns=[\"runner/**\"],local_dir=tempfile.mkdtemp(),token=False)+\"/runner\"; subprocess.run([sys.executable,p+\"/projects/posttraining/experiment.py\",*sys.argv[1:]],check=True)",
+          "muse",
+          "--suite",
+          "v2",
+          "--split",
+          "test",
+          "--steps",
+          "600",
+          "--train-worlds",
+          "160",
+          "--worlds",
+          "32",
+          "--out",
+          "{out}/blank",
+          "--adapter",
+          "sdivyanshu90/visualdelta-muse-adapter",
+          "--adapter-revision",
+          "535dad268dc8262e75bc08405e9448483aec7a35",
+          "--vision-control",
+          "blank"
+        ],
+        "seconds": 93.46
+      }
+    ]
+  },
+  "metrics": {
+    "development": {
+      "base": {
+        "n": 96,
+        "correct": 49,
+        "choice_correct": 27,
+        "groups": 48,
+        "complete_groups": 12,
+        "per_seed": {
+          "2027": 16,
+          "2039": 15,
+          "2053": 18
+        }
+      },
+      "adapter": {
+        "n": 96,
+        "correct": 96,
+        "choice_correct": 96,
+        "groups": 48,
+        "complete_groups": 48,
+        "per_seed": {
+          "2027": 32,
+          "2039": 32,
+          "2053": 32
+        }
+      }
+    },
+    "heldout": {
+      "base": {
+        "n": 192,
+        "correct": 108,
+        "choice_correct": 57,
+        "groups": 96,
+        "complete_groups": 29,
+        "per_seed": {
+          "7039": 38,
+          "8053": 35,
+          "9041": 35
+        }
+      },
+      "adapter": {
+        "n": 192,
+        "correct": 191,
+        "choice_correct": 190,
+        "groups": 96,
+        "complete_groups": 95,
+        "per_seed": {
+          "7039": 63,
+          "8053": 64,
+          "9041": 64
+        }
+      }
+    },
+    "challenge": {
+      "base": {
+        "n": 96,
+        "correct": 50,
+        "choice_correct": 30,
+        "groups": 48,
+        "complete_groups": 14,
+        "per_seed": {
+          "11131": 19,
+          "12227": 16,
+          "13337": 15
+        }
+      },
+      "adapter": {
+        "n": 96,
+        "correct": 96,
+        "choice_correct": 96,
+        "groups": 48,
+        "complete_groups": 48,
+        "per_seed": {
+          "11131": 32,
+          "12227": 32,
+          "13337": 32
+        }
+      }
+    }
+  },
+  "image_controls": {
+    "run": {
+      "base": {
+        "n": 192,
+        "decisions": 108,
+        "choice": 57,
+        "different_view_n": 96,
+        "different_view_correct": 52,
+        "opposite_label_correct": 100,
+        "opposite_gap_correct": 51
+      },
+      "adapter": {
+        "n": 192,
+        "decisions": 191,
+        "choice": 190,
+        "different_view_n": 96,
+        "different_view_correct": 95,
+        "opposite_label_correct": 97,
+        "opposite_gap_correct": 49
+      }
+    },
+    "challenge": {
+      "base": {
+        "n": 96,
+        "decisions": 50,
+        "choice": 30
+      },
+      "adapter": {
+        "n": 96,
+        "decisions": 96,
+        "choice": 96
+      }
+    },
+    "swapped": {
+      "base": {
+        "n": 192,
+        "decisions": 99,
+        "choice": 44,
+        "different_view_n": 96,
+        "different_view_correct": 42,
+        "opposite_label_correct": 111,
+        "opposite_gap_correct": 55
+      },
+      "adapter": {
+        "n": 192,
+        "decisions": 96,
+        "choice": 50,
+        "different_view_n": 96,
+        "different_view_correct": 0,
+        "opposite_label_correct": 192,
+        "opposite_gap_correct": 192
+      }
+    },
+    "blank": {
+      "base": {
+        "n": 192,
+        "decisions": 94,
+        "choice": 46,
+        "different_view_n": 96,
+        "different_view_correct": 47,
+        "opposite_label_correct": 96,
+        "opposite_gap_correct": 49
+      },
+      "adapter": {
+        "n": 192,
+        "decisions": 96,
+        "choice": 48,
+        "different_view_n": 96,
+        "different_view_correct": 48,
+        "opposite_label_correct": 96,
+        "opposite_gap_correct": 47
+      }
+    }
+  }
+}

@@ -54,11 +54,11 @@ base_commit: "b33183caa566f75af85d7d9d71b53f28ac91bd47"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: "python -c 'from huggingface_hub import snapshot_download as d; import subprocess,sys; p=d(\"sdivyanshu90/datasuture-mistral-data\",repo_type=\"dataset\",revision=\"4c7b0313c01f3341c56e0673d2edeff1e391bbec\",allow_patterns=[\"runner/**\",\"evidence/**\",\"evaluation/transfer.jsonl\"]); subprocess.run([sys.executable,p+\"/runner/run.py\",sys.argv[1]],check=True)' replay"       # ONE command that reproduces your result
+  command: "python -c 'from huggingface_hub import snapshot_download as d; import subprocess,sys,os; p=d(\"sdivyanshu90/datasuture-mistral-data\",repo_type=\"dataset\",token=False,revision=\"4c7b0313c01f3341c56e0673d2edeff1e391bbec\",allow_patterns=[\"runner/**\",\"evidence/**\",\"evaluation/transfer.jsonl\"]); [subprocess.run([sys.executable,p+\"/runner/run.py\",\"live\"],env={**os.environ,\"MODEL\":arm},check=True) for arm in [\"base\",\"sdivyanshu90/datasuture-ministral-14b\"]]'"       # ONE command that reproduces your result
   config: "datasuture/configs/ministral-sft.yaml"        # path of the configuration it uses, if any
   gpus: 1           # GPUs it needs, 1 to 8, on one node
   hardware: "RTX 6000 PRO"      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: 1     # how long the command takes on that hardware
+  minutes: 3     # how long the command takes on that hardware
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -107,11 +107,11 @@ optimization:
 # 5. Post-training tracks                                                                         (ft-* only)
 # ------------------------------------------------------------------------------------------------------------
 finetune:
-  checkpoint: "sdivyanshu90/datasuture-ministral-14b"        # HuggingFace repo with your checkpoint or adapter. Private while you work;
+  checkpoint: "https://huggingface.co/sdivyanshu90/datasuture-ministral-14b"        # HuggingFace repo with your checkpoint or adapter. Private while you work;
                         # make it public for your final submission.
   recipe: "datasuture/configs/ministral-sft.yaml"            # path of the Halo config you trained with
   command: "bash datasuture/configs/train-selected.sh /tmp/datasuture-ministral-train"           # the training command you ran. Its seed goes in result.seed.
-  dataset: "sdivyanshu90/datasuture-mistral-data"           # where your FULL training dataset is, on HuggingFace
+  dataset: "https://huggingface.co/datasets/sdivyanshu90/datasuture-mistral-data"           # where your FULL training dataset is, on HuggingFace
   dataset_code: "datasuture/layout_training.py"      # path of the code that generated it
   generated_with: []    # models that generated the data, each as "<service>: <model>"
   eval_command: "python -c 'from huggingface_hub import snapshot_download as d; import subprocess,sys; p=d(\"sdivyanshu90/datasuture-mistral-data\",repo_type=\"dataset\",revision=\"4c7b0313c01f3341c56e0673d2edeff1e391bbec\",allow_patterns=[\"runner/**\",\"evidence/**\",\"evaluation/transfer.jsonl\"]); subprocess.run([sys.executable,p+\"/runner/run.py\",sys.argv[1]],check=True)' live"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
@@ -162,9 +162,9 @@ writeup: "https://huggingface.co/spaces/sdivyanshu90/datasuture-mistral"        
                     # a "Platforms used" section.
 artifacts: ["datasuture/evidence/"]       # paths with logs, traces or profiles
 agents: [{name: "OpenAI Codex", model: "GPT-6"}]          # coding agents used: - {name: "Claude Code", model: "..."}
-notes: "One minute covers clean reproduction with a live seed. See the supporting report for the larger test and all decoder trials."           # free form: anything else the judges should know
-limitations: "Synthetic data; transfer has two domains. With formatting tolerance, both models repaired 10 of 18 transfer queries. Core rules are strong."     # free form: where it does not help, what it costs, what you did not test
+notes: "The strict scorer gave 0/30 for the base and 22/30 for the adapter. With formatting tolerance each repaired 10/18 broken queries. The 630-row synthetic curriculum was checked against an execution oracle."           # free form: anything else the judges should know
+limitations: "Transfer covers two synthetic domains. With formatting tolerance both models repaired 10 of 18 broken queries. The strict score includes formatting and decisions to leave queries intact or request clarification."     # free form: where it does not help, what it costs, what you did not test
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
-extra: {model: "mistralai/Ministral-3-14B-Instruct-2512-BF16"}           # for example {model: "openai/gpt-oss-20b", reference_row: "gpt-oss-20b-sft-ep8"}
+extra: {public_run_record: "https://github.com/sdivyanshu90/halo/blob/datasuture-ft-mistral/datasuture/evidence/live-replay.json", replay_job: "6b1d0532cc12545d6564d721", model: "mistralai/Ministral-3-14B-Instruct-2512-BF16"}           # for example {model: "openai/gpt-oss-20b", reference_row: "gpt-oss-20b-sft-ep8"}

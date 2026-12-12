@@ -1,0 +1,57 @@
+{
+  "hf_job_id": "6b1d048c83f78225c4a08b75",
+  "status": "COMPLETED",
+  "halo_base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+  "hardware": "RTX 6000 PRO",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "command": "python -c 'from huggingface_hub import snapshot_download as d; import subprocess,sys,tempfile; p=d(\"sdivyanshu90/specwitness-halo-data\",repo_type=\"dataset\",revision=\"0ebc4d4fbad09859d2c49858014b9d2fa4657a9d\",allow_patterns=[\"runner/**\"],local_dir=tempfile.mkdtemp(),token=False)+\"/runner\"; a=d(\"sdivyanshu90/specwitness-halo\",revision=\"88b228883b3871100fb36e23dc8ea7c5316b7cfb\",token=False,allow_patterns=[\"adapter*\"]); subprocess.run([\"bash\",p+\"/specwitness/configs/reproduce-challenge.sh\",a],cwd=p,check=True)'",
+  "elapsed_seconds": 424.77,
+  "seeds": [
+    73,
+    193,
+    911
+  ],
+  "counts": {
+    "base": {
+      "73": {
+        "tasks": 288,
+        "regression_tasks": 192,
+        "detected_tasks": 51,
+        "false_accusations": 36
+      },
+      "193": {
+        "tasks": 288,
+        "regression_tasks": 192,
+        "detected_tasks": 51,
+        "false_accusations": 35
+      },
+      "911": {
+        "tasks": 288,
+        "regression_tasks": 192,
+        "detected_tasks": 52,
+        "false_accusations": 36
+      }
+    },
+    "adapter": {
+      "73": {
+        "tasks": 288,
+        "regression_tasks": 192,
+        "detected_tasks": 160,
+        "false_accusations": 13
+      },
+      "193": {
+        "tasks": 288,
+        "regression_tasks": 192,
+        "detected_tasks": 160,
+        "false_accusations": 12
+      },
+      "911": {
+        "tasks": 288,
+        "regression_tasks": 192,
+        "detected_tasks": 160,
+        "false_accusations": 13
+      }
+    }
+  }
+}

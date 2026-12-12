@@ -1,0 +1,142 @@
+{
+  "model": "nvidia/OpenReasoning-Nemotron-1.5B",
+  "base_revision": "f7e9c457f57387ce4eefa856795a5afa0622ec56",
+  "adapter_revision": "7bd283b0414f6d8c853289d2a188957889da9059",
+  "dataset_revision": "063c577271877080d6574f0e33bf4a4d9efd0983",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "training_seed": 73,
+  "development_runs": [
+    {
+      "job": "6b1cfe80cc12545d6564bcd5",
+      "halo_base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+      "elapsed_seconds": 83.28,
+      "commands": [
+        {
+          "command": [
+            "python",
+            "projects/rewind/reproduce.py",
+            "train",
+            "--out",
+            "{out}/training"
+          ],
+          "seconds": 66.51
+        },
+        {
+          "command": [
+            "python",
+            "projects/rewind/reproduce.py",
+            "eval",
+            "--out",
+            "{out}/evaluation",
+            "--split",
+            "dev",
+            "--adapter",
+            "{out}/training/adapter/checkpoint-288"
+          ],
+          "seconds": 14.12
+        }
+      ]
+    },
+    {
+      "job": "6b1cff2283f78225c4a07601",
+      "halo_base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+      "elapsed_seconds": 90.1,
+      "commands": [
+        {
+          "command": [
+            "python",
+            "projects/rewind/reproduce.py",
+            "train",
+            "--out",
+            "{out}/training"
+          ],
+          "seconds": 72.86
+        },
+        {
+          "command": [
+            "python",
+            "projects/rewind/reproduce.py",
+            "eval",
+            "--out",
+            "{out}/evaluation",
+            "--split",
+            "dev",
+            "--adapter",
+            "{out}/training/adapter/checkpoint-288"
+          ],
+          "seconds": 14.6
+        }
+      ]
+    }
+  ],
+  "test": {
+    "job": "6b1d002e83f78225c4a07b78",
+    "halo_base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "elapsed_seconds": 28.09,
+    "commands": [
+      {
+        "command": [
+          "python",
+          "projects/rewind/reproduce.py",
+          "eval",
+          "--out",
+          "{out}/evaluation",
+          "--split",
+          "heldout",
+          "--adapter-revision",
+          "7bd283b0414f6d8c853289d2a188957889da9059"
+        ],
+        "seconds": 26.95
+      }
+    ]
+  },
+  "counts": {
+    "base": {
+      "predicted": 120,
+      "knowledge_only": 120,
+      "interval_only": 336,
+      "document_correct": 408,
+      "paired_correct": 0,
+      "by_profile": {
+        "expires": 24,
+        "first_available": 24,
+        "new_cutoff": 24,
+        "one_day": 0,
+        "opens": 24,
+        "replacement": 24,
+        "same_winner": 0,
+        "still_empty": 0
+      }
+    },
+    "adapter": {
+      "predicted": 383,
+      "knowledge_only": 120,
+      "interval_only": 336,
+      "document_correct": 1535,
+      "paired_correct": 191,
+      "by_profile": {
+        "expires": 48,
+        "first_available": 48,
+        "new_cutoff": 48,
+        "one_day": 48,
+        "opens": 48,
+        "replacement": 47,
+        "same_winner": 48,
+        "still_empty": 48
+      }
+    }
+  },
+  "source_hashes": {
+    "reproduce.py": "87281f946460b01effb102c82cee5865daff32a03b70ddf61a1cda04035d4d2d",
+    "histories.py": "c9eb464e43a5fd8d7c32212ced2c4add4f37d817ca2bd25995ef4b97fd3fd627",
+    "test_protocol.py": "afa8ae1b8f13cd42a1e0a7b121eeb4411d506829d8e89ca90359e8561d5fcba6",
+    "rewind.py": "ecfa4803f260721989eefef0feaca036b52d3b8a12f4dba709335fe768ce119d",
+    "notice_ranker.py": "7d1517414dda30d31724bb893e6a103088d770a3714068a7cd880f7e9ced4704"
+  },
+  "independent_recheck": {
+    "job": "6b1d048c83f78225c4a08b75",
+    "image_digest": "828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "same_predictions": true
+  }
+}

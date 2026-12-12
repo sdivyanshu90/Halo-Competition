@@ -1,0 +1,43 @@
+# experiment.py regenerates this recipe. The local model snapshot and temporary
+# data and output paths are represented here by the Hub ID and scratch paths.
+assistant_message_template: <|start|>assistant
+chat_template: jinja-templates/muse-glimmer/muse-glimmer-reasoning-effort.jinja
+conversation_field: messages
+dataloader_num_workers: 0
+dataset:
+- scratch/data
+dataset_num_proc: 1
+eval_steps: 500
+eval_strategy: 'no'
+force_chat_template: true
+gradient_accumulation_steps: 1
+gradient_checkpointing: false
+gradient_checkpointing_kwargs:
+  use_reentrant: false
+images_field: images
+learning_rate: 0.0001
+logging_first_step: true
+logging_steps: 8
+lora_alpha: 32
+lora_r: 16
+lora_target_modules: .*(language_model\.layers\.\d+\.self_attn\.(q_proj|v_proj|o_proj)|vision_tower\.layers\.\d+\.attn\.(q_proj|v_proj|proj))
+lr_scheduler_type: cosine
+max_length: 2048
+max_steps: 600
+model_name_or_path: meta-models/Muse-Glimmer-30B
+model_revision: 1297fd7dfeac4598948a5d15886968435c81c2b7
+num_train_epochs: 1.0
+output_dir: scratch/adapter
+packing: false
+per_device_eval_batch_size: 2
+per_device_train_batch_size: 1
+report_to: none
+save_only_model: true
+save_steps: 600
+save_strategy: steps
+save_total_limit: 3
+seed: 73
+test_size: null
+use_liger_kernel: false
+use_peft: true
+warmup_steps: 25

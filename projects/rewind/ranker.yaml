@@ -12,18 +12,18 @@ lora_dropout: 0.0
 lora_target_modules: [q_proj, v_proj]
 use_liger_kernel: false
 bf16: true
-gradient_checkpointing: true
+gradient_checkpointing: false
 max_length: 384
 packing: false
 test_size: null
-per_device_train_batch_size: 1
-gradient_accumulation_steps: 2
-max_steps: 128
+per_device_train_batch_size: 4
+gradient_accumulation_steps: 1
+max_steps: 288
 learning_rate: 0.0004
 warmup_steps: 4
 logging_steps: 12
 save_strategy: steps
-save_steps: 128
+save_steps: 288
 save_only_model: true
 dataset_num_proc: 1
 dataloader_num_workers: 0
