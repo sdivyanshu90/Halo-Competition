@@ -1,0 +1,23 @@
+{
+  "fork": {
+    "seconds": 18.54,
+    "exit_code": 0,
+    "summary": [
+      "5 passed, 44 warnings in 16.17s"
+    ]
+  },
+  "spawn": {
+    "seconds": 142.74,
+    "exit_code": 0,
+    "summary": [
+      "5 passed, 17 warnings in 140.43s (0:02:20)"
+    ]
+  },
+  "forkserver": {
+    "seconds": 143.5,
+    "exit_code": 0,
+    "summary": [
+      "5 passed, 17 warnings in 140.99s (0:02:20)"
+    ]
+  }
+}

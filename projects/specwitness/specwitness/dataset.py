@@ -5,7 +5,7 @@ import random
 from collections import Counter, defaultdict
 
 from .evaluation import ERRORS, REGRESSIONS, inspect, parse_json, score
-from .generation import CHALLENGE_FAMILIES, FAMILIES, VARIANTS, Task, digest, families_for
+from .generation import CHALLENGE_FAMILIES, FAMILIES, TRANSFER_FAMILIES, VARIANTS, Task, digest, families_for
 from .specification import same
 
 SCHEMA = 1
@@ -75,11 +75,11 @@ def load_bundle(path):
         raise ValueError("bundle does not match its manifest")
 
     ids = set()
-    for row, fixture in zip(public, private):
+    for row, fixture in zip(public, private, strict=True):
         task = Task(fixture["family"], fixture["cutoff"], fixture["variant"], fixture.get("direction", 0))
         split = fixture["split"]
         if split == "challenge":
-            allowed_families, allowed_directions = CHALLENGE_FAMILIES, {-1, 1}
+            allowed_families, allowed_directions = CHALLENGE_FAMILIES + TRANSFER_FAMILIES, {-1, 1}
         elif split == "fresh":
             allowed_families, allowed_directions = FAMILIES["test"], {0}
         elif split in FAMILIES:
@@ -244,13 +244,13 @@ def training_rows(records, split, budget, pairing="none", seed=73):
             partner = group if pairing == "counterfactual" else members[(index + 1) % len(members)]
             pairs.append([group["correct"], partner["counterfactual"]])
         if teaching:
-            for first, second in zip(members[::2], members[1::2]):
+            for first, second in zip(members[::2], members[1::2], strict=False):
                 for label in ("correct", "counterfactual"):
                     pairs.append([first[label], second[label]])
         for pair in pairs:
             if rng.choice((False, True)):
                 pair.reverse()
-            problems, answers = zip(*pair)
+            problems, answers = zip(*pair, strict=True)
             yield {"messages": [
                 {"role": "system", "content": pair_prompt},
                 {"role": "user", "content": json.dumps(

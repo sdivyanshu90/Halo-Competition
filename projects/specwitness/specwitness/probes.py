@@ -68,7 +68,7 @@ def numbers(rules):
     return {int(number) for rule in rules.values() for number in re.findall(r"\b\d+\b", rule)}
 
 
-def shortlist(problem, budget):
+def shortlist(problem, budget, *, ensure_change=False):
     """Scan bounded public code and pick a revised boundary, opposite side and guard flip."""
     if not 1 <= budget <= 3:
         raise ValueError("one to three probes are supported")
@@ -120,6 +120,12 @@ def shortlist(problem, budget):
                     not row["differs"], *boundary(row))
 
         chosen.append(min(remaining, key=guard))
+    # The first two slots stay fixed. Trade a redundant guard for a concrete
+    # change only if every selected input produces identical public outputs.
+    if ensure_change and len(chosen) == 3 and not any(row["differs"] for row in chosen):
+        changed_rows = [row for row in records if row["differs"]]
+        if changed_rows:
+            chosen[2] = min(changed_rows, key=boundary)
     return [row["inputs"] for row in chosen], {"scanned_inputs": len(records),
                                               "public_program_calls": 2 * len(records)}
 
@@ -160,18 +166,20 @@ def messages(problem, inputs, features=False):
             {"role": "user", "content": json.dumps(visible, sort_keys=True)}]
 
 
-def prepared_inputs(problem, features):
-    inputs, cost = shortlist(problem, budget=3)
+def prepared_inputs(problem, features, *, ensure_change=False):
+    inputs, cost = shortlist(problem, budget=3, ensure_change=ensure_change)
     if features:
         random.Random(digest(problem)).shuffle(inputs)
     return inputs, cost
 
 
-def fit_and_prompts(records, split, features=False):
+def fit_and_prompts(records, split, features=False, *, ensure_change=False):
     for partition, task, problem in records:
         if partition != split:
             continue
-        inputs, cost = prepared_inputs(problem, features)
+        if split == "train" and ensure_change:
+            raise ValueError("training rows use the original probe distribution")
+        inputs, cost = prepared_inputs(problem, features, ensure_change=ensure_change)
         if split == "train":
             domain, _, truth = inspect(task)
             orders = [inputs]

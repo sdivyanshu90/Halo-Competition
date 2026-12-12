@@ -88,7 +88,10 @@ def predict(args):
     if args.adapter:
         from peft import PeftModel
 
-        model = PeftModel.from_pretrained(model, args.adapter)
+        # This command evaluates the earlier probe study. The Hub now hosts a different adapter.
+        legacy = "sdivyanshu90/specwitness-halo"
+        pinned = {"revision": "88b228883b3871100fb36e23dc8ea7c5316b7cfb"} if args.adapter == legacy else {}
+        model = PeftModel.from_pretrained(model, args.adapter, **pinned)
     model.eval()
     eos = model.generation_config.eos_token_id
     stop_ids = set(eos if isinstance(eos, list) else (eos,))

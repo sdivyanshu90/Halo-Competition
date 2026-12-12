@@ -1,0 +1,88 @@
+{
+  "comparison": {
+    "job_id": "6b1d841983f78225c4a19fa9",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 402.69,
+    "step_seconds": [
+      400.06
+    ]
+  },
+  "comparison_archive_sha256": "e1040eebf2db6eb1cc56897000147ec543d2ff8f17425e699fa9f0bb9bbc4613",
+  "edge_checks": {
+    "job_id": "6b1d83efcc12545d6565d665",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 606.81,
+    "step_seconds": [
+      34.61,
+      569.42
+    ]
+  },
+  "start_methods": {
+    "job_id": "6b1d8699cc12545d6565d86b",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 307.63,
+    "step_seconds": [
+      304.84
+    ]
+  },
+  "common_commit": "9503652dd8c6902db6f282b9e8003f995ea325f5",
+  "standalone": {
+    "job_id": "6b1d870bcc12545d6565d8de",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 975.2,
+    "step_seconds": [
+      972.47
+    ]
+  },
+  "before_dictionary": {
+    "source": "https://github.com/sdivyanshu90/halo/blob/2fc31106709441b889e9c5376c4d785db9292322/artifacts/arrowflow/result.json",
+    "candidate": "27a6b5108cc16ba5af37e15336c674c4ff9bb7ff",
+    "gain": 1.740508770553343
+  },
+  "local_single_cpu_check_sha256": "d51a080a6203aadfcf6bb042c5963717c1a93c114e91cbfef7ed121a07b34231",
+  "earlier": {
+    "job_id": "6b1d5ddacc12545d6565b59c",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 439.66,
+    "step_seconds": [
+      438.45
+    ]
+  },
+  "earlier_archive_sha256": "eb0df258aaf15c1c0bdf80f09e8687fd1dd9a0061f6fd2633eb11569a53953bb",
+  "firecrawl_replay": {
+    "job_id": "6b1d8896cc12545d6565da69",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 158.69,
+    "step_seconds": [
+      157.57
+    ]
+  },
+  "row": "qwen3-4b-data-processing-cpu16",
+  "rows_per_second": {
+    "base": 3551.436294721927,
+    "head": 8773.588158935112
+  },
+  "gain": 2.4704337712531244,
+  "output_rows": 22199,
+  "output_tokens": 90590358,
+  "content_sha256": "f96a80787a9fa0b95ae2d88fb1ee81558235df3e703c5043fb928f9cd61f4211",
+  "batch_digests_sha256": "67589e2129ce273b4c4fe5f8ac9929d8f921432493d29c87711ccf27cf3023ee",
+  "versions": {
+    "transformers": "5.24.1",
+    "tokenizers": "0.23.1",
+    "pyarrow": "24.0.0",
+    "datasets": "5.0.1"
+  }
+}

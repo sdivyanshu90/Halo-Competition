@@ -1,0 +1,25 @@
+{
+  "job": {
+    "job_id": "6b1d7b2483f78225c4a1948c",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 910.93,
+    "step_seconds": [
+      908.2
+    ]
+  },
+  "identical_files": {
+    "adapter-three.jsonl": "37a70cf6a36b1366851862a1416eb4edbfecad78ae4593bce171fc92ef3b9a88",
+    "examples.jsonl": "00d53e9a270482c08e8531d393d8889c87d3c6b49ad984c6e2a491e1a70d07bd",
+    "base-three.jsonl": "d17440725ae18704e1cad959ad880c41f3cb3734e786b3e51c411e2fd39fa1be",
+    "base.jsonl": "d17440725ae18704e1cad959ad880c41f3cb3734e786b3e51c411e2fd39fa1be",
+    "cases.jsonl": "48bb49e4503b1c32ade940947f60363bcd0ce3305cd02470620645c868e6fc48",
+    "adapter-audit.jsonl": "fd41ab56b294d8f438b84164f8e10a75eaa2771d49a8924cc9df686a079e2d96",
+    "summary.json": "8fa386ef85092b94fa306f3ab8283382021542f76a7f9ef62530b72f7029283f",
+    "base-zero.jsonl": "a3111fff9056eafc5a762f262cc6e0ef0976f2d1004aeed247dc0c431bdbac87",
+    "adapter.jsonl": "904d94485c182c8360dfd77f48db6fd8d3341eb93837b385db08e8d0051f9589",
+    "base-audit.jsonl": "50260513cae16c808d2f486c5dcfcdf244fa6ef3eae92964fee4340a3b7e829c",
+    "adapter-zero.jsonl": "496beb9511ebcfed6b5abb402312fa6f2f04f824eab542ed953684525a6ab0b5"
+  }
+}

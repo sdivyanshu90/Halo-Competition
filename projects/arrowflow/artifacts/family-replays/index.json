@@ -3,54 +3,84 @@
     "track": "opt-gpt-oss",
     "row": "gpt-oss-20b-data-processing-cpu16",
     "stock_control": 1.0,
-    "candidate_gain": 1.1364998434634823,
-    "submission_revision": "a730de237f1c47055afdd117608ee737983af85a",
+    "candidate_gain": 2.0738734440748314,
+    "submission_revision": "d29d487f73fb39789242e76ed19e10c9ce0b3c97",
     "branch": "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-gpt-oss",
-    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-gpt-oss-halo"
+    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-gpt-oss-halo",
+    "hardware": "RTX 6000 PRO",
+    "result": "gpt-oss/current/result.json",
+    "modal_earlier_candidate_gain": 1.1364998434634823,
+    "modal_commit": "6ae81330cbb14fa01eadfbff6078d4cd65b68520",
+    "stock_control_platform": "Modal H100"
   },
   {
     "track": "opt-mistral",
     "row": "mistral-small-4-data-processing-cpu16",
     "stock_control": 1.0,
-    "candidate_gain": 1.2165249618487028,
-    "submission_revision": "9689f3f6b98375e410c5ea48dc705d64d101fb50",
+    "candidate_gain": 2.1293710097229877,
+    "submission_revision": "e6c05ba9a4cfaa2ce5794219294819f9aa6041ac",
     "branch": "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-mistral",
-    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-mistral-halo"
+    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-mistral-halo",
+    "hardware": "RTX 6000 PRO",
+    "result": "mistral/current/result.json",
+    "modal_earlier_candidate_gain": 1.2165249618487028,
+    "modal_commit": "6ae81330cbb14fa01eadfbff6078d4cd65b68520",
+    "stock_control_platform": "Modal H100"
   },
   {
     "track": "opt-meta",
     "row": "muse-glimmer-30b-data-processing-cpu16",
     "stock_control": 1.0,
-    "candidate_gain": 1.2035128805620607,
-    "submission_revision": "8274e45c61068389c793eff27290c7d5d5f8eaf3",
+    "candidate_gain": 2.0780884898220013,
+    "submission_revision": "f045afb8319674a757fec7489d2b2ba1fbd6ed16",
     "branch": "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-meta",
-    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-meta-halo"
+    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-meta-halo",
+    "hardware": "RTX 6000 PRO",
+    "result": "meta/current/result.json",
+    "modal_earlier_candidate_gain": 1.2035128805620607,
+    "modal_commit": "6ae81330cbb14fa01eadfbff6078d4cd65b68520",
+    "stock_control_platform": "Modal H100"
   },
   {
     "track": "opt-inkling",
     "row": "inkling2-small-data-processing-cpu16",
     "stock_control": 1.0,
-    "candidate_gain": 1.263908155943554,
-    "submission_revision": "127568b8610973fbf03bc3b9902de3d51deca017",
+    "candidate_gain": 2.1390395973104006,
+    "submission_revision": "94885d8b9883b0c7a98846feebaaa249b0c2d9df",
     "branch": "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-inkling",
-    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-inkling-halo"
+    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-inkling-halo",
+    "hardware": "RTX 6000 PRO",
+    "result": "inkling/current/result.json",
+    "modal_earlier_candidate_gain": 1.263908155943554,
+    "modal_commit": "6ae81330cbb14fa01eadfbff6078d4cd65b68520",
+    "stock_control_platform": "Modal H100"
   },
   {
     "track": "opt-nemotron",
     "row": "nemotron-3.5-lightning-data-processing-cpu16",
     "stock_control": 1.0,
-    "candidate_gain": 1.210896898575021,
-    "submission_revision": "9a5e88f4ee5042fadfaaf09f4a350054a1bcdd29",
+    "candidate_gain": 2.1528953067953225,
+    "submission_revision": "d6f5c740b6fca01779d64efc7bfa9605ca62509c",
     "branch": "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-nemotron",
-    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-nemotron-halo"
+    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-nemotron-halo",
+    "hardware": "RTX 6000 PRO",
+    "result": "nemotron/current/result.json",
+    "modal_earlier_candidate_gain": 1.210896898575021,
+    "modal_commit": "6ae81330cbb14fa01eadfbff6078d4cd65b68520",
+    "stock_control_platform": "Modal H100"
   },
   {
     "track": "opt-gemma",
     "row": "gemma4-26b-a4b-data-processing-cpu16",
     "stock_control": 1.0,
-    "candidate_gain": 1.176238460996406,
-    "submission_revision": "cf098c4846c5101db4d33b412153e38485bd3612",
+    "candidate_gain": 2.4413998922169777,
+    "submission_revision": "8e8e19cb32dcf2124bf89247b6c0942a63d6bf89",
     "branch": "https://github.com/sdivyanshu90/halo/tree/arrowflow-opt-gemma",
-    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-gemma-halo"
+    "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-gemma-halo",
+    "hardware": "RTX 6000 PRO",
+    "result": "gemma/current/result.json",
+    "modal_earlier_candidate_gain": 1.176238460996406,
+    "modal_commit": "6ae81330cbb14fa01eadfbff6078d4cd65b68520",
+    "stock_control_platform": "Modal H100"
   }
 ]

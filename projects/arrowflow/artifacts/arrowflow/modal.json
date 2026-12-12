@@ -1,0 +1,468 @@
+{
+  "aggregate": {
+    "duration": 6180.474658727646,
+    "gm": 1.1897442610206024,
+    "median": 1.2035128805620607,
+    "min": 1.1264609038607665,
+    "max": 1.263908155943554,
+    "median_whole": 5.0,
+    "measured_launches": 84
+  },
+  "rows": [
+    {
+      "t": "opt-hf",
+      "name": "Qwen3 4B",
+      "branch": "arrowflow-opt-hf",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/ea98ee6f5d0831eca6996b5ee50187fc25b725cd/competition/submission.yaml",
+      "row": "qwen3-4b-data-processing-cpu16",
+      "duration": 951.7879304885864,
+      "provider": "https://github.com/sdivyanshu90/halo/blob/ea98ee6f5d0831eca6996b5ee50187fc25b725cd/artifacts/modal-replay/arrowflow-01.json",
+      "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+      "call": "fc-01M97XYDN9P7DKTVDWG5PQFNE3",
+      "base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+      "head": "6ae81330cbb14fa01eadfbff6078d4cd65b68520",
+      "refs": {
+        "aa": "https://github.com/sdivyanshu90/halo/blob/ea98ee6f5d0831eca6996b5ee50187fc25b725cd/artifacts/modal-replay/arrowflow-01.json",
+        "candidate": "https://github.com/sdivyanshu90/halo/blob/ea98ee6f5d0831eca6996b5ee50187fc25b725cd/artifacts/modal-replay/arrowflow-01.json"
+      },
+      "aa": {
+        "rate": 1.0247782582620497,
+        "gain": 1.0,
+        "seconds": 1.0999999999999943,
+        "batch": true,
+        "cold": true,
+        "base_rate": 3080.145382862071,
+        "head_rate": 3156.4660206432877,
+        "head_launch": 50.2,
+        "base_launch": 51.3,
+        "margin": 0.05794252105279996,
+        "sample": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+        "tokenizer": "41e00eccf531cffc2e562d38bdd879d41e5044ea279af5b73c6a32aabcc8fe04",
+        "raw_base": [
+          3125.0,
+          3052.223544852425,
+          3080.145382862071
+        ],
+        "raw_head": [
+          3156.4660206432877,
+          3201.9467836444555,
+          3109.6461222712855
+        ]
+      },
+      "candidate": {
+        "rate": 1.1264609038607665,
+        "gain": 1.1264609038607665,
+        "seconds": 2.9000000000000057,
+        "batch": true,
+        "cold": true,
+        "base_rate": 3212.128999100604,
+        "head_rate": 3618.337735644245,
+        "head_launch": 46.3,
+        "base_launch": 49.2,
+        "margin": 0.05589125364027944,
+        "sample": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+        "tokenizer": "41e00eccf531cffc2e562d38bdd879d41e5044ea279af5b73c6a32aabcc8fe04",
+        "raw_base": [
+          3183.699458771092,
+          3229.1397571686903,
+          3212.128999100604
+        ],
+        "raw_head": [
+          3758.691975192633,
+          3549.2457852706298,
+          3618.337735644245
+        ]
+      }
+    },
+    {
+      "t": "opt-mistral",
+      "name": "Mistral Small 4",
+      "branch": "arrowflow-opt-mistral",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/9689f3f6b98375e410c5ea48dc705d64d101fb50/competition/submission.yaml",
+      "row": "mistral-small-4-data-processing-cpu16",
+      "duration": 916.4614844322205,
+      "provider": "https://github.com/sdivyanshu90/halo/blob/9689f3f6b98375e410c5ea48dc705d64d101fb50/artifacts/transfer-mistral-h100/run.json",
+      "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+      "call": "fc-01M9DR220Q3MA4TAA53YH7V6K8",
+      "base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+      "head": "6ae81330cbb14fa01eadfbff6078d4cd65b68520",
+      "refs": {
+        "aa": "https://github.com/sdivyanshu90/halo/blob/9689f3f6b98375e410c5ea48dc705d64d101fb50/artifacts/transfer-mistral-h100/aa.json",
+        "candidate": "https://github.com/sdivyanshu90/halo/blob/9689f3f6b98375e410c5ea48dc705d64d101fb50/artifacts/transfer-mistral-h100/candidate.json"
+      },
+      "aa": {
+        "rate": 1.0136093198902705,
+        "gain": 1.0,
+        "seconds": 0.7999999999999972,
+        "batch": true,
+        "cold": true,
+        "base_rate": 3514.814944993146,
+        "head_rate": 3562.649185934661,
+        "head_launch": 47.6,
+        "base_launch": 48.4,
+        "margin": 0.047007447611015885,
+        "sample": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+        "tokenizer": "c97c4d00511df22846e9a39c2f164de0716f63188ad7874fe29e67283920110c",
+        "raw_base": [
+          3547.7347713484937,
+          3514.814944993146,
+          3465.1235316539032
+        ],
+        "raw_head": [
+          3500.1750087504374,
+          3565.189489821384,
+          3562.649185934661
+        ]
+      },
+      "candidate": {
+        "rate": 1.2165249618487028,
+        "gain": 1.2165249618487028,
+        "seconds": 5.0,
+        "batch": true,
+        "cold": true,
+        "base_rate": 3584.1009282821406,
+        "head_rate": 4360.148245040332,
+        "head_launch": 42.4,
+        "base_launch": 47.4,
+        "margin": 0.028310012107264356,
+        "sample": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+        "tokenizer": "c97c4d00511df22846e9a39c2f164de0716f63188ad7874fe29e67283920110c",
+        "raw_base": [
+          3584.1009282821406,
+          3532.819896841659,
+          3608.5450346420325
+        ],
+        "raw_head": [
+          4360.148245040332,
+          4345.181194055792,
+          4392.129304286718
+        ]
+      }
+    },
+    {
+      "t": "opt-meta",
+      "name": "Muse Glimmer 30B",
+      "branch": "arrowflow-opt-meta",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/8274e45c61068389c793eff27290c7d5d5f8eaf3/competition/submission.yaml",
+      "row": "muse-glimmer-30b-data-processing-cpu16",
+      "duration": 939.8473751544952,
+      "provider": "https://github.com/sdivyanshu90/halo/blob/8274e45c61068389c793eff27290c7d5d5f8eaf3/artifacts/transfer-meta-h100/run.json",
+      "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+      "call": "fc-01M9DR8ZY4ESAD26W2Z2VHF0NG",
+      "base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+      "head": "6ae81330cbb14fa01eadfbff6078d4cd65b68520",
+      "refs": {
+        "aa": "https://github.com/sdivyanshu90/halo/blob/8274e45c61068389c793eff27290c7d5d5f8eaf3/artifacts/transfer-meta-h100/aa.json",
+        "candidate": "https://github.com/sdivyanshu90/halo/blob/8274e45c61068389c793eff27290c7d5d5f8eaf3/artifacts/transfer-meta-h100/candidate.json"
+      },
+      "aa": {
+        "rate": 0.9944604693850793,
+        "gain": 1.0,
+        "seconds": -0.6999999999999957,
+        "batch": true,
+        "cold": true,
+        "base_rate": 3296.087544085171,
+        "head_rate": 3277.8287662252524,
+        "head_launch": 51.9,
+        "base_launch": 51.2,
+        "margin": 0.045677167943782404,
+        "sample": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+        "tokenizer": "7ca7bd18015536698dfdf8bc372502d1d9325071ecd18613b9dae533277d328e",
+        "raw_base": [
+          3352.891869237217,
+          3277.6138970829234,
+          3296.087544085171
+        ],
+        "raw_head": [
+          3277.8287662252524,
+          3284.827382321059,
+          3206.66987333654
+        ]
+      },
+      "candidate": {
+        "rate": 1.2035128805620607,
+        "gain": 1.2035128805620607,
+        "seconds": 5.5,
+        "batch": true,
+        "cold": true,
+        "base_rate": 3243.1731205811766,
+        "head_rate": 3903.2006245120997,
+        "head_launch": 46.5,
+        "base_launch": 52.0,
+        "margin": 0.055148910252876736,
+        "sample": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+        "tokenizer": "7ca7bd18015536698dfdf8bc372502d1d9325071ecd18613b9dae533277d328e",
+        "raw_base": [
+          3243.1731205811766,
+          3302.0737022850353,
+          3212.6449706042986
+        ],
+        "raw_head": [
+          3928.6556140488724,
+          3903.2006245120997,
+          3790.7505686125855
+        ]
+      }
+    },
+    {
+      "t": "opt-inkling",
+      "name": "Inkling 2 Small",
+      "branch": "arrowflow-opt-inkling",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/127568b8610973fbf03bc3b9902de3d51deca017/competition/submission.yaml",
+      "row": "inkling2-small-data-processing-cpu16",
+      "duration": 834.6891143321991,
+      "provider": "https://github.com/sdivyanshu90/halo/blob/127568b8610973fbf03bc3b9902de3d51deca017/artifacts/transfer-inkling-h100/run.json",
+      "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+      "call": "fc-01M9DRZACZFQRTZ5D38VHVW0N3",
+      "base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+      "head": "6ae81330cbb14fa01eadfbff6078d4cd65b68520",
+      "refs": {
+        "aa": "https://github.com/sdivyanshu90/halo/blob/127568b8610973fbf03bc3b9902de3d51deca017/artifacts/transfer-inkling-h100/aa.json",
+        "candidate": "https://github.com/sdivyanshu90/halo/blob/127568b8610973fbf03bc3b9902de3d51deca017/artifacts/transfer-inkling-h100/candidate.json"
+      },
+      "aa": {
+        "rate": 0.9907302307983352,
+        "gain": 1.0,
+        "seconds": -0.4000000000000057,
+        "batch": true,
+        "cold": true,
+        "base_rate": 3818.980332251289,
+        "head_rate": 3783.5792659856224,
+        "head_launch": 45.2,
+        "base_launch": 44.8,
+        "margin": 0.03679161058130384,
+        "sample": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+        "tokenizer": "75ee1c960924a2b63bd7999344c715ebb58fbb596ccea66e7bb7a21844e5bd00",
+        "raw_base": [
+          3881.083598540713,
+          3810.830379939789,
+          3818.980332251289
+        ],
+        "raw_head": [
+          3876.720294630742,
+          3781.0042347247427,
+          3783.5792659856224
+        ]
+      },
+      "candidate": {
+        "rate": 1.263908155943554,
+        "gain": 1.263908155943554,
+        "seconds": 5.399999999999999,
+        "batch": true,
+        "cold": true,
+        "base_rate": 3784.7248505033685,
+        "head_rate": 4783.544606553456,
+        "head_launch": 39.1,
+        "base_launch": 44.5,
+        "margin": 0.06813212738090135,
+        "sample": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+        "tokenizer": "75ee1c960924a2b63bd7999344c715ebb58fbb596ccea66e7bb7a21844e5bd00",
+        "raw_base": [
+          3881.2342324859305,
+          3753.3310813346843,
+          3784.7248505033685
+        ],
+        "raw_head": [
+          4893.325504012527,
+          4783.544606553456,
+          4730.368968779565
+        ]
+      }
+    },
+    {
+      "t": "opt-gpt-oss",
+      "name": "GPT-OSS 20B",
+      "branch": "arrowflow-opt-gpt-oss",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/a730de237f1c47055afdd117608ee737983af85a/competition/submission.yaml",
+      "row": "gpt-oss-20b-data-processing-cpu16",
+      "duration": 851.9431946277618,
+      "provider": "https://github.com/sdivyanshu90/halo/blob/a730de237f1c47055afdd117608ee737983af85a/artifacts/transfer-gpt-oss-h100/run.json",
+      "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+      "call": "fc-01M9DQSJAF7W67JTE6EVFHE1EG",
+      "base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+      "head": "6ae81330cbb14fa01eadfbff6078d4cd65b68520",
+      "refs": {
+        "aa": "https://github.com/sdivyanshu90/halo/blob/a730de237f1c47055afdd117608ee737983af85a/artifacts/transfer-gpt-oss-h100/aa.json",
+        "candidate": "https://github.com/sdivyanshu90/halo/blob/a730de237f1c47055afdd117608ee737983af85a/artifacts/transfer-gpt-oss-h100/candidate.json"
+      },
+      "aa": {
+        "rate": 1.0306417274939172,
+        "gain": 1.0,
+        "seconds": 0.6999999999999957,
+        "batch": true,
+        "cold": true,
+        "base_rate": 3688.6757654002213,
+        "head_rate": 3801.703163017032,
+        "head_launch": 43.7,
+        "base_launch": 44.4,
+        "margin": 0.09991190988981513,
+        "sample": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+        "tokenizer": "5d166cf76a735006c818d9bbd4e4052ec03011c243969a1b6d6697685bc77b70",
+        "raw_base": [
+          3622.7946237727783,
+          3791.7567208887876,
+          3688.6757654002213
+        ],
+        "raw_head": [
+          3718.0249851279,
+          4007.2129833700665,
+          3801.703163017032
+        ]
+      },
+      "candidate": {
+        "rate": 1.1364998434634823,
+        "gain": 1.1364998434634823,
+        "seconds": 4.300000000000004,
+        "batch": true,
+        "cold": true,
+        "base_rate": 3935.303608673409,
+        "head_rate": 4472.471935238606,
+        "head_launch": 39.4,
+        "base_launch": 43.7,
+        "margin": 0.09983598967990173,
+        "sample": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+        "tokenizer": "5d166cf76a735006c818d9bbd4e4052ec03011c243969a1b6d6697685bc77b70",
+        "raw_base": [
+          3758.126949528355,
+          3947.7320279499427,
+          3935.303608673409
+        ],
+        "raw_head": [
+          4472.471935238606,
+          4450.576349637277,
+          4849.190185239065
+        ]
+      }
+    },
+    {
+      "t": "opt-gemma",
+      "name": "Gemma 4 26B",
+      "branch": "arrowflow-opt-gemma",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/cf098c4846c5101db4d33b412153e38485bd3612/competition/submission.yaml",
+      "row": "gemma4-26b-a4b-data-processing-cpu16",
+      "duration": 974.578898191452,
+      "provider": "https://github.com/sdivyanshu90/halo/blob/cf098c4846c5101db4d33b412153e38485bd3612/artifacts/transfer-gemma-h100/run.json",
+      "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+      "call": "fc-01M9DSNX5YW6EGZ2TM5XTZJYAV",
+      "base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+      "head": "6ae81330cbb14fa01eadfbff6078d4cd65b68520",
+      "refs": {
+        "aa": "https://github.com/sdivyanshu90/halo/blob/cf098c4846c5101db4d33b412153e38485bd3612/artifacts/transfer-gemma-h100/aa.json",
+        "candidate": "https://github.com/sdivyanshu90/halo/blob/cf098c4846c5101db4d33b412153e38485bd3612/artifacts/transfer-gemma-h100/candidate.json"
+      },
+      "aa": {
+        "rate": 0.9936254264679475,
+        "gain": 1.0,
+        "seconds": -0.10000000000000142,
+        "batch": true,
+        "cold": true,
+        "base_rate": 3011.9574711605073,
+        "head_rate": 2992.75752678518,
+        "head_launch": 53.9,
+        "base_launch": 53.8,
+        "margin": 0.07429532263242146,
+        "sample": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+        "tokenizer": "bca34862f49c6a63155300a313b0d3f901ad1c16d619d19c2677ba963449085d",
+        "raw_base": [
+          2858.286171611502,
+          3011.9574711605073,
+          3045.252451428223
+        ],
+        "raw_head": [
+          2992.75752678518,
+          2922.4384826699393,
+          3033.6124256764956
+        ]
+      },
+      "candidate": {
+        "rate": 1.176238460996406,
+        "gain": 1.176238460996406,
+        "seconds": 6.100000000000001,
+        "batch": true,
+        "cold": true,
+        "base_rate": 2995.4469206805657,
+        "head_rate": 3523.3598759777324,
+        "head_launch": 48.0,
+        "base_launch": 54.1,
+        "margin": 0.11729833735541814,
+        "sample": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+        "tokenizer": "bca34862f49c6a63155300a313b0d3f901ad1c16d619d19c2677ba963449085d",
+        "raw_base": [
+          3112.259188945255,
+          2916.3871795619584,
+          2995.4469206805657
+        ],
+        "raw_head": [
+          3607.243344636029,
+          3523.3598759777324,
+          3409.710856519367
+        ]
+      }
+    },
+    {
+      "t": "opt-nemotron",
+      "name": "Nemotron 3.5 Lightning",
+      "branch": "arrowflow-opt-nemotron",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/9a5e88f4ee5042fadfaaf09f4a350054a1bcdd29/competition/submission.yaml",
+      "row": "nemotron-3.5-lightning-data-processing-cpu16",
+      "duration": 711.1666615009308,
+      "provider": "https://github.com/sdivyanshu90/halo/blob/9a5e88f4ee5042fadfaaf09f4a350054a1bcdd29/artifacts/transfer-nemotron-h100/run.json",
+      "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+      "call": "fc-01M9DRXR7CW1K8QHBDF4BR87N7",
+      "base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+      "head": "6ae81330cbb14fa01eadfbff6078d4cd65b68520",
+      "refs": {
+        "aa": "https://github.com/sdivyanshu90/halo/blob/9a5e88f4ee5042fadfaaf09f4a350054a1bcdd29/artifacts/transfer-nemotron-h100/aa.json",
+        "candidate": "https://github.com/sdivyanshu90/halo/blob/9a5e88f4ee5042fadfaaf09f4a350054a1bcdd29/artifacts/transfer-nemotron-h100/candidate.json"
+      },
+      "aa": {
+        "rate": 1.001495377922784,
+        "gain": 1.0,
+        "seconds": 0.10000000000000142,
+        "batch": true,
+        "cold": true,
+        "base_rate": 4524.682141079589,
+        "head_rate": 4531.448250860974,
+        "head_launch": 37.9,
+        "base_launch": 38.0,
+        "margin": 0.06574930942131238,
+        "sample": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+        "tokenizer": "09cb931bc995f3c3241983c8f224d7a0ba02a985f529216f32ebc1866f8d6ae1",
+        "raw_base": [
+          4524.682141079589,
+          4638.43406465977,
+          4501.260352898811
+        ],
+        "raw_head": [
+          4617.4447060996445,
+          4468.474909513383,
+          4531.448250860974
+        ]
+      },
+      "candidate": {
+        "rate": 1.210896898575021,
+        "gain": 1.210896898575021,
+        "seconds": 2.8999999999999986,
+        "batch": true,
+        "cold": true,
+        "base_rate": 4614.8876274862705,
+        "head_rate": 5588.153115395362,
+        "head_launch": 34.0,
+        "base_launch": 36.9,
+        "margin": 0.05606851357714602,
+        "sample": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+        "tokenizer": "09cb931bc995f3c3241983c8f224d7a0ba02a985f529216f32ebc1866f8d6ae1",
+        "raw_base": [
+          4528.985507246377,
+          4617.4447060996445,
+          4614.8876274862705
+        ],
+        "raw_head": [
+          5410.669840926307,
+          5588.153115395362,
+          5640.794223826714
+        ]
+      }
+    }
+  ]
+}

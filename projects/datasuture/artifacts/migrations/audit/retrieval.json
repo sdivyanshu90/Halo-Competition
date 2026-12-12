@@ -1,0 +1,2782 @@
+{
+  "cases": 288,
+  "training": 1536,
+  "collisions": {
+    "identical_user_turn": 0,
+    "identical_normalized_contract": 0
+  },
+  "nearest_cosine": {
+    "median": 0.21470008938310037,
+    "max": 0.380596810607567
+  },
+  "scores": {
+    "total": {
+      "n": 288,
+      "exact": 13,
+      "strict": 13,
+      "invalid_sql": 0,
+      "status_right": 166,
+      "changes": 202,
+      "invalid": 0,
+      "tokens": 0,
+      "all_six": 0,
+      "groups": 48
+    },
+    "bulletin": {
+      "n": 144,
+      "exact": 10,
+      "strict": 10,
+      "invalid_sql": 0,
+      "status_right": 90,
+      "changes": 115,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "81049": {
+      "n": 48,
+      "exact": 3,
+      "strict": 3,
+      "invalid_sql": 0,
+      "status_right": 31,
+      "changes": 39,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "clean": {
+      "n": 48,
+      "exact": 2,
+      "strict": 2,
+      "invalid_sql": 0,
+      "status_right": 2,
+      "changes": 36,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "no_change": {
+      "n": 48,
+      "exact": 2,
+      "strict": 2,
+      "invalid_sql": 0,
+      "status_right": 2,
+      "changes": 36,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "1-edit": {
+      "n": 96,
+      "exact": 2,
+      "strict": 2,
+      "invalid_sql": 0,
+      "status_right": 71,
+      "changes": 71,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "repair": {
+      "n": 192,
+      "exact": 4,
+      "strict": 4,
+      "invalid_sql": 0,
+      "status_right": 142,
+      "changes": 142,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "2-edit": {
+      "n": 48,
+      "exact": 2,
+      "strict": 2,
+      "invalid_sql": 0,
+      "status_right": 34,
+      "changes": 34,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "3-edit": {
+      "n": 48,
+      "exact": 0,
+      "strict": 0,
+      "invalid_sql": 0,
+      "status_right": 37,
+      "changes": 37,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "missing": {
+      "n": 48,
+      "exact": 7,
+      "strict": 7,
+      "invalid_sql": 0,
+      "status_right": 22,
+      "changes": 24,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "needs_clarification": {
+      "n": 48,
+      "exact": 7,
+      "strict": 7,
+      "invalid_sql": 0,
+      "status_right": 22,
+      "changes": 24,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "82361": {
+      "n": 48,
+      "exact": 3,
+      "strict": 3,
+      "invalid_sql": 0,
+      "status_right": 30,
+      "changes": 35,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "84913": {
+      "n": 48,
+      "exact": 4,
+      "strict": 4,
+      "invalid_sql": 0,
+      "status_right": 29,
+      "changes": 41,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "rollout": {
+      "n": 144,
+      "exact": 3,
+      "strict": 3,
+      "invalid_sql": 0,
+      "status_right": 76,
+      "changes": 87,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "86011": {
+      "n": 48,
+      "exact": 2,
+      "strict": 2,
+      "invalid_sql": 0,
+      "status_right": 26,
+      "changes": 25,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "87523": {
+      "n": 48,
+      "exact": 0,
+      "strict": 0,
+      "invalid_sql": 0,
+      "status_right": 25,
+      "changes": 30,
+      "invalid": 0,
+      "tokens": 0
+    },
+    "89393": {
+      "n": 48,
+      "exact": 1,
+      "strict": 1,
+      "invalid_sql": 0,
+      "status_right": 25,
+      "changes": 32,
+      "invalid": 0,
+      "tokens": 0
+    }
+  },
+  "matches": [
+    {
+      "id": "4a3cad1782e9b8fe0a28",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3297470013849349
+    },
+    {
+      "id": "c097ddc29377404dc9ac",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.29994348572209034
+    },
+    {
+      "id": "cc6a650f8a7a7095bde4",
+      "neighbor": "a43b7021ab113013404a",
+      "cosine": 0.17275763636680974
+    },
+    {
+      "id": "52f4416a0b680a6d317d",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3421242599152844
+    },
+    {
+      "id": "a8bb9d935950651e12ad",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3050977988351548
+    },
+    {
+      "id": "ce211b49e8e8bf2987da",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.329619835433233
+    },
+    {
+      "id": "0192502c8f8623636d9b",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3338581569227691
+    },
+    {
+      "id": "ebc2fb5d08ce13520d51",
+      "neighbor": "b6e740455370b6b73077",
+      "cosine": 0.17245459036351404
+    },
+    {
+      "id": "d6d1b5afbc10c1026278",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.33550989258837594
+    },
+    {
+      "id": "2c403abf5f585006fc3d",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.337934708695489
+    },
+    {
+      "id": "74aaed91910353dab0bf",
+      "neighbor": "0b8604cb6eae21bc2d8e",
+      "cosine": 0.21520887790245977
+    },
+    {
+      "id": "60b7b32737a7cf9cd051",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3175883500009392
+    },
+    {
+      "id": "3bb1e6be3619a35a6855",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.30504488177972344
+    },
+    {
+      "id": "13438e8eaa02cb94fe90",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.30200864130655725
+    },
+    {
+      "id": "0eaba2c5466cf5799c98",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3029959281008585
+    },
+    {
+      "id": "ee7be57b89d12a8bcb97",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.33003107393402864
+    },
+    {
+      "id": "ad6483372b07fa2162d7",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.20676107297294227
+    },
+    {
+      "id": "6a63ba19ce58347addc9",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.18365925456336205
+    },
+    {
+      "id": "25b3775a241106ff0a67",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.14362788351637787
+    },
+    {
+      "id": "9ffc0f597912896b1a6c",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.13935011678203935
+    },
+    {
+      "id": "97b2b9b06d44cd70d2d0",
+      "neighbor": "a43b7021ab113013404a",
+      "cosine": 0.1727576363668097
+    },
+    {
+      "id": "49ba71f509545e4a0393",
+      "neighbor": "f05cd2ff29c781e9bc33",
+      "cosine": 0.21076654145229629
+    },
+    {
+      "id": "77fe8d68df578f379d5a",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.33003107393402864
+    },
+    {
+      "id": "092f51bed74c7a007aa3",
+      "neighbor": "15a41b0cf241dfdca117",
+      "cosine": 0.17910414324955204
+    },
+    {
+      "id": "1c0b7d612b52fc456c7e",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3060389092163819
+    },
+    {
+      "id": "30f16b8625a6ce7febea",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3080590104654377
+    },
+    {
+      "id": "469c12d031be2d159d3e",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3029959281008585
+    },
+    {
+      "id": "bb30592dbc221c3fa580",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3338581569227691
+    },
+    {
+      "id": "fbb1dbe53f9ca6ce302f",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.14144501473031906
+    },
+    {
+      "id": "779732150aac6d4b8b28",
+      "neighbor": "c8f4705ff67717f399fd",
+      "cosine": 0.21802351491773503
+    },
+    {
+      "id": "cede581943e4982988f9",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.33550989258837594
+    },
+    {
+      "id": "e49989dd589f5669f96c",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.33145983695654296
+    },
+    {
+      "id": "a087edded7c15546c182",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3338581569227691
+    },
+    {
+      "id": "ae196afe29d23927de50",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.14144501473031906
+    },
+    {
+      "id": "07358e0f9f80a3ed4a13",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.30504488177972344
+    },
+    {
+      "id": "ae3b6f313a7604189e99",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3460277397023545
+    },
+    {
+      "id": "a2d4887e471b8c25c8ae",
+      "neighbor": "a43b7021ab113013404a",
+      "cosine": 0.17275763636680974
+    },
+    {
+      "id": "0207df6f7bdc549772d7",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.14362788351637787
+    },
+    {
+      "id": "afd4bfaecb9a2a4117fc",
+      "neighbor": "b6e740455370b6b73077",
+      "cosine": 0.17245459036351407
+    },
+    {
+      "id": "15d048231ca0d6318e98",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.23497247391995957
+    },
+    {
+      "id": "30f23f7873a16c379aa7",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3395737227413185
+    },
+    {
+      "id": "bff7799247c952c8115f",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.15374977573517407
+    },
+    {
+      "id": "891a9a94b0e1241d5174",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.2979967171240721
+    },
+    {
+      "id": "008e67c36ceb35556562",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.29479734991932804
+    },
+    {
+      "id": "b797a3383f67b33b83b6",
+      "neighbor": "f05cd2ff29c781e9bc33",
+      "cosine": 0.21299709256875043
+    },
+    {
+      "id": "8cb75e852caf62c0e9f4",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3395737227413185
+    },
+    {
+      "id": "5e38c1220756c685d698",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.29994348572209034
+    },
+    {
+      "id": "42d540714b846ecbcf6a",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.20948445653248982
+    },
+    {
+      "id": "11462122c4537e662556",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.13935011678203935
+    },
+    {
+      "id": "f3a0ad04590a082027f2",
+      "neighbor": "be5e80abd955b23994d5",
+      "cosine": 0.13891550358192284
+    },
+    {
+      "id": "015c8920932b6fc34eb5",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.2201840902030779
+    },
+    {
+      "id": "20bcaacf2efb5cc2a066",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.337934708695489
+    },
+    {
+      "id": "c1356e9d826f50467004",
+      "neighbor": "b6e740455370b6b73077",
+      "cosine": 0.1584768909831178
+    },
+    {
+      "id": "1e623f9c0f0d5e7b5a9b",
+      "neighbor": "cba80ddf6afdd9a22deb",
+      "cosine": 0.1439443999157922
+    },
+    {
+      "id": "a52bbd145b1cd9b325f6",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3050977988351548
+    },
+    {
+      "id": "cd1a361399f8806c217b",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.30200864130655725
+    },
+    {
+      "id": "49f9e7fd482caaba354d",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.30306366852651645
+    },
+    {
+      "id": "5e8e4a1d1d0d1e85cec8",
+      "neighbor": "0b8604cb6eae21bc2d8e",
+      "cosine": 0.21728660994296473
+    },
+    {
+      "id": "8cc1c3770559067b7270",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3395737227413185
+    },
+    {
+      "id": "07f99d68d53e19f5d2d0",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3399995168581331
+    },
+    {
+      "id": "3fa3a29c8158148ad3d4",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.33145983695654296
+    },
+    {
+      "id": "48833129d14dfd776998",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3395737227413185
+    },
+    {
+      "id": "81ee7bfde43341c683da",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3297470013849349
+    },
+    {
+      "id": "53ea5cedd0dad9560fb7",
+      "neighbor": "b6e740455370b6b73077",
+      "cosine": 0.17577940636365694
+    },
+    {
+      "id": "61ee86d5aff069b9db4c",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.2201840902030779
+    },
+    {
+      "id": "7f9c7a9965ecc5016815",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.32727121745368315
+    },
+    {
+      "id": "77747c008000e6324693",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.22475604662304866
+    },
+    {
+      "id": "4de8b33edac414940a1f",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.14362788351637787
+    },
+    {
+      "id": "94dbca48c7989d85c26f",
+      "neighbor": "0b8604cb6eae21bc2d8e",
+      "cosine": 0.21520887790245974
+    },
+    {
+      "id": "0b66a76393267d45c1f7",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.29994348572209034
+    },
+    {
+      "id": "a6598240cdda503efe10",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.33957372274131853
+    },
+    {
+      "id": "239270262ebb212a046e",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.2992830422389954
+    },
+    {
+      "id": "7801f4900bde7f93bc63",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.2926659732360692
+    },
+    {
+      "id": "50bbd812e75766a877e9",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3202541348337557
+    },
+    {
+      "id": "6788b3373f047d743daa",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.29994348572209034
+    },
+    {
+      "id": "6c88f1596d0bf47c7a78",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.29799671712407205
+    },
+    {
+      "id": "0ce9518802bfc2c36620",
+      "neighbor": "be5e80abd955b23994d5",
+      "cosine": 0.13434063071417535
+    },
+    {
+      "id": "4d8764ad3561dfe698fb",
+      "neighbor": "be5e80abd955b23994d5",
+      "cosine": 0.148715738333934
+    },
+    {
+      "id": "651af68c6e66944175c3",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3060389092163819
+    },
+    {
+      "id": "a542419449e7eb19a17d",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3421242599152844
+    },
+    {
+      "id": "fcb9f8d885d623698257",
+      "neighbor": "0b8604cb6eae21bc2d8e",
+      "cosine": 0.21520887790245977
+    },
+    {
+      "id": "39d1b5daab90fc04e2cd",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.29994348572209034
+    },
+    {
+      "id": "1bfeedef20d45191e31a",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3395737227413185
+    },
+    {
+      "id": "a89a48af3cbc04bc5e74",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.33880405459243
+    },
+    {
+      "id": "0d8837ca6611356164fb",
+      "neighbor": "b6e740455370b6b73077",
+      "cosine": 0.17245459036351404
+    },
+    {
+      "id": "1277955cf394fd2d6a56",
+      "neighbor": "b6e740455370b6b73077",
+      "cosine": 0.17577940636365694
+    },
+    {
+      "id": "e9d655cb3534232ed7cc",
+      "neighbor": "a43b7021ab113013404a",
+      "cosine": 0.17275763636680974
+    },
+    {
+      "id": "dd2ab8cc75f8ea29fcfb",
+      "neighbor": "0b8604cb6eae21bc2d8e",
+      "cosine": 0.21520887790245974
+    },
+    {
+      "id": "68fc8315d1e34e8af32f",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.34370011076657714
+    },
+    {
+      "id": "483ae8e1d9c4d54af9c8",
+      "neighbor": "525c0c5929f55070ab59",
+      "cosine": 0.15900161779758615
+    },
+    {
+      "id": "f1f5e764e86364ecb4c0",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.2201840902030779
+    },
+    {
+      "id": "e8118a21f6aeded9f991",
+      "neighbor": "f05cd2ff29c781e9bc33",
+      "cosine": 0.21299709256875043
+    },
+    {
+      "id": "ce2adbf08031179bf681",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3050448817797234
+    },
+    {
+      "id": "49e3f4a3d9507f8b4258",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.23924070917894336
+    },
+    {
+      "id": "6820ee89af9a93a607cc",
+      "neighbor": "be5e80abd955b23994d5",
+      "cosine": 0.13434063071417535
+    },
+    {
+      "id": "8f007a96846f56a8c5fe",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.1471821895622157
+    },
+    {
+      "id": "dabcfdac806c7e50585a",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3080590104654377
+    },
+    {
+      "id": "4ab7b5e984e9e7962a05",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.30504488177972344
+    },
+    {
+      "id": "566727e836619ba385da",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3060389092163819
+    },
+    {
+      "id": "4b2276bdbc451f9043a7",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.33550989258837594
+    },
+    {
+      "id": "387831915fd0517d74d4",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.13935011678203935
+    },
+    {
+      "id": "decde980c0f78d8ae762",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.21883526959290797
+    },
+    {
+      "id": "cfe9fe946b4eac17d95e",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.13935011678203935
+    },
+    {
+      "id": "3fb86fdfea935a87ba5b",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.2201840902030779
+    },
+    {
+      "id": "334de0bc01fa479d5114",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.14362788351637787
+    },
+    {
+      "id": "6b0efc60ad1d920ece18",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.34370011076657714
+    },
+    {
+      "id": "7bf9583affe417630942",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.30200864130655725
+    },
+    {
+      "id": "adf8092b0c359bd85530",
+      "neighbor": "cba80ddf6afdd9a22deb",
+      "cosine": 0.15436433737162986
+    },
+    {
+      "id": "9d261c8a73b010ab7d25",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3437001107665772
+    },
+    {
+      "id": "35782b2b1de5cde4a49f",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.1414450147303191
+    },
+    {
+      "id": "f63b917648dbd544dc9d",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3395737227413185
+    },
+    {
+      "id": "1a091488369a08212678",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3338581569227691
+    },
+    {
+      "id": "dd03f0523e169c543534",
+      "neighbor": "0b8604cb6eae21bc2d8e",
+      "cosine": 0.21520887790245977
+    },
+    {
+      "id": "840b16569e3230b27586",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.35646520040273066
+    },
+    {
+      "id": "13f9dadac53128c220ff",
+      "neighbor": "a43b7021ab113013404a",
+      "cosine": 0.17275763636680977
+    },
+    {
+      "id": "40f7bb78b644fd419d68",
+      "neighbor": "a43b7021ab113013404a",
+      "cosine": 0.17521069155740757
+    },
+    {
+      "id": "c59245acee17885a50ba",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.14362788351637787
+    },
+    {
+      "id": "8c184f596cc78602e8be",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.22486500291250622
+    },
+    {
+      "id": "987d81887b2c500a9ebf",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.30200864130655725
+    },
+    {
+      "id": "7dd1b46879c2c0ced22d",
+      "neighbor": "15a41b0cf241dfdca117",
+      "cosine": 0.17910414324955204
+    },
+    {
+      "id": "44174ccd316e3529aa8c",
+      "neighbor": "be5e80abd955b23994d5",
+      "cosine": 0.13434063071417535
+    },
+    {
+      "id": "2feedfb72906d017a64b",
+      "neighbor": "b6e740455370b6b73077",
+      "cosine": 0.15847689098311776
+    },
+    {
+      "id": "fb9601ab9951f468fd49",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.14362788351637787
+    },
+    {
+      "id": "87ece642f1cc556ab843",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.2958859551206219
+    },
+    {
+      "id": "3c07acb47855ad96724b",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.20676107297294224
+    },
+    {
+      "id": "71c68eb46170ae52fed4",
+      "neighbor": "be5e80abd955b23994d5",
+      "cosine": 0.13598748628626456
+    },
+    {
+      "id": "5cc0e981cccc512254b6",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3395737227413185
+    },
+    {
+      "id": "7243036215fb625ebea4",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3050448817797234
+    },
+    {
+      "id": "d8b985a2c5a644416b32",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.33003107393402864
+    },
+    {
+      "id": "c80a5b5be581f18c7773",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.14362788351637787
+    },
+    {
+      "id": "6a734306a3329fe360bc",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.23497247391995957
+    },
+    {
+      "id": "375b8649bf4626017591",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3310699417710128
+    },
+    {
+      "id": "45b21c72946fbb2bf5c2",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3338581569227691
+    },
+    {
+      "id": "e78449c670f45d8bc605",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3421242599152844
+    },
+    {
+      "id": "25e2d2a01e9b94f84b2e",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.33550989258837594
+    },
+    {
+      "id": "f16b0d8bf8ec2173e6ed",
+      "neighbor": "d2f371abe89e4c251792",
+      "cosine": 0.2248650029125062
+    },
+    {
+      "id": "62a596b8604f1c205e68",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.14362788351637787
+    },
+    {
+      "id": "84c5982b90cc8c91f32a",
+      "neighbor": "b6e740455370b6b73077",
+      "cosine": 0.1788417524046268
+    },
+    {
+      "id": "6614f6e84e91c3ec2b55",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3421242599152844
+    },
+    {
+      "id": "a5ec8ea1b2b64315c8fb",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.337934708695489
+    },
+    {
+      "id": "e17c82b14a2357235b85",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.3060389092163819
+    },
+    {
+      "id": "64fc69df45626e6e9e28",
+      "neighbor": "2c8e95506a46be9f69c5",
+      "cosine": 0.33550989258837594
+    },
+    {
+      "id": "020d06d27ad601092204",
+      "neighbor": "a43b7021ab113013404a",
+      "cosine": 0.1727576363668097
+    },
+    {
+      "id": "3901cbf0c98b6517358f",
+      "neighbor": "412c97e20ede0ebfa958",
+      "cosine": 0.16212638539150753
+    },
+    {
+      "id": "ef035bcad854818f7693",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.21648594979795086
+    },
+    {
+      "id": "80a3fc9c0a99c92fa0f6",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.20720923041346762
+    },
+    {
+      "id": "ff53cd2a63922e4258d2",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.2114137342756872
+    },
+    {
+      "id": "315381d33fbacfecd582",
+      "neighbor": "b9ffe558b68acb9f804e",
+      "cosine": 0.29535541301428003
+    },
+    {
+      "id": "1ee77bfe5c750f6d5b50",
+      "neighbor": "928c0ed6524596c04f76",
+      "cosine": 0.20504469339223133
+    },
+    {
+      "id": "b5aeb54fffa32e3d42ca",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.2038326883062001
+    },
+    {
+      "id": "71ec3e3ba824a2b4a986",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.2114137342756872
+    },
+    {
+      "id": "71658a601c450996a87f",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.21648594979795083
+    },
+    {
+      "id": "0c40c045640b1b481b9a",
+      "neighbor": "153c80e8085035843cac",
+      "cosine": 0.1880974500454293
+    },
+    {
+      "id": "72286295b386cd1d76d4",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.22918162474528125
+    },
+    {
+      "id": "3cd3c50445da1214d301",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.19808999831603152
+    },
+    {
+      "id": "2d705bcddf4c5bffd912",
+      "neighbor": "2acd8ccf5c06bc8ed0a7",
+      "cosine": 0.1860342175923593
+    },
+    {
+      "id": "403b0f1f3e837e45a9fb",
+      "neighbor": "928c0ed6524596c04f76",
+      "cosine": 0.20384916051965574
+    },
+    {
+      "id": "9e465a4f5f37232e34bc",
+      "neighbor": "9e4ee841d1c23b240e60",
+      "cosine": 0.1958225567325504
+    },
+    {
+      "id": "2ae73691548826c0fd9f",
+      "neighbor": "928c0ed6524596c04f76",
+      "cosine": 0.2050446933922313
+    },
+    {
+      "id": "5394f61f5a0de53ee0b5",
+      "neighbor": "86ebebf415b5789e6c3f",
+      "cosine": 0.3732068356837426
+    },
+    {
+      "id": "09ddd7714fc563e19375",
+      "neighbor": "b9ffe558b68acb9f804e",
+      "cosine": 0.19249009135650774
+    },
+    {
+      "id": "31ee60bbd17533cf318c",
+      "neighbor": "25353cdbcee86718da1e",
+      "cosine": 0.21228569425743216
+    },
+    {
+      "id": "46b7c940569ec2a4b12c",
+      "neighbor": "812e3c9ede3d77e431a1",
+      "cosine": 0.31516124356547864
+    },
+    {
+      "id": "45caad7ef1c8f2d49e97",
+      "neighbor": "812e3c9ede3d77e431a1",
+      "cosine": 0.30655579475557665
+    },
+    {
+      "id": "1c91caec21297498fdfc",
+      "neighbor": "812e3c9ede3d77e431a1",
+      "cosine": 0.30913716400995866
+    },
+    {
+      "id": "0b3220c39652fe0e9eb0",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.19281509035282574
+    },
+    {
+      "id": "58a4aa4e371c87dcef00",
+      "neighbor": "3a21f31d3a98159797f4",
+      "cosine": 0.32472423829872277
+    },
+    {
+      "id": "9542054fa8f86b74f3b5",
+      "neighbor": "7fce2bc789d26cba4d53",
+      "cosine": 0.2630660757389064
+    },
+    {
+      "id": "82661293371df8dd56c1",
+      "neighbor": "b9ffe558b68acb9f804e",
+      "cosine": 0.19249009135650774
+    },
+    {
+      "id": "6aad37a4075e1a2d16e5",
+      "neighbor": "4e23ae3c6cfd1c8603c2",
+      "cosine": 0.24608982874099442
+    },
+    {
+      "id": "bcb96c3760623c39ca0d",
+      "neighbor": "3a21f31d3a98159797f4",
+      "cosine": 0.19672381253170793
+    },
+    {
+      "id": "148184608998465e2c1f",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.20774557727778822
+    },
+    {
+      "id": "7d31d7ef61de461f927e",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.20252984791556863
+    },
+    {
+      "id": "b6bcc07cf7d2abf75631",
+      "neighbor": "8c94da18292657d012c7",
+      "cosine": 0.18344588984841761
+    },
+    {
+      "id": "49d641676edb8802dcfd",
+      "neighbor": "1a101def604181be034f",
+      "cosine": 0.19858732531076623
+    },
+    {
+      "id": "14cd47656f0f09080ffe",
+      "neighbor": "1601abb133e591ebf2db",
+      "cosine": 0.19913418227746396
+    },
+    {
+      "id": "01d3b86e0faa5909d51f",
+      "neighbor": "3a21f31d3a98159797f4",
+      "cosine": 0.20285596973737627
+    },
+    {
+      "id": "cb6cf887fd0bc2a91897",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.21648594979795083
+    },
+    {
+      "id": "af1dd88230e58d027719",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.18410750013050733
+    },
+    {
+      "id": "05d9ed7c203cc691433c",
+      "neighbor": "2acd8ccf5c06bc8ed0a7",
+      "cosine": 0.2208599372239572
+    },
+    {
+      "id": "ca6225633162b9476efc",
+      "neighbor": "9e4ee841d1c23b240e60",
+      "cosine": 0.1971890321147052
+    },
+    {
+      "id": "c762cfa2fdb75137950a",
+      "neighbor": "19d51b1002d071cf4d11",
+      "cosine": 0.26004409911067283
+    },
+    {
+      "id": "9a0d02846c270efd7a47",
+      "neighbor": "928c0ed6524596c04f76",
+      "cosine": 0.20504469339223136
+    },
+    {
+      "id": "9303719fc32f3a3562cc",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.23721701015484956
+    },
+    {
+      "id": "8ae967857e010afa7340",
+      "neighbor": "b9ffe558b68acb9f804e",
+      "cosine": 0.286398672994701
+    },
+    {
+      "id": "1c529f7e4b1c01df0470",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.19620213101279915
+    },
+    {
+      "id": "0a737077ba0e81ecf6e5",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.23882027426295865
+    },
+    {
+      "id": "9afaf76d95411bfaa0a1",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.23083588283833853
+    },
+    {
+      "id": "a6eb82a25f5bf7d65b1b",
+      "neighbor": "9e4ee841d1c23b240e60",
+      "cosine": 0.19718903211470518
+    },
+    {
+      "id": "98d3cc5877e3de99077c",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.20774557727778822
+    },
+    {
+      "id": "73e7da29887fe51e7796",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.20252984791556866
+    },
+    {
+      "id": "ea4a76df30d85b3a0c03",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.22808634788684312
+    },
+    {
+      "id": "107bf9becd6a9cb38456",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.18410750013050736
+    },
+    {
+      "id": "79f86922b76d2b52b90a",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.19281509035282574
+    },
+    {
+      "id": "91bf710a21b508a215da",
+      "neighbor": "4e23ae3c6cfd1c8603c2",
+      "cosine": 0.24608982874099442
+    },
+    {
+      "id": "831af2da7f0cea0d4de6",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.22918162474528125
+    },
+    {
+      "id": "d3ecad6466fe66185a4c",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.21648594979795086
+    },
+    {
+      "id": "d73f121b107498ce9e3d",
+      "neighbor": "2acd8ccf5c06bc8ed0a7",
+      "cosine": 0.2208599372239572
+    },
+    {
+      "id": "ddf3425d7d8bbe630b5b",
+      "neighbor": "153c80e8085035843cac",
+      "cosine": 0.18809745004542933
+    },
+    {
+      "id": "bbe24ab5b95327bf2260",
+      "neighbor": "b9ffe558b68acb9f804e",
+      "cosine": 0.19249009135650774
+    },
+    {
+      "id": "d168ab6dadeb8671d6c0",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.21141373427568722
+    },
+    {
+      "id": "3aa0cd48f66635eea0ba",
+      "neighbor": "928c0ed6524596c04f76",
+      "cosine": 0.187455457056637
+    },
+    {
+      "id": "3b0b09dd9e7e452b8523",
+      "neighbor": "3a21f31d3a98159797f4",
+      "cosine": 0.20285596973737627
+    },
+    {
+      "id": "8d5caf2894c0208f1f2c",
+      "neighbor": "25353cdbcee86718da1e",
+      "cosine": 0.2122856942574322
+    },
+    {
+      "id": "028b81b68a60fa9e6677",
+      "neighbor": "153c80e8085035843cac",
+      "cosine": 0.18809745004542933
+    },
+    {
+      "id": "627aa33fedb1a8db2e3b",
+      "neighbor": "153c80e8085035843cac",
+      "cosine": 0.18482609515030293
+    },
+    {
+      "id": "6fb1694af1cc966db13f",
+      "neighbor": "928c0ed6524596c04f76",
+      "cosine": 0.18341680044397632
+    },
+    {
+      "id": "4bfba57a9e8c9fb6d325",
+      "neighbor": "3a21f31d3a98159797f4",
+      "cosine": 0.1967238125317079
+    },
+    {
+      "id": "dd8d51c5101c7e53829e",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.20774557727778822
+    },
+    {
+      "id": "8b05c1d7d05f88c90e5b",
+      "neighbor": "de6041c964954b2a47f7",
+      "cosine": 0.18691494441539452
+    },
+    {
+      "id": "0800ff5ac798792b2a15",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.20720923041346762
+    },
+    {
+      "id": "0153624a5ffeedbebb6d",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.20252984791556863
+    },
+    {
+      "id": "2fd88d58d82c2936319d",
+      "neighbor": "011884549d858db7fed5",
+      "cosine": 0.21718552985391198
+    },
+    {
+      "id": "665579cb11b270b6efac",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.23882027426295865
+    },
+    {
+      "id": "a437f0198f7e5655b91b",
+      "neighbor": "928c0ed6524596c04f76",
+      "cosine": 0.20384916051965574
+    },
+    {
+      "id": "315f03ce793b2038f7d5",
+      "neighbor": "78dd80502434714e1d31",
+      "cosine": 0.18412677010846584
+    },
+    {
+      "id": "8f6c88331e08b7f97757",
+      "neighbor": "b9ffe558b68acb9f804e",
+      "cosine": 0.19249009135650774
+    },
+    {
+      "id": "c491761ede6df8ce9e21",
+      "neighbor": "4e23ae3c6cfd1c8603c2",
+      "cosine": 0.24608982874099442
+    },
+    {
+      "id": "e3565d7bacc37a99836b",
+      "neighbor": "b9ffe558b68acb9f804e",
+      "cosine": 0.2026450279294779
+    },
+    {
+      "id": "0f14fa2a62866eab5c93",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.21141373427568722
+    },
+    {
+      "id": "8bf4f4c6db3431c52834",
+      "neighbor": "1601abb133e591ebf2db",
+      "cosine": 0.20062922163429703
+    },
+    {
+      "id": "570f05f6432b9d1fa88f",
+      "neighbor": "2acd8ccf5c06bc8ed0a7",
+      "cosine": 0.18708717816341416
+    },
+    {
+      "id": "e82aaa9d336829f25fbe",
+      "neighbor": "812e3c9ede3d77e431a1",
+      "cosine": 0.3075317282257436
+    },
+    {
+      "id": "04023f307171b901298e",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.21141373427568722
+    },
+    {
+      "id": "718d3fbdc296fc8addf0",
+      "neighbor": "3a21f31d3a98159797f4",
+      "cosine": 0.32472423829872277
+    },
+    {
+      "id": "f4fe0fb8e56c27e5f8c6",
+      "neighbor": "812e3c9ede3d77e431a1",
+      "cosine": 0.31516124356547864
+    },
+    {
+      "id": "bfc6905769ff1aaeb8e5",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.20720923041346764
+    },
+    {
+      "id": "f53f0f5208bea39d3a73",
+      "neighbor": "2acd8ccf5c06bc8ed0a7",
+      "cosine": 0.23009717159770232
+    },
+    {
+      "id": "b2fbbb7fa4abcc255ba7",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.22918162474528123
+    },
+    {
+      "id": "3354e2f329d37b74ca51",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.20252984791556866
+    },
+    {
+      "id": "72796bd04f5cefc22675",
+      "neighbor": "928c0ed6524596c04f76",
+      "cosine": 0.20384916051965574
+    },
+    {
+      "id": "7f52fd72569f68468546",
+      "neighbor": "4c990331413bafa340cd",
+      "cosine": 0.1897643753139328
+    },
+    {
+      "id": "c41f07532597da2a5908",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.19808999831603158
+    },
+    {
+      "id": "eccae61f3d922dab10b4",
+      "neighbor": "7fce2bc789d26cba4d53",
+      "cosine": 0.24476975088858294
+    },
+    {
+      "id": "495c9ff4c3a255b9aa68",
+      "neighbor": "4e23ae3c6cfd1c8603c2",
+      "cosine": 0.2527629198122592
+    },
+    {
+      "id": "6544ec49dfb81209092d",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.19808999831603152
+    },
+    {
+      "id": "b58cb690d48542addb2e",
+      "neighbor": "928c0ed6524596c04f76",
+      "cosine": 0.187455457056637
+    },
+    {
+      "id": "6ba9c226f06696e9b1ab",
+      "neighbor": "b9ffe558b68acb9f804e",
+      "cosine": 0.19249009135650774
+    },
+    {
+      "id": "52334a85c2fe3ff9aac3",
+      "neighbor": "812e3c9ede3d77e431a1",
+      "cosine": 0.31516124356547864
+    },
+    {
+      "id": "eb9a0895473cf84669a3",
+      "neighbor": "a2d5a6dd6f8eb06bda7b",
+      "cosine": 0.21814578449428887
+    },
+    {
+      "id": "89ece34fcadd18a91a3a",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.20720923041346762
+    },
+    {
+      "id": "9a8c4234b4879d7e384f",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.21648594979795086
+    },
+    {
+      "id": "9233c7fb4b7d6de5480d",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.23083588283833853
+    },
+    {
+      "id": "8622d54659a65ede45f6",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.18410750013050736
+    },
+    {
+      "id": "4241f3d415e39aff42a0",
+      "neighbor": "153c80e8085035843cac",
+      "cosine": 0.18809745004542933
+    },
+    {
+      "id": "34210050970092558524",
+      "neighbor": "78dd80502434714e1d31",
+      "cosine": 0.18553226526171082
+    },
+    {
+      "id": "b6ea1f18898826b0c847",
+      "neighbor": "153c80e8085035843cac",
+      "cosine": 0.18482609515030293
+    },
+    {
+      "id": "19f2e775a188fd8cde3b",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.21648594979795086
+    },
+    {
+      "id": "29dabdff6d234cf99aad",
+      "neighbor": "9e4ee841d1c23b240e60",
+      "cosine": 0.1971890321147052
+    },
+    {
+      "id": "313cca5eb64f1d3bbdb6",
+      "neighbor": "928c0ed6524596c04f76",
+      "cosine": 0.18341680044397632
+    },
+    {
+      "id": "61fcae4fe99db011e203",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.19281509035282574
+    },
+    {
+      "id": "5b3d9797786029c18b36",
+      "neighbor": "00251c8027ddd012029a",
+      "cosine": 0.2214374622254021
+    },
+    {
+      "id": "1b47e59157981eaf3e57",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.20774557727778822
+    },
+    {
+      "id": "12d32d8a971ef1fafe94",
+      "neighbor": "b9ffe558b68acb9f804e",
+      "cosine": 0.2026450279294779
+    },
+    {
+      "id": "1ae660379a52956d13fe",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.19281509035282574
+    },
+    {
+      "id": "7fc90e3c86c9055b0412",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.23882027426295865
+    },
+    {
+      "id": "6f435515978bee6d7e36",
+      "neighbor": "928c0ed6524596c04f76",
+      "cosine": 0.18745545705663696
+    },
+    {
+      "id": "c280685d25d3a47172de",
+      "neighbor": "2acd8ccf5c06bc8ed0a7",
+      "cosine": 0.23009717159770232
+    },
+    {
+      "id": "b1e89d4b3842496ffe2d",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.20774557727778822
+    },
+    {
+      "id": "95948df66c1d5c33ddb1",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.19808999831603158
+    },
+    {
+      "id": "e7021e08080aaf307ec2",
+      "neighbor": "86ebebf415b5789e6c3f",
+      "cosine": 0.380596810607567
+    },
+    {
+      "id": "bbb5546724bab64e660c",
+      "neighbor": "b9ffe558b68acb9f804e",
+      "cosine": 0.19249009135650774
+    },
+    {
+      "id": "86c20657e90d16ca506e",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.20252984791556866
+    },
+    {
+      "id": "47f2e9da64c9f126325e",
+      "neighbor": "2acd8ccf5c06bc8ed0a7",
+      "cosine": 0.19538980254033955
+    },
+    {
+      "id": "d5efe71cbe9104f60be0",
+      "neighbor": "1601abb133e591ebf2db",
+      "cosine": 0.19913418227746396
+    },
+    {
+      "id": "7bcda5ae4783b62906d1",
+      "neighbor": "1601abb133e591ebf2db",
+      "cosine": 0.20062922163429703
+    },
+    {
+      "id": "6d40e2d23b1ba165d21b",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.19808999831603152
+    },
+    {
+      "id": "4514ac4aef93aefa3946",
+      "neighbor": "3a21f31d3a98159797f4",
+      "cosine": 0.20285596973737627
+    },
+    {
+      "id": "baceee6e12fa3189ab4f",
+      "neighbor": "928c0ed6524596c04f76",
+      "cosine": 0.20384916051965574
+    },
+    {
+      "id": "76d3bf121a593d4d3e55",
+      "neighbor": "07554f5b86dee56fa6c7",
+      "cosine": 0.2036197301714419
+    },
+    {
+      "id": "14998d59028a7550d630",
+      "neighbor": "4e23ae3c6cfd1c8603c2",
+      "cosine": 0.22519699555472755
+    },
+    {
+      "id": "f91ad060d23797a4f193",
+      "neighbor": "4e23ae3c6cfd1c8603c2",
+      "cosine": 0.24608982874099442
+    },
+    {
+      "id": "0b5f3ded9953ae7f5a15",
+      "neighbor": "3a21f31d3a98159797f4",
+      "cosine": 0.19672381253170793
+    },
+    {
+      "id": "a37571516bce4c46a7f1",
+      "neighbor": "928c0ed6524596c04f76",
+      "cosine": 0.20504469339223133
+    },
+    {
+      "id": "6684580dea3832352c9a",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.19808999831603158
+    },
+    {
+      "id": "42da55ee38729d1c9812",
+      "neighbor": "061d22933377260f4e03",
+      "cosine": 0.21419130086374102
+    },
+    {
+      "id": "cea1ce42e8e1321276ce",
+      "neighbor": "3a21f31d3a98159797f4",
+      "cosine": 0.3375044723758017
+    },
+    {
+      "id": "b249cc1954322d27ecc6",
+      "neighbor": "4e23ae3c6cfd1c8603c2",
+      "cosine": 0.24608982874099442
+    },
+    {
+      "id": "2a94f3a169de00b795b1",
+      "neighbor": "3a21f31d3a98159797f4",
+      "cosine": 0.342568924122187
+    },
+    {
+      "id": "a50b79f761b3c6711abd",
+      "neighbor": "812e3c9ede3d77e431a1",
+      "cosine": 0.3018618277548854
+    },
+    {
+      "id": "5242a62502a1f044239b",
+      "neighbor": "153c80e8085035843cac",
+      "cosine": 0.18809745004542933
+    },
+    {
+      "id": "3d2e95970bc40e7806b0",
+      "neighbor": "3a21f31d3a98159797f4",
+      "cosine": 0.3160157868064335
+    },
+    {
+      "id": "f55b97c2d54172cffae2",
+      "neighbor": "1601abb133e591ebf2db",
+      "cosine": 0.200629221634297
+    },
+    {
+      "id": "a1681e5c7c2ad9e5ab5f",
+      "neighbor": "1601abb133e591ebf2db",
+      "cosine": 0.19913418227746396
+    },
+    {
+      "id": "47eb24d294125a18d256",
+      "neighbor": "4e23ae3c6cfd1c8603c2",
+      "cosine": 0.22519699555472755
+    },
+    {
+      "id": "b38948de25f2d8d7e702",
+      "neighbor": "5789a669953713e1b969",
+      "cosine": 0.19281509035282574
+    },
+    {
+      "id": "37786ae057900d0c501f",
+      "neighbor": "ddc02c3a30b49dc5fe87",
+      "cosine": 0.23882027426295865
+    },
+    {
+      "id": "e79dec01599daeedb63a",
+      "neighbor": "ee6a6d6e97f0d9ea35f4",
+      "cosine": 0.18860016266720483
+    }
+  ],
+  "predictions": [
+    {
+      "id": "4a3cad1782e9b8fe0a28",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.tariff * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT source_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "c097ddc29377404dc9ac",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.tariff * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT source_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "cc6a650f8a7a7095bde4",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.tariff + COALESCE(a.adj, 0)) AS total FROM cargo AS s LEFT JOIN (SELECT source_key, SUM(amendment) AS adj FROM waybills GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "52f4416a0b680a6d317d",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.tariff * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT source_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "a8bb9d935950651e12ad",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.tariff * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT source_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "ce211b49e8e8bf2987da",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.tariff * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT source_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "0192502c8f8623636d9b",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.quote_cents * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, change_key ORDER BY build_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "ebc2fb5d08ce13520d51",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.quote_cents + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM bursaries WHERE accepted_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "d6d1b5afbc10c1026278",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.quote_cents * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, change_key ORDER BY build_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "2c403abf5f585006fc3d",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.quote_cents * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, change_key ORDER BY build_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "74aaed91910353dab0bf",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.quote_cents * s.terms - COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM bursaries WHERE accepted_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "60b7b32737a7cf9cd051",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.quote_cents * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, change_key ORDER BY build_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "3bb1e6be3619a35a6855",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT link_no, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, charge_ref ORDER BY cut_no DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "13438e8eaa02cb94fe90",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT link_no, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, charge_ref ORDER BY cut_no DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "0eaba2c5466cf5799c98",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT link_no, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, charge_ref ORDER BY cut_no DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "ee7be57b89d12a8bcb97",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT link_no, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, charge_ref ORDER BY cut_no DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "ad6483372b07fa2162d7",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "6a63ba19ce58347addc9",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "25b3775a241106ff0a67",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT reference_no, SUM(markup) AS adj FROM adjustments GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "9ffc0f597912896b1a6c",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT reference_no, SUM(markup) AS adj FROM adjustments GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "97b2b9b06d44cd70d2d0",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents + COALESCE(a.adj, 0)) AS total FROM printing AS s LEFT JOIN (SELECT reference_no, SUM(markup) AS adj FROM adjustments GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "49ba71f509545e4a0393",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT reference_no, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, change_key ORDER BY build_no DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "77fe8d68df578f379d5a",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT reference_no, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, change_key ORDER BY build_no DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "092f51bed74c7a007aa3",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s LEFT JOIN (SELECT reference_no, SUM(markup) AS adj FROM adjustments GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "1c0b7d612b52fc456c7e",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT txn_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY txn_key, strand ORDER BY edit_order DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "30f16b8625a6ce7febea",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT txn_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY txn_key, strand ORDER BY edit_order DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "469c12d031be2d159d3e",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT txn_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY txn_key, strand ORDER BY edit_order DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "bb30592dbc221c3fa580",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT txn_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY txn_key, strand ORDER BY edit_order DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "fbb1dbe53f9ca6ce302f",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT txn_key, SUM(amendment) AS adj FROM waybills GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "779732150aac6d4b8b28",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"direction\"}"
+    },
+    {
+      "id": "cede581943e4982988f9",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.quote_cents * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, change_key ORDER BY build_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "e49989dd589f5669f96c",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.quote_cents * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, change_key ORDER BY build_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "a087edded7c15546c182",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.quote_cents * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, change_key ORDER BY build_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "ae196afe29d23927de50",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.quote_cents * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM bursaries GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "07358e0f9f80a3ed4a13",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.quote_cents * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, change_key ORDER BY build_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "ae3b6f313a7604189e99",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.quote_cents * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, change_key ORDER BY build_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "a2d4887e471b8c25c8ae",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.quote_cents + COALESCE(a.adj, 0)) AS total FROM devices AS s LEFT JOIN (SELECT source_key, SUM(fee) AS adj FROM allowances_log GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "0207df6f7bdc549772d7",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.quote_cents * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT source_key, SUM(fee) AS adj FROM allowances_log GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "afd4bfaecb9a2a4117fc",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.quote_cents + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT source_key, SUM(fee) AS adj FROM allowances_log WHERE accepted_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "15d048231ca0d6318e98",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "30f23f7873a16c379aa7",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.quote_cents * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT source_key, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, change_key ORDER BY build_no DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "bff7799247c952c8115f",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.quote_cents * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT source_key, SUM(fee) AS adj FROM allowances_log GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "891a9a94b0e1241d5174",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.initial_value * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT source_key, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, strand ORDER BY edit_order DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.desk\"}"
+    },
+    {
+      "id": "008e67c36ceb35556562",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.initial_value * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT source_key, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, strand ORDER BY edit_order DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.desk\"}"
+    },
+    {
+      "id": "b797a3383f67b33b83b6",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.initial_value + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT source_key, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, strand ORDER BY edit_order DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.desk\"}"
+    },
+    {
+      "id": "8cb75e852caf62c0e9f4",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.initial_value * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT source_key, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, strand ORDER BY edit_order DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.desk\"}"
+    },
+    {
+      "id": "5e38c1220756c685d698",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.initial_value * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT source_key, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, strand ORDER BY edit_order DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.desk\"}"
+    },
+    {
+      "id": "42d540714b846ecbcf6a",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "11462122c4537e662556",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.quote_cents * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT reference_no, SUM(amendment) AS adj FROM waybills GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.port\"}"
+    },
+    {
+      "id": "f3a0ad04590a082027f2",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.quote_cents * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT reference_no, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, change_key ORDER BY build_no DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.port\"}"
+    },
+    {
+      "id": "015c8920932b6fc34eb5",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "20bcaacf2efb5cc2a066",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.quote_cents * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT reference_no, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, change_key ORDER BY build_no DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.port\"}"
+    },
+    {
+      "id": "c1356e9d826f50467004",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.quote_cents + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT reference_no, SUM(amendment) AS adj FROM waybills WHERE accepted_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.port\"}"
+    },
+    {
+      "id": "1e623f9c0f0d5e7b5a9b",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "a52bbd145b1cd9b325f6",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.initial_value * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, strand ORDER BY edit_order DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "cd1a361399f8806c217b",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.initial_value * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, strand ORDER BY edit_order DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "49f9e7fd482caaba354d",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.initial_value * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, strand ORDER BY edit_order DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "5e8e4a1d1d0d1e85cec8",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.initial_value * s.terms - COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM bursaries WHERE is_ready = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "8cc1c3770559067b7270",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.initial_value * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, strand ORDER BY edit_order DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "07f99d68d53e19f5d2d0",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.initial_value * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT source_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, strand ORDER BY edit_order DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "3fa3a29c8158148ad3d4",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT source_key, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "48833129d14dfd776998",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT source_key, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "81ee7bfde43341c683da",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT source_key, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "53ea5cedd0dad9560fb7",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT source_key, SUM(fee) AS adj FROM allowances_log WHERE use_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "61ee86d5aff069b9db4c",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "7f9c7a9965ecc5016815",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT source_key, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "77747c008000e6324693",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "4de8b33edac414940a1f",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.tariff * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT link_no, SUM(markup) AS adj FROM adjustments GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "94dbca48c7989d85c26f",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.tariff * s.pages - COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT link_no, SUM(markup) AS adj FROM adjustments WHERE use_flag = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "0b66a76393267d45c1f7",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.tariff * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT link_no, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, charge_ref ORDER BY cut_no DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "a6598240cdda503efe10",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.tariff * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT link_no, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, charge_ref ORDER BY cut_no DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "239270262ebb212a046e",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.tariff * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT link_no, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, charge_ref ORDER BY cut_no DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "7801f4900bde7f93bc63",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.tariff * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT source_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "50bbd812e75766a877e9",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.tariff * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT source_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "6788b3373f047d743daa",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.tariff * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT source_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "6c88f1596d0bf47c7a78",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.tariff * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT source_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "0ce9518802bfc2c36620",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.tariff * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT source_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "4d8764ad3561dfe698fb",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.tariff * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT source_key, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY source_key, charge_ref ORDER BY cut_no DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 GROUP BY source_key) AS a ON s.source_key = a.source_key GROUP BY s.port\"}"
+    },
+    {
+      "id": "651af68c6e66944175c3",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.tariff * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT reference_no, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, charge_ref ORDER BY cut_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "a542419449e7eb19a17d",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.tariff * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT reference_no, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, charge_ref ORDER BY cut_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "fcb9f8d885d623698257",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.tariff * s.terms - COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT reference_no, SUM(grant_value) AS adj FROM bursaries WHERE use_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "39d1b5daab90fc04e2cd",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.tariff * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT reference_no, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, charge_ref ORDER BY cut_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "1bfeedef20d45191e31a",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.tariff * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT reference_no, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, charge_ref ORDER BY cut_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "a89a48af3cbc04bc5e74",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.tariff * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT reference_no, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, charge_ref ORDER BY cut_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "0d8837ca6611356164fb",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT txn_key, SUM(fee) AS adj FROM allowances_log WHERE use_flag = 1 GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "1277955cf394fd2d6a56",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT txn_key, SUM(fee) AS adj FROM allowances_log WHERE use_flag = 1 GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "e9d655cb3534232ed7cc",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff + COALESCE(a.adj, 0)) AS total FROM devices AS s LEFT JOIN (SELECT txn_key, SUM(fee) AS adj FROM allowances_log GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "dd2ab8cc75f8ea29fcfb",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff * s.licenses - COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT txn_key, SUM(fee) AS adj FROM allowances_log WHERE use_flag = 1 GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "68fc8315d1e34e8af32f",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT txn_key, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY txn_key, charge_ref ORDER BY cut_no DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "483ae8e1d9c4d54af9c8",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"basis\"}"
+    },
+    {
+      "id": "f1f5e764e86364ecb4c0",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "e8118a21f6aeded9f991",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.initial_value + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT link_no, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, strand ORDER BY edit_order DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "ce2adbf08031179bf681",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.initial_value * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT link_no, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, strand ORDER BY edit_order DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "49e3f4a3d9507f8b4258",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "6820ee89af9a93a607cc",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.initial_value * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT link_no, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, strand ORDER BY edit_order DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "8f007a96846f56a8c5fe",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "dabcfdac806c7e50585a",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT link_no, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, strand ORDER BY edit_order DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.port\"}"
+    },
+    {
+      "id": "4ab7b5e984e9e7962a05",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT link_no, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, strand ORDER BY edit_order DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.port\"}"
+    },
+    {
+      "id": "566727e836619ba385da",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT link_no, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, strand ORDER BY edit_order DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.port\"}"
+    },
+    {
+      "id": "4b2276bdbc451f9043a7",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT link_no, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, strand ORDER BY edit_order DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.port\"}"
+    },
+    {
+      "id": "387831915fd0517d74d4",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT link_no, SUM(amendment) AS adj FROM waybills GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.port\"}"
+    },
+    {
+      "id": "decde980c0f78d8ae762",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "cfe9fe946b4eac17d95e",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.initial_value * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT link_no, SUM(grant_value) AS adj FROM bursaries GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "3fb86fdfea935a87ba5b",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "334de0bc01fa479d5114",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.initial_value * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT link_no, SUM(grant_value) AS adj FROM bursaries GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "6b0efc60ad1d920ece18",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.initial_value * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT link_no, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, strand ORDER BY edit_order DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "7bf9583affe417630942",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.initial_value * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT link_no, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, strand ORDER BY edit_order DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "adf8092b0c359bd85530",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "9d261c8a73b010ab7d25",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.initial_value * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT link_no, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, strand ORDER BY edit_order DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "35782b2b1de5cde4a49f",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.initial_value * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT link_no, SUM(fee) AS adj FROM allowances_log GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "f63b917648dbd544dc9d",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.initial_value * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT link_no, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, strand ORDER BY edit_order DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "1a091488369a08212678",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.initial_value * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT link_no, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, strand ORDER BY edit_order DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "dd03f0523e169c543534",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.initial_value * s.licenses - COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT link_no, SUM(fee) AS adj FROM allowances_log WHERE is_ready = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "840b16569e3230b27586",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.initial_value * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT link_no, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, strand ORDER BY edit_order DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "13f9dadac53128c220ff",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents + COALESCE(a.adj, 0)) AS total FROM printing AS s LEFT JOIN (SELECT reference_no, SUM(markup) AS adj FROM adjustments GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "40f7bb78b644fd419d68",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents + COALESCE(a.adj, 0)) AS total FROM printing AS s LEFT JOIN (SELECT reference_no, SUM(markup) AS adj FROM adjustments GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "c59245acee17885a50ba",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT reference_no, SUM(markup) AS adj FROM adjustments GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "8c184f596cc78602e8be",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "987d81887b2c500a9ebf",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT reference_no, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, change_key ORDER BY build_no DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "7dd1b46879c2c0ced22d",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s LEFT JOIN (SELECT reference_no, SUM(markup) AS adj FROM adjustments GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "44174ccd316e3529aa8c",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT reference_no, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, strand ORDER BY edit_order DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.port\"}"
+    },
+    {
+      "id": "2feedfb72906d017a64b",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT reference_no, SUM(amendment) AS adj FROM waybills WHERE is_ready = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.port\"}"
+    },
+    {
+      "id": "fb9601ab9951f468fd49",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT reference_no, SUM(amendment) AS adj FROM waybills GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.port\"}"
+    },
+    {
+      "id": "87ece642f1cc556ab843",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT reference_no, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, strand ORDER BY edit_order DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 AND is_ready = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.port\"}"
+    },
+    {
+      "id": "3c07acb47855ad96724b",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "71c68eb46170ae52fed4",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.port, SUM(s.initial_value * s.pallets + COALESCE(a.adj, 0)) AS total FROM cargo AS s JOIN (SELECT reference_no, SUM(amendment) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, strand ORDER BY edit_order DESC) AS rn FROM waybills) AS ranked WHERE rn = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.port\"}"
+    },
+    {
+      "id": "5cc0e981cccc512254b6",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.tariff * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT txn_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY txn_key, charge_ref ORDER BY cut_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "7243036215fb625ebea4",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.tariff * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT txn_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY txn_key, charge_ref ORDER BY cut_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "d8b985a2c5a644416b32",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.tariff * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT txn_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY txn_key, charge_ref ORDER BY cut_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "c80a5b5be581f18c7773",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.tariff * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT txn_key, SUM(grant_value) AS adj FROM bursaries GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "6a734306a3329fe360bc",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "375b8649bf4626017591",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.faculty, SUM(s.tariff * s.terms + COALESCE(a.adj, 0)) AS total FROM courses AS s JOIN (SELECT txn_key, SUM(grant_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY txn_key, charge_ref ORDER BY cut_no DESC) AS rn FROM bursaries) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY txn_key) AS a ON s.txn_key = a.txn_key GROUP BY s.faculty\"}"
+    },
+    {
+      "id": "45b21c72946fbb2bf5c2",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT reference_no, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, charge_ref ORDER BY cut_no DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "e78449c670f45d8bc605",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT reference_no, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, charge_ref ORDER BY cut_no DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "25e2d2a01e9b94f84b2e",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT reference_no, SUM(fee) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY reference_no, charge_ref ORDER BY cut_no DESC) AS rn FROM allowances_log) AS ranked WHERE rn = 1 AND use_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "f16b0d8bf8ec2173e6ed",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "62a596b8604f1c205e68",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff * s.licenses + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT reference_no, SUM(fee) AS adj FROM allowances_log GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "84c5982b90cc8c91f32a",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.fleet, SUM(s.tariff + COALESCE(a.adj, 0)) AS total FROM devices AS s JOIN (SELECT reference_no, SUM(fee) AS adj FROM allowances_log WHERE use_flag = 1 GROUP BY reference_no) AS a ON s.reference_no = a.reference_no GROUP BY s.fleet\"}"
+    },
+    {
+      "id": "6614f6e84e91c3ec2b55",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT link_no, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, change_key ORDER BY build_no DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "a5ec8ea1b2b64315c8fb",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT link_no, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, change_key ORDER BY build_no DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "e17c82b14a2357235b85",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT link_no, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, change_key ORDER BY build_no DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "64fc69df45626e6e9e28",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT link_no, SUM(markup) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY link_no, change_key ORDER BY build_no DESC) AS rn FROM adjustments) AS ranked WHERE rn = 1 AND accepted_flag = 1 GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "020d06d27ad601092204",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents + COALESCE(a.adj, 0)) AS total FROM printing AS s LEFT JOIN (SELECT link_no, SUM(markup) AS adj FROM adjustments GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "3901cbf0c98b6517358f",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.desk, SUM(s.quote_cents * s.pages + COALESCE(a.adj, 0)) AS total FROM printing AS s JOIN (SELECT link_no, SUM(markup) AS adj FROM adjustments GROUP BY link_no) AS a ON s.link_no = a.link_no GROUP BY s.desk\"}"
+    },
+    {
+      "id": "ef035bcad854818f7693",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "80a3fc9c0a99c92fa0f6",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "ff53cd2a63922e4258d2",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "315381d33fbacfecd582",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.billing_value * s.kilos + COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT document_ref, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, stream_no ORDER BY series_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.mill\"}"
+    },
+    {
+      "id": "1ee77bfe5c750f6d5b50",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.billing_value + COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT document_ref, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, stream_no ORDER BY series_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.mill\"}"
+    },
+    {
+      "id": "b5aeb54fffa32e3d42ca",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "71ec3e3ba824a2b4a986",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "71658a601c450996a87f",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "0c40c045640b1b481b9a",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal + COALESCE(a.adj, 0)) AS total FROM workspaces AS s JOIN (SELECT line_key, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 AND in_scope = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "72286295b386cd1d76d4",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "3cd3c50445da1214d301",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal * s.users - COALESCE(a.adj, 0)) AS total FROM workspaces AS s LEFT JOIN (SELECT line_key, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "2d705bcddf4c5bffd912",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "403b0f1f3e837e45a9fb",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value + COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT parent_no, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.booker\"}"
+    },
+    {
+      "id": "9e465a4f5f37232e34bc",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value * s.events + COALESCE(a.adj, 0)) AS total FROM venues AS s JOIN (SELECT parent_no, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.booker\"}"
+    },
+    {
+      "id": "2ae73691548826c0fd9f",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value + COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT parent_no, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.booker\"}"
+    },
+    {
+      "id": "5394f61f5a0de53ee0b5",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "09ddd7714fc563e19375",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value * s.events + COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT parent_no, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.booker\"}"
+    },
+    {
+      "id": "31ee60bbd17533cf318c",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value + COALESCE(a.adj, 0)) AS total FROM venues AS s JOIN (SELECT parent_no, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.booker\"}"
+    },
+    {
+      "id": "46b7c940569ec2a4b12c",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.billing_value * s.berths - COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT line_key, SUM(adjustment_value) AS adj FROM updates_log WHERE ok_flag = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "45caad7ef1c8f2d49e97",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.billing_value * s.berths - COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT line_key, SUM(adjustment_value) AS adj FROM updates_log WHERE ok_flag = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "1c91caec21297498fdfc",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.billing_value * s.berths - COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT line_key, SUM(adjustment_value) AS adj FROM updates_log WHERE ok_flag = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "0b3220c39652fe0e9eb0",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.billing_value * s.berths - COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT line_key, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "58a4aa4e371c87dcef00",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.billing_value * s.berths + COALESCE(a.adj, 0)) AS total FROM reservations AS s JOIN (SELECT line_key, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "9542054fa8f86b74f3b5",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "82661293371df8dd56c1",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.stated_price * s.kilos + COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT document_ref, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, reason_no ORDER BY issue_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.mill\"}"
+    },
+    {
+      "id": "6aad37a4075e1a2d16e5",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "bcb96c3760623c39ca0d",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.stated_price * s.kilos + COALESCE(a.adj, 0)) AS total FROM loads_in AS s JOIN (SELECT document_ref, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, reason_no ORDER BY issue_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.mill\"}"
+    },
+    {
+      "id": "148184608998465e2c1f",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.stated_price * s.kilos - COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT document_ref, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, reason_no ORDER BY issue_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.mill\"}"
+    },
+    {
+      "id": "7d31d7ef61de461f927e",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "b6bcc07cf7d2abf75631",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"basis\"}"
+    },
+    {
+      "id": "49d641676edb8802dcfd",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal - COALESCE(a.adj, 0)) AS total FROM workspaces AS s LEFT JOIN (SELECT parent_no, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "14cd47656f0f09080ffe",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal * s.users - COALESCE(a.adj, 0)) AS total FROM workspaces AS s LEFT JOIN (SELECT parent_no, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 AND in_scope = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "01d3b86e0faa5909d51f",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal * s.users + COALESCE(a.adj, 0)) AS total FROM workspaces AS s JOIN (SELECT parent_no, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "cb6cf887fd0bc2a91897",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "af1dd88230e58d027719",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal * s.users - COALESCE(a.adj, 0)) AS total FROM workspaces AS s LEFT JOIN (SELECT parent_no, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "05d9ed7c203cc691433c",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "ca6225633162b9476efc",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.nominal * s.events + COALESCE(a.adj, 0)) AS total FROM venues AS s JOIN (SELECT document_ref, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, feed_ref ORDER BY revision_index DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.booker\"}"
+    },
+    {
+      "id": "c762cfa2fdb75137950a",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.nominal + COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT document_ref, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, feed_ref ORDER BY revision_index DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.booker\"}"
+    },
+    {
+      "id": "9a0d02846c270efd7a47",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.nominal + COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT document_ref, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, feed_ref ORDER BY revision_index DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.booker\"}"
+    },
+    {
+      "id": "9303719fc32f3a3562cc",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "8ae967857e010afa7340",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.nominal * s.events + COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT document_ref, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, feed_ref ORDER BY revision_index DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.booker\"}"
+    },
+    {
+      "id": "1c529f7e4b1c01df0470",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "0a737077ba0e81ecf6e5",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "9afaf76d95411bfaa0a1",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "a6eb82a25f5bf7d65b1b",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.stated_price * s.berths + COALESCE(a.adj, 0)) AS total FROM reservations AS s JOIN (SELECT document_ref, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, reason_no ORDER BY issue_no DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "98d3cc5877e3de99077c",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.stated_price * s.berths - COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT document_ref, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, reason_no ORDER BY issue_no DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "73e7da29887fe51e7796",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "ea4a76df30d85b3a0c03",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "107bf9becd6a9cb38456",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.billing_value * s.kilos - COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT line_key, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.mill\"}"
+    },
+    {
+      "id": "79f86922b76d2b52b90a",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.billing_value * s.kilos - COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT line_key, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.mill\"}"
+    },
+    {
+      "id": "91bf710a21b508a215da",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "831af2da7f0cea0d4de6",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "d3ecad6466fe66185a4c",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "d73f121b107498ce9e3d",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "ddf3425d7d8bbe630b5b",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.billing_value + COALESCE(a.adj, 0)) AS total FROM workspaces AS s JOIN (SELECT origin_key, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, stream_no ORDER BY series_no DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 AND ok_flag = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "bbe24ab5b95327bf2260",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.billing_value * s.users + COALESCE(a.adj, 0)) AS total FROM workspaces AS s LEFT JOIN (SELECT origin_key, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, stream_no ORDER BY series_no DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "d168ab6dadeb8671d6c0",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "3aa0cd48f66635eea0ba",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.billing_value + COALESCE(a.adj, 0)) AS total FROM workspaces AS s LEFT JOIN (SELECT origin_key, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, stream_no ORDER BY series_no DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "3b0b09dd9e7e452b8523",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.billing_value * s.users + COALESCE(a.adj, 0)) AS total FROM workspaces AS s JOIN (SELECT origin_key, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, stream_no ORDER BY series_no DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "8d5caf2894c0208f1f2c",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.billing_value + COALESCE(a.adj, 0)) AS total FROM workspaces AS s JOIN (SELECT origin_key, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, stream_no ORDER BY series_no DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "028b81b68a60fa9e6677",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value + COALESCE(a.adj, 0)) AS total FROM venues AS s JOIN (SELECT line_key, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 AND ok_flag = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "627aa33fedb1a8db2e3b",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value + COALESCE(a.adj, 0)) AS total FROM venues AS s JOIN (SELECT line_key, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 AND ok_flag = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "6fb1694af1cc966db13f",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value + COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT line_key, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "4bfba57a9e8c9fb6d325",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value * s.events + COALESCE(a.adj, 0)) AS total FROM venues AS s JOIN (SELECT line_key, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "dd8d51c5101c7e53829e",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value * s.events - COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT line_key, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "8b05c1d7d05f88c90e5b",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value * s.events + COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT line_key, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "0800ff5ac798792b2a15",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "0153624a5ffeedbebb6d",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "2fd88d58d82c2936319d",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.stated_price * s.berths + COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT origin_key, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, reason_no ORDER BY issue_no DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "665579cb11b270b6efac",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "a437f0198f7e5655b91b",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.stated_price + COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT origin_key, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, reason_no ORDER BY issue_no DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "315f03ce793b2038f7d5",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.stated_price * s.berths - COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT origin_key, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, reason_no ORDER BY issue_no DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "8f6c88331e08b7f97757",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.stated_price * s.kilos + COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT parent_no, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, reason_no ORDER BY issue_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.mill\"}"
+    },
+    {
+      "id": "c491761ede6df8ce9e21",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "e3565d7bacc37a99836b",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.stated_price * s.kilos + COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT parent_no, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, reason_no ORDER BY issue_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.mill\"}"
+    },
+    {
+      "id": "0f14fa2a62866eab5c93",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "8bf4f4c6db3431c52834",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.stated_price * s.kilos - COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT parent_no, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, reason_no ORDER BY issue_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 AND can_bill = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.mill\"}"
+    },
+    {
+      "id": "570f05f6432b9d1fa88f",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "e82aaa9d336829f25fbe",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.billing_value * s.users - COALESCE(a.adj, 0)) AS total FROM workspaces AS s LEFT JOIN (SELECT origin_key, SUM(balance_change) AS adj FROM promotions WHERE ok_flag = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "04023f307171b901298e",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "718d3fbdc296fc8addf0",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.billing_value * s.users + COALESCE(a.adj, 0)) AS total FROM workspaces AS s JOIN (SELECT origin_key, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, stream_no ORDER BY series_no DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "f4fe0fb8e56c27e5f8c6",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.billing_value * s.users - COALESCE(a.adj, 0)) AS total FROM workspaces AS s LEFT JOIN (SELECT origin_key, SUM(balance_change) AS adj FROM promotions WHERE ok_flag = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "bfc6905769ff1aaeb8e5",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "f53f0f5208bea39d3a73",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "b2fbbb7fa4abcc255ba7",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "3354e2f329d37b74ca51",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "72796bd04f5cefc22675",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.stated_price + COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT document_ref, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, reason_no ORDER BY issue_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.booker\"}"
+    },
+    {
+      "id": "7f52fd72569f68468546",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.stated_price * s.events - COALESCE(a.adj, 0)) AS total FROM venues AS s JOIN (SELECT document_ref, SUM(extra_cost) AS adj FROM extras_feed GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.booker\"}"
+    },
+    {
+      "id": "c41f07532597da2a5908",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.stated_price * s.events - COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT document_ref, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, reason_no ORDER BY issue_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.booker\"}"
+    },
+    {
+      "id": "eccae61f3d922dab10b4",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "495c9ff4c3a255b9aa68",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "6544ec49dfb81209092d",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.nominal * s.berths - COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT parent_no, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, feed_ref ORDER BY revision_index DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "b58cb690d48542addb2e",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.nominal + COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT parent_no, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, feed_ref ORDER BY revision_index DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "6ba9c226f06696e9b1ab",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.nominal * s.berths + COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT parent_no, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, feed_ref ORDER BY revision_index DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "52334a85c2fe3ff9aac3",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.nominal * s.berths - COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT parent_no, SUM(adjustment_value) AS adj FROM updates_log WHERE in_scope = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "eb9a0895473cf84669a3",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.nominal + COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT parent_no, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY parent_no, feed_ref ORDER BY revision_index DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY parent_no) AS a ON s.parent_no = a.parent_no GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "89ece34fcadd18a91a3a",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "9a8c4234b4879d7e384f",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "9233c7fb4b7d6de5480d",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "8622d54659a65ede45f6",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.stated_price * s.kilos - COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT document_ref, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, reason_no ORDER BY issue_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.mill\"}"
+    },
+    {
+      "id": "4241f3d415e39aff42a0",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.stated_price + COALESCE(a.adj, 0)) AS total FROM loads_in AS s JOIN (SELECT document_ref, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, reason_no ORDER BY issue_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 AND can_bill = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.mill\"}"
+    },
+    {
+      "id": "34210050970092558524",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.stated_price * s.kilos - COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT document_ref, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, reason_no ORDER BY issue_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.mill\"}"
+    },
+    {
+      "id": "b6ea1f18898826b0c847",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal + COALESCE(a.adj, 0)) AS total FROM workspaces AS s JOIN (SELECT document_ref, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 AND in_scope = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "19f2e775a188fd8cde3b",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "29dabdff6d234cf99aad",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal * s.users + COALESCE(a.adj, 0)) AS total FROM workspaces AS s JOIN (SELECT document_ref, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "313cca5eb64f1d3bbdb6",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal + COALESCE(a.adj, 0)) AS total FROM workspaces AS s LEFT JOIN (SELECT document_ref, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "61fcae4fe99db011e203",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal * s.users - COALESCE(a.adj, 0)) AS total FROM workspaces AS s LEFT JOIN (SELECT document_ref, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "5b3d9797786029c18b36",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal * s.users + COALESCE(a.adj, 0)) AS total FROM workspaces AS s LEFT JOIN (SELECT document_ref, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "1b47e59157981eaf3e57",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value * s.events - COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT origin_key, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "12d32d8a971ef1fafe94",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value * s.events + COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT origin_key, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "1ae660379a52956d13fe",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value * s.events - COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT origin_key, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "7fc90e3c86c9055b0412",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "6f435515978bee6d7e36",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.billing_value + COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT origin_key, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, stream_no ORDER BY series_no DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "c280685d25d3a47172de",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "b1e89d4b3842496ffe2d",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.billing_value * s.berths - COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT line_key, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "95948df66c1d5c33ddb1",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.billing_value * s.berths - COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT line_key, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "e7021e08080aaf307ec2",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "bbb5546724bab64e660c",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.billing_value * s.berths + COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT line_key, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "86c20657e90d16ca506e",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "47f2e9da64c9f126325e",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "d5efe71cbe9104f60be0",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.billing_value * s.kilos - COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT line_key, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 AND ok_flag = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.mill\"}"
+    },
+    {
+      "id": "7bcda5ae4783b62906d1",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.billing_value * s.kilos - COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT line_key, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 AND ok_flag = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.mill\"}"
+    },
+    {
+      "id": "6d40e2d23b1ba165d21b",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.billing_value * s.kilos - COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT line_key, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.mill\"}"
+    },
+    {
+      "id": "4514ac4aef93aefa3946",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.billing_value * s.kilos + COALESCE(a.adj, 0)) AS total FROM loads_in AS s JOIN (SELECT line_key, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.mill\"}"
+    },
+    {
+      "id": "baceee6e12fa3189ab4f",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.mill, SUM(s.billing_value + COALESCE(a.adj, 0)) AS total FROM loads_in AS s LEFT JOIN (SELECT line_key, SUM(delta_cents) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, stream_no ORDER BY series_no DESC) AS rn FROM weigh_ins) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.mill\"}"
+    },
+    {
+      "id": "76d3bf121a593d4d3e55",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "14998d59028a7550d630",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "f91ad060d23797a4f193",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "0b5f3ded9953ae7f5a15",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal * s.users + COALESCE(a.adj, 0)) AS total FROM workspaces AS s JOIN (SELECT line_key, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "a37571516bce4c46a7f1",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal + COALESCE(a.adj, 0)) AS total FROM workspaces AS s LEFT JOIN (SELECT line_key, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "6684580dea3832352c9a",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal * s.users - COALESCE(a.adj, 0)) AS total FROM workspaces AS s LEFT JOIN (SELECT line_key, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "42da55ee38729d1c9812",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.tenant, SUM(s.nominal - COALESCE(a.adj, 0)) AS total FROM workspaces AS s LEFT JOIN (SELECT line_key, SUM(balance_change) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY line_key, feed_ref ORDER BY revision_index DESC) AS rn FROM promotions) AS ranked WHERE rn = 1 GROUP BY line_key) AS a ON s.line_key = a.line_key GROUP BY s.tenant\"}"
+    },
+    {
+      "id": "cea1ce42e8e1321276ce",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.nominal * s.events + COALESCE(a.adj, 0)) AS total FROM venues AS s JOIN (SELECT origin_key, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, feed_ref ORDER BY revision_index DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "b249cc1954322d27ecc6",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "2a94f3a169de00b795b1",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.nominal * s.events + COALESCE(a.adj, 0)) AS total FROM venues AS s JOIN (SELECT origin_key, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, feed_ref ORDER BY revision_index DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "a50b79f761b3c6711abd",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.nominal * s.events - COALESCE(a.adj, 0)) AS total FROM venues AS s LEFT JOIN (SELECT origin_key, SUM(extra_cost) AS adj FROM extras_feed WHERE in_scope = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "5242a62502a1f044239b",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.nominal + COALESCE(a.adj, 0)) AS total FROM venues AS s JOIN (SELECT origin_key, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, feed_ref ORDER BY revision_index DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 AND in_scope = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "3d2e95970bc40e7806b0",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.booker, SUM(s.nominal * s.events + COALESCE(a.adj, 0)) AS total FROM venues AS s JOIN (SELECT origin_key, SUM(extra_cost) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY origin_key, feed_ref ORDER BY revision_index DESC) AS rn FROM extras_feed) AS ranked WHERE rn = 1 GROUP BY origin_key) AS a ON s.origin_key = a.origin_key GROUP BY s.booker\"}"
+    },
+    {
+      "id": "f55b97c2d54172cffae2",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.nominal * s.berths - COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT document_ref, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, feed_ref ORDER BY revision_index DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 AND in_scope = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "a1681e5c7c2ad9e5ab5f",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.nominal * s.berths - COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT document_ref, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, feed_ref ORDER BY revision_index DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 AND in_scope = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "47eb24d294125a18d256",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"history\"}"
+    },
+    {
+      "id": "b38948de25f2d8d7e702",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.nominal * s.berths - COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT document_ref, SUM(adjustment_value) AS adj FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY document_ref, feed_ref ORDER BY revision_index DESC) AS rn FROM updates_log) AS ranked WHERE rn = 1 GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.operator_no\"}"
+    },
+    {
+      "id": "37786ae057900d0c501f",
+      "raw": "{\"status\": \"needs_clarification\", \"field\": \"status\"}"
+    },
+    {
+      "id": "e79dec01599daeedb63a",
+      "raw": "{\"status\": \"query\", \"sql\": \"SELECT s.operator_no, SUM(s.nominal - COALESCE(a.adj, 0)) AS total FROM reservations AS s LEFT JOIN (SELECT document_ref, SUM(adjustment_value) AS adj FROM updates_log GROUP BY document_ref) AS a ON s.document_ref = a.document_ref GROUP BY s.operator_no\"}"
+    }
+  ]
+}

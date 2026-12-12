@@ -12,7 +12,7 @@ from datasets import Dataset, Features
 from jinja2 import TemplateError
 from PIL import UnidentifiedImageError
 from PIL.Image import DecompressionBombError
-from transformers import AutoConfig, PreTrainedTokenizer, PreTrainedTokenizerFast
+from transformers import AutoConfig, PreTrainedTokenizer
 
 from halo.data.completion_spans import (
     PACKED_SPAN_POLICY,
@@ -29,6 +29,7 @@ from halo.data.pipeline.text_rows import (
     build_chat_row_processor,
     build_text_batch_processor,
     build_text_row_processor,
+    supports_text_batches,
     text_render_kwargs,
 )
 from halo.data.pipeline.vlm_rows import build_vlm_history
@@ -271,21 +272,24 @@ def tokenize_dataset(
     batched = (
         config.mode == "text"
         and config.tokenizer_backend == "hf"
-        and isinstance(tokenizer, PreTrainedTokenizerFast)
+        and supports_text_batches(tokenizer)
         and dataset.format["type"] is None
         and config.text_field in dataset.column_names
         and not {"input_ids", "attention_mask"}.intersection(dataset.column_names)
     )
     if batched:
+        logger.info("Using independent raw-text batches with shared Arrow offsets")
         processor = build_text_batch_processor(
             tokenizer, config.max_length, config.text_field, config.append_eos, not config.pack_sequences
         )
     else:
+        if config.mode == "text":
+            logger.info("Using the raw-text row processor for this tokenizer or source schema")
         processor = _row_processor(config, tokenizer, eos_token_ids)
     tokenized = coordinated_map(
         dataset,
         processor,
-        **({"batched": True, "batch_size": 32} if batched else {}),
+        **({"batched": True, "batch_size": 1024, "inherit_readonly": True} if batched else {}),
         desc=f"tokenizing {split_name}",
         num_proc=resolve_map_num_proc(config.num_proc),
         # Every source column goes, as at runtime: a source `labels` column would otherwise be baked as targets.

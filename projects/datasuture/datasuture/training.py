@@ -81,7 +81,10 @@ def predict(args):
     ).to("cuda")
     if args.adapter:
         from peft import PeftModel
-        model = PeftModel.from_pretrained(model, args.adapter)
+        # This command evaluates the earlier 630-row study. The Hub now hosts a different adapter.
+        legacy = "sdivyanshu90/datasuture-ministral-14b"
+        pinned = {"revision": "ad15cf607fe7ee1158d47b7294c5ebce449ca4f9"} if args.adapter == legacy else {}
+        model = PeftModel.from_pretrained(model, args.adapter, **pinned)
     model.eval()
     set_seed(args.seed)
     eos = model.generation_config.eos_token_id

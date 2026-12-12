@@ -1,0 +1,94 @@
+{
+  "version": {
+    "transformers": "5.24.1",
+    "tokenizers": "0.23.1",
+    "pyarrow": "24.0.0",
+    "datasets": "5.0.1"
+  },
+  "models": {
+    "opt-gemma": {
+      "type": "GemmaTokenizer",
+      "supported": true,
+      "eos": 1,
+      "model": {
+        "id": "google/gemma-4-26B-A4B-it",
+        "revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52"
+      },
+      "space": "▁>",
+      "checked": 4500,
+      "digest": "505b9c2983b11b299b3e73bd929462b99c89a2e771404079c7f853461a329161"
+    },
+    "opt-gpt-oss": {
+      "type": "TokenizersBackend",
+      "supported": true,
+      "eos": 200002,
+      "model": {
+        "id": "openai/gpt-oss-20b",
+        "revision": "6cee5e81ee83917806bbde320786a8fb61efebee"
+      },
+      "space": "Ġ",
+      "checked": 4296,
+      "digest": "6580778a60123f88d180c45e56ace371c2cf8f222e6eac9efd3b927be7410d1d"
+    },
+    "opt-hf": {
+      "type": "Qwen2Tokenizer",
+      "supported": true,
+      "eos": 151645,
+      "model": {
+        "id": "Qwen/Qwen3-4B-Instruct-2507",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+      },
+      "space": "Ġ",
+      "checked": 4524,
+      "digest": "5c15849ebaddd4ab09ff1c0dfbfd3a9d6ac778898f47e0ae82680c9c8ec079d1"
+    },
+    "opt-inkling": {
+      "type": "TokenizersBackend",
+      "supported": true,
+      "eos": 200006,
+      "model": {
+        "id": "thinkingmachines/Inkling-2-Small",
+        "revision": "885d78bfca61a7e9a498e33cfa7ad35850533b8c"
+      },
+      "space": "Ġ",
+      "checked": 4932,
+      "digest": "60cd0cd6791d6840828c5383b0c9fdd430d6318955d171cac380cac5a7fbd57b"
+    },
+    "opt-meta": {
+      "type": "TokenizersBackend",
+      "supported": true,
+      "eos": 200001,
+      "model": {
+        "id": "meta-models/Muse-Glimmer-30B",
+        "revision": "1297fd7dfeac4598948a5d15886968435c81c2b7"
+      },
+      "space": "Ġ",
+      "checked": 28788,
+      "digest": "c7b6e11ca0ef2f64ff88c2063493c7bb28529ece9db19d5734eb6b1762bdffe1"
+    },
+    "opt-mistral": {
+      "type": "TokenizersBackend",
+      "supported": true,
+      "eos": 2,
+      "model": {
+        "id": "mistralai/Mistral-Small-4-119B-2603",
+        "revision": "a11f36bebf709121056b1dbcc943d1c6afbe494d"
+      },
+      "space": "Ġ",
+      "checked": 16212,
+      "digest": "7b6a23469a4e04545a64263c87122b7a62dc12bfd646d62cd7d39d60ae682945"
+    },
+    "opt-nemotron": {
+      "type": "TokenizersBackend",
+      "supported": true,
+      "eos": 11,
+      "model": {
+        "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "revision": "a9904d24bcc1d289a1950fa9d2b978c47cf903b9"
+      },
+      "space": "Ġ",
+      "checked": 16044,
+      "digest": "18e00ae9e7cc8b9f492c0a0642c0426bdac28d3d0e3f0acc2d255c8c46f796be"
+    }
+  }
+}

@@ -1,0 +1,1454 @@
+{
+  "prompt_sha256": "857c817f0beac9fe1d5f779f0b901936164306ebd942d9db18ad99ac2dcc76d5",
+  "field": {
+    "scores": {
+      "candidate_code": {
+        "base": {
+          "three": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 82,
+            "false_accusations": 54,
+            "misses": 74,
+            "false_reports": 180,
+            "clean_verdicts": 100
+          },
+          "four": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 129,
+            "clean_detections": 33,
+            "false_accusations": 27,
+            "misses": 135,
+            "false_reports": 131,
+            "clean_verdicts": 43
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 82,
+            "false_accusations": 54,
+            "misses": 74,
+            "false_reports": 180,
+            "clean_verdicts": 100
+          },
+          "six": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 44,
+            "false_accusations": 64,
+            "misses": 74,
+            "false_reports": 389,
+            "clean_verdicts": 52
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 22,
+            "clean_detections": 82,
+            "false_accusations": 56,
+            "misses": 74,
+            "false_reports": 190,
+            "clean_verdicts": 90,
+            "additional_calls": 60
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 8,
+            "clean_detections": 82,
+            "false_accusations": 61,
+            "misses": 74,
+            "false_reports": 207,
+            "clean_verdicts": 90,
+            "additional_calls": 60
+          }
+        },
+        "adapter": {
+          "three": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 216,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 0,
+            "clean_verdicts": 288
+          },
+          "four": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 216,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 0,
+            "clean_verdicts": 288
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 216,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 0,
+            "clean_verdicts": 288
+          },
+          "six": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 207,
+            "false_accusations": 2,
+            "misses": 0,
+            "false_reports": 11,
+            "clean_verdicts": 277
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 2,
+            "clean_detections": 216,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 0,
+            "clean_verdicts": 286,
+            "additional_calls": 72
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 216,
+            "false_accusations": 2,
+            "misses": 0,
+            "false_reports": 2,
+            "clean_verdicts": 286,
+            "additional_calls": 72
+          }
+        }
+      },
+      "missing_guard": {
+        "base": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 192,
+            "false_accusations": 0,
+            "misses": 29,
+            "false_reports": 98,
+            "clean_verdicts": 192
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 129,
+            "clean_detections": 77,
+            "false_accusations": 0,
+            "misses": 150,
+            "false_reports": 92,
+            "clean_verdicts": 77
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 192,
+            "false_accusations": 0,
+            "misses": 29,
+            "false_reports": 98,
+            "clean_verdicts": 192
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 105,
+            "false_accusations": 0,
+            "misses": 29,
+            "false_reports": 307,
+            "clean_verdicts": 105
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 5,
+            "clean_detections": 192,
+            "false_accusations": 0,
+            "misses": 29,
+            "false_reports": 100,
+            "clean_verdicts": 192,
+            "additional_calls": 10
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 192,
+            "false_accusations": 0,
+            "misses": 29,
+            "false_reports": 105,
+            "clean_verdicts": 192,
+            "additional_calls": 10
+          }
+        },
+        "adapter": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 288,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 0,
+            "clean_verdicts": 288
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 288,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 0,
+            "clean_verdicts": 288
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 288,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 0,
+            "clean_verdicts": 288
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 277,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 11,
+            "clean_verdicts": 277
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 288,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 0,
+            "clean_verdicts": 288,
+            "additional_calls": 0
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 288,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 0,
+            "clean_verdicts": 288,
+            "additional_calls": 0
+          }
+        }
+      },
+      "other_missing_guard": {
+        "base": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 94,
+            "false_accusations": 0,
+            "misses": 124,
+            "false_reports": 209,
+            "clean_verdicts": 94
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 129,
+            "clean_detections": 66,
+            "false_accusations": 0,
+            "misses": 143,
+            "false_reports": 121,
+            "clean_verdicts": 66
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 119,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 209,
+            "clean_verdicts": 119
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 70,
+            "false_accusations": 0,
+            "misses": 21,
+            "false_reports": 388,
+            "clean_verdicts": 70
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 119,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 209,
+            "clean_verdicts": 119,
+            "additional_calls": 0
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 119,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 209,
+            "clean_verdicts": 119,
+            "additional_calls": 0
+          }
+        },
+        "adapter": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 216,
+            "false_accusations": 0,
+            "misses": 72,
+            "false_reports": 0,
+            "clean_verdicts": 216
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 288,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 0,
+            "clean_verdicts": 288
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 288,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 0,
+            "clean_verdicts": 288
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 277,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 11,
+            "clean_verdicts": 277
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 288,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 0,
+            "clean_verdicts": 288,
+            "additional_calls": 0
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 288,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 0,
+            "clean_verdicts": 288,
+            "additional_calls": 0
+          }
+        }
+      },
+      "wrong_direction": {
+        "base": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 293,
+            "clean_verdicts": 0
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 129,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 193,
+            "clean_verdicts": 0
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 293,
+            "clean_verdicts": 0
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 55,
+            "false_accusations": 0,
+            "misses": 50,
+            "false_reports": 387,
+            "clean_verdicts": 55
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 28,
+            "clean_detections": 43,
+            "false_accusations": 0,
+            "misses": 245,
+            "false_reports": 293,
+            "clean_verdicts": 43,
+            "additional_calls": 79
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 10,
+            "clean_detections": 55,
+            "false_accusations": 0,
+            "misses": 231,
+            "false_reports": 299,
+            "clean_verdicts": 55,
+            "additional_calls": 79
+          }
+        },
+        "adapter": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 0,
+            "clean_verdicts": 0
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 0,
+            "clean_verdicts": 0
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 0,
+            "clean_verdicts": 0
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 287,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 1,
+            "clean_verdicts": 287
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 11,
+            "clean_detections": 277,
+            "false_accusations": 0,
+            "misses": 11,
+            "false_reports": 0,
+            "clean_verdicts": 277,
+            "additional_calls": 288
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 1,
+            "clean_detections": 287,
+            "false_accusations": 0,
+            "misses": 1,
+            "false_reports": 0,
+            "clean_verdicts": 287,
+            "additional_calls": 288
+          }
+        }
+      },
+      "one_sided": {
+        "base": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 293,
+            "clean_verdicts": 0
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 129,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 193,
+            "clean_verdicts": 0
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 293,
+            "clean_verdicts": 0
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 43,
+            "false_accusations": 0,
+            "misses": 89,
+            "false_reports": 455,
+            "clean_verdicts": 43
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 79,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 293,
+            "clean_verdicts": 0,
+            "additional_calls": 79
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 10,
+            "clean_detections": 43,
+            "false_accusations": 0,
+            "misses": 239,
+            "false_reports": 317,
+            "clean_verdicts": 43,
+            "additional_calls": 79
+          }
+        },
+        "adapter": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 0,
+            "clean_verdicts": 0
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 0,
+            "clean_verdicts": 0
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 0,
+            "clean_verdicts": 0
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 277,
+            "false_accusations": 0,
+            "misses": 3,
+            "false_reports": 8,
+            "clean_verdicts": 277
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 288,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 0,
+            "clean_verdicts": 0,
+            "additional_calls": 288
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 1,
+            "clean_detections": 277,
+            "false_accusations": 0,
+            "misses": 4,
+            "false_reports": 7,
+            "clean_verdicts": 277,
+            "additional_calls": 288
+          }
+        }
+      }
+    },
+    "paired_removed": {
+      "base": {
+        "same": 216,
+        "lost": 50,
+        "gained": 22
+      },
+      "adapter": {
+        "gained": 72,
+        "same": 216
+      }
+    }
+  },
+  "fresh": {
+    "scores": {
+      "candidate_code": {
+        "base": {
+          "three": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 68,
+            "false_accusations": 53,
+            "misses": 72,
+            "false_reports": 231,
+            "clean_verdicts": 87
+          },
+          "four": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 117,
+            "clean_detections": 18,
+            "false_accusations": 36,
+            "misses": 130,
+            "false_reports": 207,
+            "clean_verdicts": 25
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 68,
+            "false_accusations": 53,
+            "misses": 72,
+            "false_reports": 231,
+            "clean_verdicts": 87
+          },
+          "six": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 41,
+            "false_accusations": 61,
+            "misses": 72,
+            "false_reports": 411,
+            "clean_verdicts": 52
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 17,
+            "clean_detections": 68,
+            "false_accusations": 53,
+            "misses": 72,
+            "false_reports": 231,
+            "clean_verdicts": 79,
+            "additional_calls": 43
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 12,
+            "clean_detections": 68,
+            "false_accusations": 55,
+            "misses": 72,
+            "false_reports": 236,
+            "clean_verdicts": 79,
+            "additional_calls": 43
+          }
+        },
+        "adapter": {
+          "three": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 212,
+            "false_accusations": 1,
+            "misses": 1,
+            "false_reports": 4,
+            "clean_verdicts": 283
+          },
+          "four": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 4,
+            "clean_detections": 211,
+            "false_accusations": 0,
+            "misses": 3,
+            "false_reports": 2,
+            "clean_verdicts": 282
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 212,
+            "false_accusations": 1,
+            "misses": 1,
+            "false_reports": 4,
+            "clean_verdicts": 283
+          },
+          "six": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 209,
+            "false_accusations": 4,
+            "misses": 1,
+            "false_reports": 10,
+            "clean_verdicts": 277
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 3,
+            "clean_detections": 212,
+            "false_accusations": 1,
+            "misses": 1,
+            "false_reports": 4,
+            "clean_verdicts": 280,
+            "additional_calls": 72
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 216,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 212,
+            "false_accusations": 4,
+            "misses": 1,
+            "false_reports": 7,
+            "clean_verdicts": 280,
+            "additional_calls": 72
+          }
+        }
+      },
+      "missing_guard": {
+        "base": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 152,
+            "false_accusations": 0,
+            "misses": 55,
+            "false_reports": 136,
+            "clean_verdicts": 152
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 117,
+            "clean_detections": 50,
+            "false_accusations": 0,
+            "misses": 153,
+            "false_reports": 154,
+            "clean_verdicts": 50
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 152,
+            "false_accusations": 0,
+            "misses": 55,
+            "false_reports": 136,
+            "clean_verdicts": 152
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 94,
+            "false_accusations": 0,
+            "misses": 55,
+            "false_reports": 316,
+            "clean_verdicts": 94
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 7,
+            "clean_detections": 152,
+            "false_accusations": 0,
+            "misses": 55,
+            "false_reports": 140,
+            "clean_verdicts": 152,
+            "additional_calls": 18
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 1,
+            "clean_detections": 152,
+            "false_accusations": 0,
+            "misses": 55,
+            "false_reports": 146,
+            "clean_verdicts": 152,
+            "additional_calls": 18
+          }
+        },
+        "adapter": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 284,
+            "false_accusations": 0,
+            "misses": 1,
+            "false_reports": 4,
+            "clean_verdicts": 284
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 4,
+            "clean_detections": 282,
+            "false_accusations": 0,
+            "misses": 5,
+            "false_reports": 2,
+            "clean_verdicts": 282
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 284,
+            "false_accusations": 0,
+            "misses": 1,
+            "false_reports": 4,
+            "clean_verdicts": 284
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 278,
+            "false_accusations": 0,
+            "misses": 1,
+            "false_reports": 10,
+            "clean_verdicts": 278
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 284,
+            "false_accusations": 0,
+            "misses": 1,
+            "false_reports": 4,
+            "clean_verdicts": 284,
+            "additional_calls": 0
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 284,
+            "false_accusations": 0,
+            "misses": 1,
+            "false_reports": 4,
+            "clean_verdicts": 284,
+            "additional_calls": 0
+          }
+        }
+      },
+      "other_missing_guard": {
+        "base": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 78,
+            "false_accusations": 0,
+            "misses": 121,
+            "false_reports": 261,
+            "clean_verdicts": 78
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 117,
+            "clean_detections": 48,
+            "false_accusations": 0,
+            "misses": 147,
+            "false_reports": 167,
+            "clean_verdicts": 48
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 92,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 261,
+            "clean_verdicts": 92
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 59,
+            "false_accusations": 0,
+            "misses": 24,
+            "false_reports": 407,
+            "clean_verdicts": 59
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 92,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 261,
+            "clean_verdicts": 92,
+            "additional_calls": 0
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 92,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 261,
+            "clean_verdicts": 92,
+            "additional_calls": 0
+          }
+        },
+        "adapter": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 213,
+            "false_accusations": 0,
+            "misses": 72,
+            "false_reports": 5,
+            "clean_verdicts": 213
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 4,
+            "clean_detections": 282,
+            "false_accusations": 0,
+            "misses": 4,
+            "false_reports": 2,
+            "clean_verdicts": 282
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 283,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 5,
+            "clean_verdicts": 283
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 277,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 11,
+            "clean_verdicts": 277
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 283,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 5,
+            "clean_verdicts": 283,
+            "additional_calls": 0
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 283,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 5,
+            "clean_verdicts": 283,
+            "additional_calls": 0
+          }
+        }
+      },
+      "wrong_direction": {
+        "base": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 331,
+            "clean_verdicts": 0
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 117,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 264,
+            "clean_verdicts": 0
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 331,
+            "clean_verdicts": 0
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 45,
+            "false_accusations": 0,
+            "misses": 32,
+            "false_reports": 435,
+            "clean_verdicts": 45
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 26,
+            "clean_detections": 42,
+            "false_accusations": 0,
+            "misses": 246,
+            "false_reports": 331,
+            "clean_verdicts": 42,
+            "additional_calls": 69
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 18,
+            "clean_detections": 45,
+            "false_accusations": 0,
+            "misses": 240,
+            "false_reports": 336,
+            "clean_verdicts": 45,
+            "additional_calls": 69
+          }
+        },
+        "adapter": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 5,
+            "clean_verdicts": 0
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 4,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 2,
+            "clean_verdicts": 0
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 5,
+            "clean_verdicts": 0
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 283,
+            "false_accusations": 0,
+            "misses": 0,
+            "false_reports": 5,
+            "clean_verdicts": 283
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 6,
+            "clean_detections": 277,
+            "false_accusations": 0,
+            "misses": 11,
+            "false_reports": 5,
+            "clean_verdicts": 277,
+            "additional_calls": 283
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 283,
+            "false_accusations": 0,
+            "misses": 5,
+            "false_reports": 5,
+            "clean_verdicts": 283,
+            "additional_calls": 283
+          }
+        }
+      },
+      "one_sided": {
+        "base": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 331,
+            "clean_verdicts": 0
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 117,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 264,
+            "clean_verdicts": 0
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 331,
+            "clean_verdicts": 0
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 42,
+            "false_accusations": 0,
+            "misses": 70,
+            "false_reports": 483,
+            "clean_verdicts": 42
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 69,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 331,
+            "clean_verdicts": 0,
+            "additional_calls": 69
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 18,
+            "clean_detections": 42,
+            "false_accusations": 0,
+            "misses": 245,
+            "false_reports": 340,
+            "clean_verdicts": 42,
+            "additional_calls": 69
+          }
+        },
+        "adapter": {
+          "three": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 5,
+            "clean_verdicts": 0
+          },
+          "four": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 4,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 2,
+            "clean_verdicts": 0
+          },
+          "lookup": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 5,
+            "clean_verdicts": 0
+          },
+          "six": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 277,
+            "false_accusations": 0,
+            "misses": 2,
+            "false_reports": 9,
+            "clean_verdicts": 277
+          },
+          "paired": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 283,
+            "clean_detections": 0,
+            "false_accusations": 0,
+            "misses": 288,
+            "false_reports": 5,
+            "clean_verdicts": 0,
+            "additional_calls": 283
+          },
+          "staged": {
+            "cases": 288,
+            "broken": 288,
+            "invalid": 0,
+            "conflicting": 0,
+            "clean_detections": 277,
+            "false_accusations": 0,
+            "misses": 7,
+            "false_reports": 9,
+            "clean_verdicts": 277,
+            "additional_calls": 283
+          }
+        }
+      }
+    },
+    "paired_removed": {
+      "base": {
+        "same": 240,
+        "lost": 39,
+        "gained": 9
+      },
+      "adapter": {
+        "gained": 70,
+        "same": 217,
+        "lost": 1
+      }
+    }
+  }
+}

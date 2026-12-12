@@ -1,0 +1,78 @@
+{
+  "comparison": {
+    "job_id": "6b1d860983f78225c4a1a185",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 458.97,
+    "step_seconds": [
+      456.27
+    ]
+  },
+  "comparison_archive_sha256": "f1f6fac3f239497c7eb92528c27b77c0c73bcb4538cdcd38ce1767687172623d",
+  "edge_checks": {
+    "job_id": "6b1d83efcc12545d6565d665",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 606.81,
+    "step_seconds": [
+      34.61,
+      569.42
+    ]
+  },
+  "start_methods": {
+    "job_id": "6b1d8699cc12545d6565d86b",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 307.63,
+    "step_seconds": [
+      304.84
+    ]
+  },
+  "common_commit": "9503652dd8c6902db6f282b9e8003f995ea325f5",
+  "standalone": {
+    "job_id": "6b1d870bcc12545d6565d8de",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 975.2,
+    "step_seconds": [
+      972.47
+    ]
+  },
+  "before_dictionary": {
+    "source": "https://github.com/sdivyanshu90/halo/blob/b11f17431fdc78b68f60f86b755982ccb193dfd4/artifacts/arrowflow/result.json",
+    "candidate": "27a6b5108cc16ba5af37e15336c674c4ff9bb7ff",
+    "gain": 1.8616465722158813
+  },
+  "local_single_cpu_check_sha256": "54352f1327f9bf8661451ece7a4f9f34d418df20152815d729c0109d34fcb074",
+  "earlier": {
+    "job_id": "6b1d6052cc12545d6565b895",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 473.94,
+    "step_seconds": [
+      472.84
+    ]
+  },
+  "earlier_archive_sha256": "c794be59e3e252eb2e3d1ab1350a97ebba69257d6e85b2e7f85e7d5c13c973fb",
+  "row": "gemma4-26b-a4b-data-processing-cpu16",
+  "rows_per_second": {
+    "base": 3329.4493452715733,
+    "head": 8128.5172726879055
+  },
+  "gain": 2.4413998922169777,
+  "output_rows": 22159,
+  "output_tokens": 90458604,
+  "content_sha256": "b0ebb908198d2f6adfd457dad5ddea531130a3932ddb2b9842c0b58758bcd2a1",
+  "batch_digests_sha256": "909344254774501d91573536a06a43a582ce095db1e918a077a9af6fe4166b25",
+  "versions": {
+    "transformers": "5.24.1",
+    "tokenizers": "0.23.1",
+    "pyarrow": "24.0.0",
+    "datasets": "5.0.1"
+  }
+}

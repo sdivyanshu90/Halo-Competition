@@ -1,0 +1,1329 @@
+{
+  "base": {
+    "confusions": {
+      "no_change": {
+        "no_change": 31,
+        "repair": 14,
+        "invalid_query": 3
+      },
+      "repair": {
+        "repair": 169,
+        "invalid_query": 11,
+        "no_change": 12
+      },
+      "needs_clarification": {
+        "no_change": 13,
+        "repair": 33,
+        "invalid_query": 2
+      }
+    },
+    "behavior": {
+      "public_contract_signatures": 32,
+      "distinct_contracts_per_group": 32,
+      "groups": 48,
+      "unchanged_same_text": 0,
+      "unchanged_correct_new_text": 30,
+      "repair_queries": 192,
+      "empty_database": 181,
+      "no_feed": 139,
+      "one_nontrivial_database": 97,
+      "executable": 181,
+      "six_correct": 96,
+      "extra_databases_tested": 1152,
+      "extra_databases_correct": 1143,
+      "all_eighteen_correct": 95,
+      "failed_execution_or_schema": 11,
+      "other_semantics": 39,
+      "unwanted_repairs": 47,
+      "different_contract": 46
+    },
+    "different_contract_fields": {
+      "coverage": 25,
+      "status": 2,
+      "direction": 7,
+      "history": 6,
+      "basis": 18
+    },
+    "scores": {
+      "total": {
+        "n": 288,
+        "exact": 126,
+        "strict": 0,
+        "invalid_sql": 16,
+        "status_right": 200,
+        "changes": 216,
+        "invalid": 0,
+        "tokens": 32411,
+        "all_six": 0,
+        "groups": 48
+      },
+      "bulletin": {
+        "n": 144,
+        "exact": 64,
+        "strict": 0,
+        "invalid_sql": 15,
+        "status_right": 96,
+        "changes": 111,
+        "invalid": 0,
+        "tokens": 16209
+      },
+      "81049": {
+        "n": 48,
+        "exact": 25,
+        "strict": 0,
+        "invalid_sql": 4,
+        "status_right": 34,
+        "changes": 38,
+        "invalid": 0,
+        "tokens": 5285
+      },
+      "clean": {
+        "n": 48,
+        "exact": 30,
+        "strict": 0,
+        "invalid_sql": 3,
+        "status_right": 31,
+        "changes": 14,
+        "invalid": 0,
+        "tokens": 5424
+      },
+      "no_change": {
+        "n": 48,
+        "exact": 30,
+        "strict": 0,
+        "invalid_sql": 3,
+        "status_right": 31,
+        "changes": 14,
+        "invalid": 0,
+        "tokens": 5424
+      },
+      "1-edit": {
+        "n": 96,
+        "exact": 54,
+        "strict": 0,
+        "invalid_sql": 4,
+        "status_right": 81,
+        "changes": 81,
+        "invalid": 0,
+        "tokens": 10840
+      },
+      "repair": {
+        "n": 192,
+        "exact": 96,
+        "strict": 0,
+        "invalid_sql": 11,
+        "status_right": 169,
+        "changes": 169,
+        "invalid": 0,
+        "tokens": 22045
+      },
+      "2-edit": {
+        "n": 48,
+        "exact": 23,
+        "strict": 0,
+        "invalid_sql": 5,
+        "status_right": 42,
+        "changes": 42,
+        "invalid": 0,
+        "tokens": 5542
+      },
+      "3-edit": {
+        "n": 48,
+        "exact": 19,
+        "strict": 0,
+        "invalid_sql": 2,
+        "status_right": 46,
+        "changes": 46,
+        "invalid": 0,
+        "tokens": 5663
+      },
+      "missing": {
+        "n": 48,
+        "exact": 0,
+        "strict": 0,
+        "invalid_sql": 2,
+        "status_right": 0,
+        "changes": 33,
+        "invalid": 0,
+        "tokens": 4942
+      },
+      "needs_clarification": {
+        "n": 48,
+        "exact": 0,
+        "strict": 0,
+        "invalid_sql": 2,
+        "status_right": 0,
+        "changes": 33,
+        "invalid": 0,
+        "tokens": 4942
+      },
+      "82361": {
+        "n": 48,
+        "exact": 18,
+        "strict": 0,
+        "invalid_sql": 5,
+        "status_right": 31,
+        "changes": 40,
+        "invalid": 0,
+        "tokens": 5457
+      },
+      "84913": {
+        "n": 48,
+        "exact": 21,
+        "strict": 0,
+        "invalid_sql": 6,
+        "status_right": 31,
+        "changes": 33,
+        "invalid": 0,
+        "tokens": 5467
+      },
+      "rollout": {
+        "n": 144,
+        "exact": 62,
+        "strict": 0,
+        "invalid_sql": 1,
+        "status_right": 104,
+        "changes": 105,
+        "invalid": 0,
+        "tokens": 16202
+      },
+      "86011": {
+        "n": 48,
+        "exact": 15,
+        "strict": 0,
+        "invalid_sql": 0,
+        "status_right": 34,
+        "changes": 35,
+        "invalid": 0,
+        "tokens": 5061
+      },
+      "87523": {
+        "n": 48,
+        "exact": 25,
+        "strict": 0,
+        "invalid_sql": 1,
+        "status_right": 33,
+        "changes": 35,
+        "invalid": 0,
+        "tokens": 6117
+      },
+      "89393": {
+        "n": 48,
+        "exact": 22,
+        "strict": 0,
+        "invalid_sql": 0,
+        "status_right": 37,
+        "changes": 35,
+        "invalid": 0,
+        "tokens": 5024
+      }
+    },
+    "three": {
+      "scores": {
+        "total": {
+          "n": 288,
+          "exact": 126,
+          "strict": 0,
+          "invalid_sql": 16,
+          "status_right": 200,
+          "changes": 216,
+          "invalid": 0,
+          "tokens": 32411,
+          "all_six": 0,
+          "groups": 48
+        },
+        "bulletin": {
+          "n": 144,
+          "exact": 64,
+          "strict": 0,
+          "invalid_sql": 15,
+          "status_right": 96,
+          "changes": 111,
+          "invalid": 0,
+          "tokens": 16209
+        },
+        "81049": {
+          "n": 48,
+          "exact": 25,
+          "strict": 0,
+          "invalid_sql": 4,
+          "status_right": 34,
+          "changes": 38,
+          "invalid": 0,
+          "tokens": 5285
+        },
+        "clean": {
+          "n": 48,
+          "exact": 30,
+          "strict": 0,
+          "invalid_sql": 3,
+          "status_right": 31,
+          "changes": 14,
+          "invalid": 0,
+          "tokens": 5424
+        },
+        "no_change": {
+          "n": 48,
+          "exact": 30,
+          "strict": 0,
+          "invalid_sql": 3,
+          "status_right": 31,
+          "changes": 14,
+          "invalid": 0,
+          "tokens": 5424
+        },
+        "1-edit": {
+          "n": 96,
+          "exact": 54,
+          "strict": 0,
+          "invalid_sql": 4,
+          "status_right": 81,
+          "changes": 81,
+          "invalid": 0,
+          "tokens": 10840
+        },
+        "repair": {
+          "n": 192,
+          "exact": 96,
+          "strict": 0,
+          "invalid_sql": 11,
+          "status_right": 169,
+          "changes": 169,
+          "invalid": 0,
+          "tokens": 22045
+        },
+        "2-edit": {
+          "n": 48,
+          "exact": 23,
+          "strict": 0,
+          "invalid_sql": 5,
+          "status_right": 42,
+          "changes": 42,
+          "invalid": 0,
+          "tokens": 5542
+        },
+        "3-edit": {
+          "n": 48,
+          "exact": 19,
+          "strict": 0,
+          "invalid_sql": 2,
+          "status_right": 46,
+          "changes": 46,
+          "invalid": 0,
+          "tokens": 5663
+        },
+        "missing": {
+          "n": 48,
+          "exact": 0,
+          "strict": 0,
+          "invalid_sql": 2,
+          "status_right": 0,
+          "changes": 33,
+          "invalid": 0,
+          "tokens": 4942
+        },
+        "needs_clarification": {
+          "n": 48,
+          "exact": 0,
+          "strict": 0,
+          "invalid_sql": 2,
+          "status_right": 0,
+          "changes": 33,
+          "invalid": 0,
+          "tokens": 4942
+        },
+        "82361": {
+          "n": 48,
+          "exact": 18,
+          "strict": 0,
+          "invalid_sql": 5,
+          "status_right": 31,
+          "changes": 40,
+          "invalid": 0,
+          "tokens": 5457
+        },
+        "84913": {
+          "n": 48,
+          "exact": 21,
+          "strict": 0,
+          "invalid_sql": 6,
+          "status_right": 31,
+          "changes": 33,
+          "invalid": 0,
+          "tokens": 5467
+        },
+        "rollout": {
+          "n": 144,
+          "exact": 62,
+          "strict": 0,
+          "invalid_sql": 1,
+          "status_right": 104,
+          "changes": 105,
+          "invalid": 0,
+          "tokens": 16202
+        },
+        "86011": {
+          "n": 48,
+          "exact": 15,
+          "strict": 0,
+          "invalid_sql": 0,
+          "status_right": 34,
+          "changes": 35,
+          "invalid": 0,
+          "tokens": 5061
+        },
+        "87523": {
+          "n": 48,
+          "exact": 25,
+          "strict": 0,
+          "invalid_sql": 1,
+          "status_right": 33,
+          "changes": 35,
+          "invalid": 0,
+          "tokens": 6117
+        },
+        "89393": {
+          "n": 48,
+          "exact": 22,
+          "strict": 0,
+          "invalid_sql": 0,
+          "status_right": 37,
+          "changes": 35,
+          "invalid": 0,
+          "tokens": 5024
+        }
+      },
+      "behavior": {
+        "confusions": {
+          "no_change": {
+            "no_change": 31,
+            "repair": 14,
+            "invalid_query": 3
+          },
+          "repair": {
+            "repair": 169,
+            "invalid_query": 11,
+            "no_change": 12
+          },
+          "needs_clarification": {
+            "no_change": 13,
+            "repair": 33,
+            "invalid_query": 2
+          }
+        },
+        "behavior": {
+          "public_contract_signatures": 32,
+          "distinct_contracts_per_group": 32,
+          "groups": 48,
+          "unchanged_same_text": 0,
+          "unchanged_correct_new_text": 30,
+          "repair_queries": 192,
+          "empty_database": 181,
+          "no_feed": 139,
+          "one_nontrivial_database": 97,
+          "executable": 181,
+          "six_correct": 96,
+          "extra_databases_tested": 1152,
+          "extra_databases_correct": 1143,
+          "all_eighteen_correct": 95,
+          "failed_execution_or_schema": 11,
+          "other_semantics": 39,
+          "unwanted_repairs": 47,
+          "different_contract": 46
+        },
+        "different_contract_fields": {
+          "coverage": 25,
+          "status": 2,
+          "direction": 7,
+          "history": 6,
+          "basis": 18
+        }
+      },
+      "all_generated_tokens": 32411,
+      "all_input_tokens": 698545
+    },
+    "zero": {
+      "scores": {
+        "total": {
+          "n": 288,
+          "exact": 26,
+          "strict": 0,
+          "invalid_sql": 62,
+          "status_right": 123,
+          "changes": 163,
+          "invalid": 34,
+          "tokens": 114033,
+          "all_six": 0,
+          "groups": 48
+        },
+        "bulletin": {
+          "n": 144,
+          "exact": 16,
+          "strict": 0,
+          "invalid_sql": 51,
+          "status_right": 45,
+          "changes": 59,
+          "invalid": 22,
+          "tokens": 60624
+        },
+        "81049": {
+          "n": 48,
+          "exact": 3,
+          "strict": 0,
+          "invalid_sql": 16,
+          "status_right": 17,
+          "changes": 22,
+          "invalid": 6,
+          "tokens": 18645
+        },
+        "clean": {
+          "n": 48,
+          "exact": 10,
+          "strict": 0,
+          "invalid_sql": 11,
+          "status_right": 10,
+          "changes": 23,
+          "invalid": 4,
+          "tokens": 19659
+        },
+        "no_change": {
+          "n": 48,
+          "exact": 10,
+          "strict": 0,
+          "invalid_sql": 11,
+          "status_right": 10,
+          "changes": 23,
+          "invalid": 4,
+          "tokens": 19659
+        },
+        "1-edit": {
+          "n": 96,
+          "exact": 11,
+          "strict": 0,
+          "invalid_sql": 20,
+          "status_right": 56,
+          "changes": 56,
+          "invalid": 12,
+          "tokens": 36739
+        },
+        "repair": {
+          "n": 192,
+          "exact": 16,
+          "strict": 0,
+          "invalid_sql": 41,
+          "status_right": 113,
+          "changes": 113,
+          "invalid": 24,
+          "tokens": 75686
+        },
+        "2-edit": {
+          "n": 48,
+          "exact": 4,
+          "strict": 0,
+          "invalid_sql": 7,
+          "status_right": 30,
+          "changes": 30,
+          "invalid": 8,
+          "tokens": 19368
+        },
+        "3-edit": {
+          "n": 48,
+          "exact": 1,
+          "strict": 0,
+          "invalid_sql": 14,
+          "status_right": 27,
+          "changes": 27,
+          "invalid": 4,
+          "tokens": 19579
+        },
+        "missing": {
+          "n": 48,
+          "exact": 0,
+          "strict": 0,
+          "invalid_sql": 10,
+          "status_right": 0,
+          "changes": 27,
+          "invalid": 6,
+          "tokens": 18688
+        },
+        "needs_clarification": {
+          "n": 48,
+          "exact": 0,
+          "strict": 0,
+          "invalid_sql": 10,
+          "status_right": 0,
+          "changes": 27,
+          "invalid": 6,
+          "tokens": 18688
+        },
+        "82361": {
+          "n": 48,
+          "exact": 5,
+          "strict": 0,
+          "invalid_sql": 18,
+          "status_right": 16,
+          "changes": 26,
+          "invalid": 4,
+          "tokens": 21796
+        },
+        "84913": {
+          "n": 48,
+          "exact": 8,
+          "strict": 0,
+          "invalid_sql": 17,
+          "status_right": 12,
+          "changes": 11,
+          "invalid": 12,
+          "tokens": 20183
+        },
+        "rollout": {
+          "n": 144,
+          "exact": 10,
+          "strict": 0,
+          "invalid_sql": 11,
+          "status_right": 78,
+          "changes": 104,
+          "invalid": 12,
+          "tokens": 53409
+        },
+        "86011": {
+          "n": 48,
+          "exact": 5,
+          "strict": 0,
+          "invalid_sql": 3,
+          "status_right": 31,
+          "changes": 36,
+          "invalid": 2,
+          "tokens": 18856
+        },
+        "87523": {
+          "n": 48,
+          "exact": 2,
+          "strict": 0,
+          "invalid_sql": 3,
+          "status_right": 25,
+          "changes": 37,
+          "invalid": 5,
+          "tokens": 17005
+        },
+        "89393": {
+          "n": 48,
+          "exact": 3,
+          "strict": 0,
+          "invalid_sql": 5,
+          "status_right": 22,
+          "changes": 31,
+          "invalid": 5,
+          "tokens": 17548
+        }
+      },
+      "behavior": {
+        "confusions": {
+          "no_change": {
+            "repair": 23,
+            "invalid_query": 11,
+            "no_change": 10,
+            "invalid": 4
+          },
+          "repair": {
+            "repair": 113,
+            "invalid": 24,
+            "invalid_query": 41,
+            "no_change": 14
+          },
+          "needs_clarification": {
+            "invalid_query": 10,
+            "invalid": 6,
+            "no_change": 5,
+            "repair": 27
+          }
+        },
+        "behavior": {
+          "public_contract_signatures": 32,
+          "distinct_contracts_per_group": 32,
+          "groups": 48,
+          "unwanted_repairs": 50,
+          "unchanged_same_text": 0,
+          "unchanged_correct_new_text": 10,
+          "repair_queries": 168,
+          "empty_database": 127,
+          "no_feed": 78,
+          "one_nontrivial_database": 17,
+          "executable": 127,
+          "other_semantics": 67,
+          "failed_execution_or_schema": 41,
+          "different_contract": 44,
+          "six_correct": 16,
+          "extra_databases_tested": 192,
+          "extra_databases_correct": 192,
+          "all_eighteen_correct": 16
+        },
+        "different_contract_fields": {
+          "direction": 16,
+          "history": 20,
+          "coverage": 13,
+          "basis": 17,
+          "status": 10
+        }
+      },
+      "all_generated_tokens": 114033,
+      "all_input_tokens": 288721
+    }
+  },
+  "adapter": {
+    "confusions": {
+      "no_change": {
+        "no_change": 47,
+        "repair": 1
+      },
+      "repair": {
+        "repair": 187,
+        "no_change": 5
+      },
+      "needs_clarification": {
+        "needs_clarification": 48
+      }
+    },
+    "behavior": {
+      "public_contract_signatures": 32,
+      "distinct_contracts_per_group": 32,
+      "groups": 48,
+      "unchanged_same_text": 0,
+      "unchanged_correct_new_text": 47,
+      "repair_queries": 192,
+      "empty_database": 192,
+      "no_feed": 184,
+      "one_nontrivial_database": 172,
+      "executable": 192,
+      "six_correct": 172,
+      "extra_databases_tested": 2064,
+      "extra_databases_correct": 2064,
+      "all_eighteen_correct": 172,
+      "different_contract": 20,
+      "unwanted_repairs": 1
+    },
+    "different_contract_fields": {
+      "basis": 20
+    },
+    "scores": {
+      "total": {
+        "n": 288,
+        "exact": 267,
+        "strict": 267,
+        "invalid_sql": 0,
+        "status_right": 282,
+        "changes": 188,
+        "invalid": 0,
+        "tokens": 24460,
+        "all_six": 36,
+        "groups": 48
+      },
+      "bulletin": {
+        "n": 144,
+        "exact": 144,
+        "strict": 144,
+        "invalid_sql": 0,
+        "status_right": 144,
+        "changes": 96,
+        "invalid": 0,
+        "tokens": 12407
+      },
+      "81049": {
+        "n": 48,
+        "exact": 48,
+        "strict": 48,
+        "invalid_sql": 0,
+        "status_right": 48,
+        "changes": 32,
+        "invalid": 0,
+        "tokens": 4075
+      },
+      "clean": {
+        "n": 48,
+        "exact": 47,
+        "strict": 47,
+        "invalid_sql": 0,
+        "status_right": 47,
+        "changes": 1,
+        "invalid": 0,
+        "tokens": 4782
+      },
+      "no_change": {
+        "n": 48,
+        "exact": 47,
+        "strict": 47,
+        "invalid_sql": 0,
+        "status_right": 47,
+        "changes": 1,
+        "invalid": 0,
+        "tokens": 4782
+      },
+      "1-edit": {
+        "n": 96,
+        "exact": 88,
+        "strict": 88,
+        "invalid_sql": 0,
+        "status_right": 91,
+        "changes": 91,
+        "invalid": 0,
+        "tokens": 9476
+      },
+      "repair": {
+        "n": 192,
+        "exact": 172,
+        "strict": 172,
+        "invalid_sql": 0,
+        "status_right": 187,
+        "changes": 187,
+        "invalid": 0,
+        "tokens": 18982
+      },
+      "2-edit": {
+        "n": 48,
+        "exact": 45,
+        "strict": 45,
+        "invalid_sql": 0,
+        "status_right": 48,
+        "changes": 48,
+        "invalid": 0,
+        "tokens": 4723
+      },
+      "3-edit": {
+        "n": 48,
+        "exact": 39,
+        "strict": 39,
+        "invalid_sql": 0,
+        "status_right": 48,
+        "changes": 48,
+        "invalid": 0,
+        "tokens": 4783
+      },
+      "missing": {
+        "n": 48,
+        "exact": 48,
+        "strict": 48,
+        "invalid_sql": 0,
+        "status_right": 48,
+        "changes": 0,
+        "invalid": 0,
+        "tokens": 696
+      },
+      "needs_clarification": {
+        "n": 48,
+        "exact": 48,
+        "strict": 48,
+        "invalid_sql": 0,
+        "status_right": 48,
+        "changes": 0,
+        "invalid": 0,
+        "tokens": 696
+      },
+      "82361": {
+        "n": 48,
+        "exact": 48,
+        "strict": 48,
+        "invalid_sql": 0,
+        "status_right": 48,
+        "changes": 32,
+        "invalid": 0,
+        "tokens": 4138
+      },
+      "84913": {
+        "n": 48,
+        "exact": 48,
+        "strict": 48,
+        "invalid_sql": 0,
+        "status_right": 48,
+        "changes": 32,
+        "invalid": 0,
+        "tokens": 4194
+      },
+      "rollout": {
+        "n": 144,
+        "exact": 123,
+        "strict": 123,
+        "invalid_sql": 0,
+        "status_right": 138,
+        "changes": 92,
+        "invalid": 0,
+        "tokens": 12053
+      },
+      "86011": {
+        "n": 48,
+        "exact": 40,
+        "strict": 40,
+        "invalid_sql": 0,
+        "status_right": 48,
+        "changes": 32,
+        "invalid": 0,
+        "tokens": 4067
+      },
+      "87523": {
+        "n": 48,
+        "exact": 40,
+        "strict": 40,
+        "invalid_sql": 0,
+        "status_right": 45,
+        "changes": 31,
+        "invalid": 0,
+        "tokens": 4108
+      },
+      "89393": {
+        "n": 48,
+        "exact": 43,
+        "strict": 43,
+        "invalid_sql": 0,
+        "status_right": 45,
+        "changes": 29,
+        "invalid": 0,
+        "tokens": 3878
+      }
+    },
+    "three": {
+      "scores": {
+        "total": {
+          "n": 288,
+          "exact": 261,
+          "strict": 261,
+          "invalid_sql": 0,
+          "status_right": 276,
+          "changes": 192,
+          "invalid": 0,
+          "tokens": 24933,
+          "all_six": 33,
+          "groups": 48
+        },
+        "bulletin": {
+          "n": 144,
+          "exact": 141,
+          "strict": 141,
+          "invalid_sql": 0,
+          "status_right": 141,
+          "changes": 99,
+          "invalid": 0,
+          "tokens": 12587
+        },
+        "81049": {
+          "n": 48,
+          "exact": 46,
+          "strict": 46,
+          "invalid_sql": 0,
+          "status_right": 46,
+          "changes": 34,
+          "invalid": 0,
+          "tokens": 4195
+        },
+        "clean": {
+          "n": 48,
+          "exact": 47,
+          "strict": 47,
+          "invalid_sql": 0,
+          "status_right": 47,
+          "changes": 1,
+          "invalid": 0,
+          "tokens": 4782
+        },
+        "no_change": {
+          "n": 48,
+          "exact": 47,
+          "strict": 47,
+          "invalid_sql": 0,
+          "status_right": 47,
+          "changes": 1,
+          "invalid": 0,
+          "tokens": 4782
+        },
+        "1-edit": {
+          "n": 96,
+          "exact": 88,
+          "strict": 88,
+          "invalid_sql": 0,
+          "status_right": 91,
+          "changes": 91,
+          "invalid": 0,
+          "tokens": 9476
+        },
+        "repair": {
+          "n": 192,
+          "exact": 172,
+          "strict": 172,
+          "invalid_sql": 0,
+          "status_right": 187,
+          "changes": 187,
+          "invalid": 0,
+          "tokens": 18982
+        },
+        "2-edit": {
+          "n": 48,
+          "exact": 45,
+          "strict": 45,
+          "invalid_sql": 0,
+          "status_right": 48,
+          "changes": 48,
+          "invalid": 0,
+          "tokens": 4723
+        },
+        "3-edit": {
+          "n": 48,
+          "exact": 39,
+          "strict": 39,
+          "invalid_sql": 0,
+          "status_right": 48,
+          "changes": 48,
+          "invalid": 0,
+          "tokens": 4783
+        },
+        "missing": {
+          "n": 48,
+          "exact": 42,
+          "strict": 42,
+          "invalid_sql": 0,
+          "status_right": 42,
+          "changes": 4,
+          "invalid": 0,
+          "tokens": 1169
+        },
+        "needs_clarification": {
+          "n": 48,
+          "exact": 42,
+          "strict": 42,
+          "invalid_sql": 0,
+          "status_right": 42,
+          "changes": 4,
+          "invalid": 0,
+          "tokens": 1169
+        },
+        "82361": {
+          "n": 48,
+          "exact": 47,
+          "strict": 47,
+          "invalid_sql": 0,
+          "status_right": 47,
+          "changes": 33,
+          "invalid": 0,
+          "tokens": 4198
+        },
+        "84913": {
+          "n": 48,
+          "exact": 48,
+          "strict": 48,
+          "invalid_sql": 0,
+          "status_right": 48,
+          "changes": 32,
+          "invalid": 0,
+          "tokens": 4194
+        },
+        "rollout": {
+          "n": 144,
+          "exact": 120,
+          "strict": 120,
+          "invalid_sql": 0,
+          "status_right": 135,
+          "changes": 93,
+          "invalid": 0,
+          "tokens": 12346
+        },
+        "86011": {
+          "n": 48,
+          "exact": 37,
+          "strict": 37,
+          "invalid_sql": 0,
+          "status_right": 45,
+          "changes": 33,
+          "invalid": 0,
+          "tokens": 4360
+        },
+        "87523": {
+          "n": 48,
+          "exact": 40,
+          "strict": 40,
+          "invalid_sql": 0,
+          "status_right": 45,
+          "changes": 31,
+          "invalid": 0,
+          "tokens": 4108
+        },
+        "89393": {
+          "n": 48,
+          "exact": 43,
+          "strict": 43,
+          "invalid_sql": 0,
+          "status_right": 45,
+          "changes": 29,
+          "invalid": 0,
+          "tokens": 3878
+        }
+      },
+      "behavior": {
+        "confusions": {
+          "no_change": {
+            "no_change": 47,
+            "repair": 1
+          },
+          "repair": {
+            "repair": 187,
+            "no_change": 5
+          },
+          "needs_clarification": {
+            "repair": 4,
+            "needs_clarification": 42,
+            "no_change": 2
+          }
+        },
+        "behavior": {
+          "public_contract_signatures": 32,
+          "distinct_contracts_per_group": 32,
+          "groups": 48,
+          "unchanged_same_text": 0,
+          "unchanged_correct_new_text": 47,
+          "repair_queries": 192,
+          "empty_database": 192,
+          "no_feed": 184,
+          "one_nontrivial_database": 172,
+          "executable": 192,
+          "six_correct": 172,
+          "extra_databases_tested": 2064,
+          "extra_databases_correct": 2064,
+          "all_eighteen_correct": 172,
+          "unwanted_repairs": 5,
+          "different_contract": 20
+        },
+        "different_contract_fields": {
+          "basis": 20
+        }
+      },
+      "all_generated_tokens": 24933,
+      "all_input_tokens": 698545
+    },
+    "zero": {
+      "scores": {
+        "total": {
+          "n": 288,
+          "exact": 286,
+          "strict": 286,
+          "invalid_sql": 0,
+          "status_right": 287,
+          "changes": 191,
+          "invalid": 0,
+          "tokens": 24542,
+          "all_six": 46,
+          "groups": 48
+        },
+        "bulletin": {
+          "n": 144,
+          "exact": 144,
+          "strict": 144,
+          "invalid_sql": 0,
+          "status_right": 144,
+          "changes": 96,
+          "invalid": 0,
+          "tokens": 12407
+        },
+        "81049": {
+          "n": 48,
+          "exact": 48,
+          "strict": 48,
+          "invalid_sql": 0,
+          "status_right": 48,
+          "changes": 32,
+          "invalid": 0,
+          "tokens": 4075
+        },
+        "clean": {
+          "n": 48,
+          "exact": 48,
+          "strict": 48,
+          "invalid_sql": 0,
+          "status_right": 48,
+          "changes": 0,
+          "invalid": 0,
+          "tokens": 4786
+        },
+        "no_change": {
+          "n": 48,
+          "exact": 48,
+          "strict": 48,
+          "invalid_sql": 0,
+          "status_right": 48,
+          "changes": 0,
+          "invalid": 0,
+          "tokens": 4786
+        },
+        "1-edit": {
+          "n": 96,
+          "exact": 95,
+          "strict": 95,
+          "invalid_sql": 0,
+          "status_right": 95,
+          "changes": 95,
+          "invalid": 0,
+          "tokens": 9507
+        },
+        "repair": {
+          "n": 192,
+          "exact": 190,
+          "strict": 190,
+          "invalid_sql": 0,
+          "status_right": 191,
+          "changes": 191,
+          "invalid": 0,
+          "tokens": 19060
+        },
+        "2-edit": {
+          "n": 48,
+          "exact": 48,
+          "strict": 48,
+          "invalid_sql": 0,
+          "status_right": 48,
+          "changes": 48,
+          "invalid": 0,
+          "tokens": 4736
+        },
+        "3-edit": {
+          "n": 48,
+          "exact": 47,
+          "strict": 47,
+          "invalid_sql": 0,
+          "status_right": 48,
+          "changes": 48,
+          "invalid": 0,
+          "tokens": 4817
+        },
+        "missing": {
+          "n": 48,
+          "exact": 48,
+          "strict": 48,
+          "invalid_sql": 0,
+          "status_right": 48,
+          "changes": 0,
+          "invalid": 0,
+          "tokens": 696
+        },
+        "needs_clarification": {
+          "n": 48,
+          "exact": 48,
+          "strict": 48,
+          "invalid_sql": 0,
+          "status_right": 48,
+          "changes": 0,
+          "invalid": 0,
+          "tokens": 696
+        },
+        "82361": {
+          "n": 48,
+          "exact": 48,
+          "strict": 48,
+          "invalid_sql": 0,
+          "status_right": 48,
+          "changes": 32,
+          "invalid": 0,
+          "tokens": 4138
+        },
+        "84913": {
+          "n": 48,
+          "exact": 48,
+          "strict": 48,
+          "invalid_sql": 0,
+          "status_right": 48,
+          "changes": 32,
+          "invalid": 0,
+          "tokens": 4194
+        },
+        "rollout": {
+          "n": 144,
+          "exact": 142,
+          "strict": 142,
+          "invalid_sql": 0,
+          "status_right": 143,
+          "changes": 95,
+          "invalid": 0,
+          "tokens": 12135
+        },
+        "86011": {
+          "n": 48,
+          "exact": 47,
+          "strict": 47,
+          "invalid_sql": 0,
+          "status_right": 47,
+          "changes": 31,
+          "invalid": 0,
+          "tokens": 4101
+        },
+        "87523": {
+          "n": 48,
+          "exact": 47,
+          "strict": 47,
+          "invalid_sql": 0,
+          "status_right": 48,
+          "changes": 32,
+          "invalid": 0,
+          "tokens": 4140
+        },
+        "89393": {
+          "n": 48,
+          "exact": 48,
+          "strict": 48,
+          "invalid_sql": 0,
+          "status_right": 48,
+          "changes": 32,
+          "invalid": 0,
+          "tokens": 3894
+        }
+      },
+      "behavior": {
+        "confusions": {
+          "no_change": {
+            "no_change": 48
+          },
+          "repair": {
+            "repair": 191,
+            "no_change": 1
+          },
+          "needs_clarification": {
+            "needs_clarification": 48
+          }
+        },
+        "behavior": {
+          "public_contract_signatures": 32,
+          "distinct_contracts_per_group": 32,
+          "groups": 48,
+          "unchanged_same_text": 0,
+          "unchanged_correct_new_text": 48,
+          "repair_queries": 192,
+          "empty_database": 192,
+          "no_feed": 191,
+          "one_nontrivial_database": 190,
+          "executable": 192,
+          "six_correct": 190,
+          "extra_databases_tested": 2280,
+          "extra_databases_correct": 2280,
+          "all_eighteen_correct": 190,
+          "different_contract": 2
+        },
+        "different_contract_fields": {
+          "basis": 2
+        }
+      },
+      "all_generated_tokens": 24542,
+      "all_input_tokens": 288721
+    }
+  },
+  "comparison": {
+    "paired": {
+      "both": 122,
+      "adapter_only": 145,
+      "base_only": 4,
+      "neither": 17
+    },
+    "bootstrap_95_pp": [
+      42.708333333333336,
+      55.208333333333336
+    ],
+    "resamples": 5000,
+    "unit": "six cases resampled together within each case seed"
+  },
+  "earlier_scorer_totals": {
+    "base": 126,
+    "adapter": 267
+  }
+}

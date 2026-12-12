@@ -6,7 +6,7 @@ from unittest.mock import patch
 
 from . import counterproof, effectledger, looptutor, rewind, visualdelta, whitecircle
 from .__main__ import generate, indexed, score
-from .foundry import sample
+from . import foundry
 from .release_source import collect
 
 
@@ -151,10 +151,11 @@ class DevelopmentTests(unittest.TestCase):
         with (
             tempfile.TemporaryDirectory() as tmp,
             patch.dict("os.environ", {"OPENROUTER_API_KEY": "fixture"}),
-            patch("projects.track_pilots.foundry.post", return_value=mock),
+            patch.object(foundry, "post", return_value=mock) as request,
         ):
             path = Path(tmp) / "samples"
-            sample("openrouter", "teacher", 1, path)
+            foundry.sample("openrouter", "teacher", 1, path)
+            self.assertEqual(request.call_count, 2)
             self.assertTrue(all(not row["valid"] for row in indexed(path).values()))
 
     def test_whitecircle_visible_only(self):

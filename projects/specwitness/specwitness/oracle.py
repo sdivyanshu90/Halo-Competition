@@ -71,4 +71,13 @@ def reference(family, cutoff, inputs):
                 return 0, "canceled"
             total = sum((inputs["days"] * 3, inputs["service_fee"]))
             return min(total, cutoff), "cap"
+        case "freight":
+            if inputs["permit"] != "ordinary":
+                return {"inspection": "review", "waiver": "clear"}[inputs["permit"]], "permit"
+            return ("queue" if inputs["gross"] < cutoff + inputs["crate"] * 2 else "express"), "scale"
+        case "royalties":
+            if inputs["void"]:
+                return 0, "void"
+            net = inputs["units"] - inputs["returns"]
+            return max(net + net, cutoff), "minimum"
     raise ValueError(f"unknown reference family: {family}")

@@ -10,8 +10,8 @@
       ],
       "final_review": true,
       "branch": "arrowflow-opt-hf",
-      "revision": "ea98ee6f5d0831eca6996b5ee50187fc25b725cd",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/ea98ee6f5d0831eca6996b5ee50187fc25b725cd/competition/submission.yaml",
+      "revision": "072dd319fafbdd82e80d0a7822dc8a2b6965351e",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/072dd319fafbdd82e80d0a7822dc8a2b6965351e/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-halo"
     },
     {
@@ -22,8 +22,8 @@
       ],
       "final_review": true,
       "branch": "work",
-      "revision": "6170820e3860da7b6f286b6c760b61c6008d2cc7",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/6170820e3860da7b6f286b6c760b61c6008d2cc7/competition/submission.yaml",
+      "revision": "ead868ac01e253a0037947e59e281444316d62eb",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/ead868ac01e253a0037947e59e281444316d62eb/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/specwitness-halo"
     },
     {
@@ -31,8 +31,8 @@
       "partners": [],
       "final_review": true,
       "branch": "datasuture-ft-mistral",
-      "revision": "507d6cb032c06d8bdfb7bff0921514e701f90274",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/507d6cb032c06d8bdfb7bff0921514e701f90274/competition/submission.yaml",
+      "revision": "172d3a27d63cdc9eca91966765fc64cd4e08698a",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/172d3a27d63cdc9eca91966765fc64cd4e08698a/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/datasuture-mistral"
     },
     {
@@ -40,8 +40,8 @@
       "partners": [],
       "final_review": true,
       "branch": "arrowflow-opt-gpt-oss",
-      "revision": "a730de237f1c47055afdd117608ee737983af85a",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/a730de237f1c47055afdd117608ee737983af85a/competition/submission.yaml",
+      "revision": "d29d487f73fb39789242e76ed19e10c9ce0b3c97",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/d29d487f73fb39789242e76ed19e10c9ce0b3c97/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-gpt-oss-halo"
     },
     {
@@ -49,8 +49,8 @@
       "partners": [],
       "final_review": true,
       "branch": "arrowflow-opt-mistral",
-      "revision": "9689f3f6b98375e410c5ea48dc705d64d101fb50",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/9689f3f6b98375e410c5ea48dc705d64d101fb50/competition/submission.yaml",
+      "revision": "e6c05ba9a4cfaa2ce5794219294819f9aa6041ac",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/e6c05ba9a4cfaa2ce5794219294819f9aa6041ac/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-mistral-halo"
     },
     {
@@ -58,8 +58,8 @@
       "partners": [],
       "final_review": true,
       "branch": "arrowflow-opt-meta",
-      "revision": "8274e45c61068389c793eff27290c7d5d5f8eaf3",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/8274e45c61068389c793eff27290c7d5d5f8eaf3/competition/submission.yaml",
+      "revision": "f045afb8319674a757fec7489d2b2ba1fbd6ed16",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/f045afb8319674a757fec7489d2b2ba1fbd6ed16/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-meta-halo"
     },
     {
@@ -67,8 +67,8 @@
       "partners": [],
       "final_review": true,
       "branch": "arrowflow-opt-inkling",
-      "revision": "127568b8610973fbf03bc3b9902de3d51deca017",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/127568b8610973fbf03bc3b9902de3d51deca017/competition/submission.yaml",
+      "revision": "94885d8b9883b0c7a98846feebaaa249b0c2d9df",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/94885d8b9883b0c7a98846feebaaa249b0c2d9df/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-inkling-halo"
     },
     {
@@ -76,8 +76,8 @@
       "partners": [],
       "final_review": true,
       "branch": "arrowflow-opt-nemotron",
-      "revision": "9a5e88f4ee5042fadfaaf09f4a350054a1bcdd29",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/9a5e88f4ee5042fadfaaf09f4a350054a1bcdd29/competition/submission.yaml",
+      "revision": "d6f5c740b6fca01779d64efc7bfa9605ca62509c",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/d6f5c740b6fca01779d64efc7bfa9605ca62509c/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-nemotron-halo"
     },
     {
@@ -85,8 +85,8 @@
       "partners": [],
       "final_review": true,
       "branch": "arrowflow-opt-gemma",
-      "revision": "cf098c4846c5101db4d33b412153e38485bd3612",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/cf098c4846c5101db4d33b412153e38485bd3612/competition/submission.yaml",
+      "revision": "8e8e19cb32dcf2124bf89247b6c0942a63d6bf89",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/8e8e19cb32dcf2124bf89247b6c0942a63d6bf89/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/arrowflow-gemma-halo"
     },
     {
@@ -96,8 +96,8 @@
       ],
       "final_review": true,
       "branch": "effectledger-ft-gemma",
-      "revision": "0e8532384c3532fec8afb482c2607703b17c636a",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/0e8532384c3532fec8afb482c2607703b17c636a/competition/submission.yaml",
+      "revision": "9897dc7330a87d26473c8482113c7b4ca6814aa5",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/9897dc7330a87d26473c8482113c7b4ca6814aa5/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/effectledger-gemma-halo"
     },
     {
@@ -105,8 +105,8 @@
       "partners": [],
       "final_review": true,
       "branch": "rewind-ft-nemotron",
-      "revision": "ca7f8225238f4ecb1d24c1f6c2894916dc09b8fe",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/ca7f8225238f4ecb1d24c1f6c2894916dc09b8fe/competition/submission.yaml",
+      "revision": "0d91ee64491b097652b59123f24608f361377162",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/0d91ee64491b097652b59123f24608f361377162/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/rewind-nemotron-halo"
     },
     {
@@ -114,8 +114,8 @@
       "partners": [],
       "final_review": true,
       "branch": "looptutor-inkling",
-      "revision": "10a4207b852d77c64457facda601147a504b56ff",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/10a4207b852d77c64457facda601147a504b56ff/competition/submission.yaml",
+      "revision": "7a1e61bb2865660963dd7b85572f5b7b55205a7b",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/7a1e61bb2865660963dd7b85572f5b7b55205a7b/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/looptutor-inkling-halo"
     },
     {
@@ -123,8 +123,8 @@
       "partners": [],
       "final_review": true,
       "branch": "counterproof-gpt-oss",
-      "revision": "042c44539c5d6b51136a2ea4bd26a9c3f9e6ac7c",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/042c44539c5d6b51136a2ea4bd26a9c3f9e6ac7c/competition/submission.yaml",
+      "revision": "83c6f954aecd2f711bd4c12c0649d5365bfe499e",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/83c6f954aecd2f711bd4c12c0649d5365bfe499e/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/counterproof-gpt-oss-halo"
     },
     {
@@ -132,8 +132,8 @@
       "partners": [],
       "final_review": true,
       "branch": "visualdelta-muse",
-      "revision": "e6974900a7fa69e67f2b20a379d636e31bb627c9",
-      "manifest": "https://github.com/sdivyanshu90/halo/blob/e6974900a7fa69e67f2b20a379d636e31bb627c9/competition/submission.yaml",
+      "revision": "2bdb2b1e003b9bc9d872f69871325484323b9900",
+      "manifest": "https://github.com/sdivyanshu90/halo/blob/2bdb2b1e003b9bc9d872f69871325484323b9900/competition/submission.yaml",
       "writeup": "https://huggingface.co/spaces/sdivyanshu90/visualdelta-muse-halo"
     }
   ]

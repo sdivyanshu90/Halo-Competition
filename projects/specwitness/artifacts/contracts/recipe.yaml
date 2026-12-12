@@ -1,0 +1,41 @@
+assistant_message_template: '<|im_start|>assistant
+
+  '
+attn_implementation: sdpa
+bf16: true
+conversation_field: messages
+dataloader_num_workers: 0
+dataset:
+- <generated_dataset>
+dataset_num_proc: 1
+eval_strategy: 'no'
+gradient_accumulation_steps: 1
+gradient_checkpointing: false
+learning_rate: 0.0001
+logging_steps: 10
+lora_alpha: 32
+lora_r: 16
+lora_target_modules:
+- q_proj
+- k_proj
+- v_proj
+- o_proj
+lr_scheduler_type: cosine
+max_length: 768
+max_steps: 576
+model_name_or_path: Qwen/Qwen3-4B-Instruct-2507
+model_revision: cdbee75f17c01a7cc42f958dc650907174af0554
+output_dir: <output_directory>/adapter
+packing: false
+per_device_eval_batch_size: 1
+per_device_train_batch_size: 4
+report_to: none
+save_only_model: true
+save_steps: 576
+save_strategy: steps
+seed: 73
+test_size: null
+train_on_completions_only: true
+use_liger_kernel: false
+use_peft: true
+warmup_steps: 12

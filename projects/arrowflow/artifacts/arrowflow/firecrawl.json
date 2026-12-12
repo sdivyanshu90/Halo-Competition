@@ -1,0 +1,371 @@
+{
+  "source": "firecrawl-local 0.1.1",
+  "cloud": false,
+  "urls": [
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/itertools.html",
+      "sha256": "c31a1d9c7e08729d34a252625fc7f394a340af09679aeb192b069ccaee3086c6",
+      "markdown_bytes": 44348,
+      "blocks": 228,
+      "section": "itertools",
+      "full_page": 12291,
+      "clipped_page": 255,
+      "block_tokens": 12219,
+      "clipped_blocks": 11444,
+      "affected": 2
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/csv.html",
+      "sha256": "88ff1d2be9d8ec3e16fe372c71d14dd2e5b64bf3b5f75754af2b67d3a6549424",
+      "markdown_bytes": 29921,
+      "blocks": 178,
+      "section": "csv",
+      "full_page": 7486,
+      "clipped_page": 255,
+      "block_tokens": 7426,
+      "clipped_blocks": 7239,
+      "affected": 4
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/decimal.html",
+      "sha256": "fc2ca01074bf189d6dbc9247c78336e489798deede2bfb7cec0f3773e9e6304b",
+      "markdown_bytes": 90505,
+      "blocks": 576,
+      "section": "decimal",
+      "full_page": 23595,
+      "clipped_page": 255,
+      "block_tokens": 23462,
+      "clipped_blocks": 23162,
+      "affected": 6
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/datetime.html",
+      "sha256": "418daca564d8c5268c3e4c6510f800d36bd84b60fedbad850cb04d34a96cdcd4",
+      "markdown_bytes": 135788,
+      "blocks": 664,
+      "section": "datetime",
+      "full_page": 37522,
+      "clipped_page": 255,
+      "block_tokens": 37365,
+      "clipped_blocks": 34935,
+      "affected": 17
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/json.html",
+      "sha256": "860b57aaf7258f76d4c672e16c76888b9d2183470507395220ddb8686c46b4b2",
+      "markdown_bytes": 33927,
+      "blocks": 201,
+      "section": "json",
+      "full_page": 8723,
+      "clipped_page": 255,
+      "block_tokens": 8661,
+      "clipped_blocks": 8661,
+      "affected": 1
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/pathlib.html",
+      "sha256": "fc5287f453f8cf8620b693e80aa314fbecd5a4ca5abced693874ad02c3d0e93a",
+      "markdown_bytes": 75981,
+      "blocks": 489,
+      "section": "pathlib",
+      "full_page": 20177,
+      "clipped_page": 255,
+      "block_tokens": 20019,
+      "clipped_blocks": 17922,
+      "affected": 5
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/statistics.html",
+      "sha256": "1ef2d0dd60cdad6ab899a547b9d96e09aade2c574f1494b1f3eb885f665c568c",
+      "markdown_bytes": 48165,
+      "blocks": 297,
+      "section": "statistics",
+      "full_page": 13331,
+      "clipped_page": 255,
+      "block_tokens": 13247,
+      "clipped_blocks": 12905,
+      "affected": 3
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/tomllib.html",
+      "sha256": "08f3ea911f743dfa2710d15820c78399d1c9e8846b9bf9d68e8e7a15d6ad5978",
+      "markdown_bytes": 6119,
+      "blocks": 43,
+      "section": "tomllib",
+      "full_page": 1722,
+      "clipped_page": 255,
+      "block_tokens": 1706,
+      "clipped_blocks": 1706,
+      "affected": 1
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/fractions.html",
+      "sha256": "f4c498a92482d05bb7788c33e98f9838d18fb6a85042ed9c84dca5345866c448",
+      "markdown_bytes": 13797,
+      "blocks": 73,
+      "section": "fractions",
+      "full_page": 3898,
+      "clipped_page": 255,
+      "block_tokens": 3879,
+      "clipped_blocks": 3647,
+      "affected": 3
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/textwrap.html",
+      "sha256": "02b57c4c698605e1cc4fd2f904f883e12d81992f0984b4b9653c26f3362be96f",
+      "markdown_bytes": 15906,
+      "blocks": 95,
+      "section": "textwrap",
+      "full_page": 3971,
+      "clipped_page": 255,
+      "block_tokens": 3930,
+      "clipped_blocks": 3930,
+      "affected": 1
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/zoneinfo.html",
+      "sha256": "3998dfac4ea7156c55cd3fcc1c7b9edf309bee3f91d0d20702db24bd1d74847d",
+      "markdown_bytes": 20941,
+      "blocks": 119,
+      "section": "zoneinfo",
+      "full_page": 5424,
+      "clipped_page": 255,
+      "block_tokens": 5380,
+      "clipped_blocks": 5380,
+      "affected": 1
+    },
+    {
+      "url": "https://docs.python.org/release/3.13.0/library/bisect.html",
+      "sha256": "46cd41c9cf03e818b84f565efbaac0c90aa8696187f3e01d373816f86b155e2c",
+      "markdown_bytes": 11698,
+      "blocks": 66,
+      "section": "bisect",
+      "full_page": 3288,
+      "clipped_page": 255,
+      "block_tokens": 3266,
+      "clipped_blocks": 3266,
+      "affected": 1
+    }
+  ],
+  "documents": 3041,
+  "distinct": 2699,
+  "cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "workers": 16,
+  "max_length": 256,
+  "tokenizer": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "timings": [
+    {
+      "trial": 0,
+      "arm": "stock",
+      "mode": "clip",
+      "seconds": 3.624605174991302,
+      "map_s": 3.6246044050203636
+    },
+    {
+      "trial": 0,
+      "arm": "stock",
+      "mode": "split",
+      "seconds": 3.554304544988554,
+      "map_s": 3.373627352004405
+    },
+    {
+      "trial": 0,
+      "arm": "candidate",
+      "mode": "clip",
+      "seconds": 1.371669001004193,
+      "map_s": 1.3716684120008722
+    },
+    {
+      "trial": 0,
+      "arm": "candidate",
+      "mode": "split",
+      "seconds": 1.468563508009538,
+      "map_s": 1.2756042380351573
+    },
+    {
+      "trial": 1,
+      "arm": "candidate",
+      "mode": "clip",
+      "seconds": 1.1445623519830406,
+      "map_s": 1.1445620030281134
+    },
+    {
+      "trial": 1,
+      "arm": "candidate",
+      "mode": "split",
+      "seconds": 1.2065789350308478,
+      "map_s": 1.0380717410007492
+    },
+    {
+      "trial": 1,
+      "arm": "stock",
+      "mode": "clip",
+      "seconds": 3.6377630459610373,
+      "map_s": 3.6377625389723107
+    },
+    {
+      "trial": 1,
+      "arm": "stock",
+      "mode": "split",
+      "seconds": 3.4859355710214004,
+      "map_s": 3.3128391840145923
+    },
+    {
+      "trial": 2,
+      "arm": "stock",
+      "mode": "clip",
+      "seconds": 3.4850877900025807,
+      "map_s": 3.485087178996764
+    },
+    {
+      "trial": 2,
+      "arm": "stock",
+      "mode": "split",
+      "seconds": 3.5412375449668616,
+      "map_s": 3.3738861359888688
+    },
+    {
+      "trial": 2,
+      "arm": "candidate",
+      "mode": "clip",
+      "seconds": 1.1953341370099224,
+      "map_s": 1.1953336370061152
+    },
+    {
+      "trial": 2,
+      "arm": "candidate",
+      "mode": "split",
+      "seconds": 1.1678338730125688,
+      "map_s": 1.0010264700395055
+    },
+    {
+      "trial": 3,
+      "arm": "candidate",
+      "mode": "clip",
+      "seconds": 1.3270343799958937,
+      "map_s": 1.32703353400575
+    },
+    {
+      "trial": 3,
+      "arm": "candidate",
+      "mode": "split",
+      "seconds": 1.2503710620221682,
+      "map_s": 1.0654485379927792
+    },
+    {
+      "trial": 3,
+      "arm": "stock",
+      "mode": "clip",
+      "seconds": 3.3651420410024,
+      "map_s": 3.365141591988504
+    },
+    {
+      "trial": 3,
+      "arm": "stock",
+      "mode": "split",
+      "seconds": 3.872393645986449,
+      "map_s": 3.690402305976022
+    }
+  ],
+  "verified": {
+    "clip": {
+      "ordered_sha256": "0e0e233ff5d0545c264266e151d3644c3245898f8cde1a7344d0996871ae69a1",
+      "raw": {
+        "content_sha256": "e1df4d55206b1e13b5872bd3481328d624aea274afde5ebe3a618fffeb1edfb0",
+        "batch_digests": {
+          "0": [
+            "3020a95bcc53ac6b",
+            "3259b18a5f3b8cfd",
+            "d9eeb28c499d0d5b",
+            "8b339fb185dc01fc",
+            "188e6fc382181d95",
+            "81a1bbecb6e39978",
+            "0bda687e6d7f4a7a",
+            "b8c463c0ce2f5a4e",
+            "7f4ebc98997d2b54",
+            "592fb4b19e7df5c8",
+            "0132dd02ee77ddea",
+            "2111fa980ade4662"
+          ]
+        },
+        "digest_columns": [
+          "input_ids",
+          "attention_mask"
+        ],
+        "digest_block_rows": 256,
+        "rows": 3041,
+        "tokens": 140298
+      }
+    },
+    "split": {
+      "ordered_sha256": "d3ec27258a2c01234a3e1c1ca09f7537cd3dbfca7cf85a08e11bc18c873cd78f",
+      "raw": {
+        "content_sha256": "6e755fd5d85b576ddd2535510e87cb66ba85d1dd03a2e1a5b4eb92ec01500782",
+        "batch_digests": {
+          "0": [
+            "223b69e975c94a10",
+            "3434b75d0c8ee856",
+            "bff17923f86be833",
+            "3c05455472555f62",
+            "a2aebb78e59bd23c",
+            "66a2681abbd838ef",
+            "3864997cf1687d55",
+            "9779b3ccb1bc6d36",
+            "1c23ac1a37782ed6",
+            "765e8e0574df2d4f",
+            "78f2fbdcdbf699ee",
+            "696861feddd24e2f"
+          ]
+        },
+        "digest_columns": [
+          "input_ids",
+          "attention_mask"
+        ],
+        "digest_block_rows": 256,
+        "rows": 3041,
+        "tokens": 285029
+      },
+      "packed": {
+        "content_sha256": "e4a2951ff28a5e56f6d06e9b85ea70d2d7cdd1af4918e32a9e7e49c7dbf08ad8",
+        "batch_digests": {
+          "0": [
+            "e13f7ff790f9146b",
+            "e0e45dab376b8fc2",
+            "9a803a08bb44dfe3",
+            "f3cf2793043350cd",
+            "d41b9c3cf410dcd4"
+          ]
+        },
+        "digest_columns": [
+          "input_ids",
+          "seq_lengths"
+        ],
+        "digest_block_rows": 256,
+        "rows": 1115,
+        "tokens": 285029
+      }
+    }
+  },
+  "ratios": {
+    "clip": 2.81865751061366,
+    "split": 2.887947291750402
+  }
+}

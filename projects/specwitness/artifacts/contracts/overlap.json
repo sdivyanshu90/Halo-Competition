@@ -1,0 +1,62 @@
+{
+  "test": {
+    "exact": 0,
+    "words": {
+      "median": 0.03787878787878788,
+      "maximum": 0.0546875,
+      "at_least_0.8": 0,
+      "n": 288
+    },
+    "canonical": {
+      "median": 0.6197183098591549,
+      "maximum": 0.6486486486486487,
+      "at_least_0.8": 0,
+      "n": 288
+    }
+  },
+  "memo": {
+    "exact": 0,
+    "words": {
+      "median": 0,
+      "maximum": 0,
+      "at_least_0.8": 0,
+      "n": 288
+    },
+    "canonical": {
+      "median": 0.18446601941747573,
+      "maximum": 0.20388349514563106,
+      "at_least_0.8": 0,
+      "n": 288
+    }
+  },
+  "field": {
+    "exact": 0,
+    "words": {
+      "median": 0.006993006993006993,
+      "maximum": 0.007246376811594203,
+      "at_least_0.8": 0,
+      "n": 288
+    },
+    "canonical": {
+      "median": 0.18867924528301888,
+      "maximum": 0.19626168224299065,
+      "at_least_0.8": 0,
+      "n": 288
+    }
+  },
+  "desk": {
+    "exact": 0,
+    "words": {
+      "median": 0,
+      "maximum": 0.006993006993006993,
+      "at_least_0.8": 0,
+      "n": 288
+    },
+    "canonical": {
+      "median": 0.17592592592592593,
+      "maximum": 0.21100917431192662,
+      "at_least_0.8": 0,
+      "n": 288
+    }
+  }
+}

@@ -1,0 +1,1221 @@
+{
+  "template": "chat",
+  "questions": [
+    {
+      "group": "instructions",
+      "prompt": "Select only the first word of this list: green, silver, purple, blue.\nA. silver\nB. purple\nC. blue\nD. green\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "D",
+      "base_logits": [
+        15.375,
+        12.375,
+        13.0,
+        20.25
+      ],
+      "adapter": "D",
+      "adapter_logits": [
+        19.625,
+        17.0,
+        17.5,
+        28.75
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the second word of this list: green, red, black, silver.\nA. red\nB. silver\nC. green\nD. black\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "B",
+      "base_logits": [
+        18.75,
+        19.0,
+        15.0,
+        15.4375
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        25.375,
+        23.5,
+        19.25,
+        21.25
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the third word of this list: black, yellow, red, purple.\nA. yellow\nB. purple\nC. red\nD. black\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "C",
+      "base_logits": [
+        17.375,
+        17.375,
+        19.125,
+        15.6875
+      ],
+      "adapter": "C",
+      "adapter_logits": [
+        22.5,
+        22.125,
+        25.875,
+        22.0
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the fourth word of this list: purple, silver, black, green.\nA. purple\nB. green\nC. silver\nD. black\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "D",
+      "base_logits": [
+        15.4375,
+        17.125,
+        17.875,
+        18.75
+      ],
+      "adapter": "C",
+      "adapter_logits": [
+        20.25,
+        23.125,
+        25.5,
+        25.125
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the first word of this list: green, red, blue, orange.\nA. red\nB. blue\nC. orange\nD. green\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "D",
+      "base_logits": [
+        15.375,
+        13.0,
+        12.6875,
+        20.375
+      ],
+      "adapter": "D",
+      "adapter_logits": [
+        19.875,
+        17.75,
+        17.25,
+        29.25
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the second word of this list: red, green, purple, black.\nA. red\nB. black\nC. green\nD. purple\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "C",
+      "base_logits": [
+        14.6875,
+        16.75,
+        20.5,
+        15.8125
+      ],
+      "adapter": "C",
+      "adapter_logits": [
+        18.875,
+        22.25,
+        27.75,
+        21.0
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the third word of this list: black, blue, purple, yellow.\nA. blue\nB. yellow\nC. black\nD. purple\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "D",
+      "base_logits": [
+        16.875,
+        17.25,
+        16.875,
+        18.25
+      ],
+      "adapter": "D",
+      "adapter_logits": [
+        22.125,
+        21.75,
+        23.0,
+        25.75
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the fourth word of this list: blue, red, green, orange.\nA. orange\nB. green\nC. blue\nD. red\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "D",
+      "base_logits": [
+        17.375,
+        17.75,
+        15.8125,
+        17.875
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        25.625,
+        21.875,
+        19.375,
+        23.625
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the first word of this list: yellow, blue, orange, silver.\nA. orange\nB. yellow\nC. blue\nD. silver\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "B",
+      "base_logits": [
+        16.0,
+        20.375,
+        13.9375,
+        12.625
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        21.0,
+        27.5,
+        18.625,
+        17.5
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the second word of this list: orange, green, purple, yellow.\nA. yellow\nB. green\nC. purple\nD. orange\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "B",
+      "base_logits": [
+        14.4375,
+        19.375,
+        17.25,
+        13.8125
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        17.875,
+        26.25,
+        20.875,
+        19.25
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the third word of this list: red, blue, green, silver.\nA. blue\nB. green\nC. red\nD. silver\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "B",
+      "base_logits": [
+        14.875,
+        18.875,
+        15.3125,
+        14.25
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        18.625,
+        26.0,
+        19.0,
+        19.875
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the fourth word of this list: green, silver, black, red.\nA. black\nB. silver\nC. red\nD. green\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "B",
+      "base_logits": [
+        16.375,
+        19.0,
+        17.125,
+        15.875
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        21.5,
+        25.75,
+        21.375,
+        21.5
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the first word of this list: yellow, green, red, orange.\nA. orange\nB. red\nC. green\nD. yellow\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "D",
+      "base_logits": [
+        15.875,
+        14.4375,
+        15.875,
+        20.5
+      ],
+      "adapter": "D",
+      "adapter_logits": [
+        20.625,
+        19.0,
+        20.75,
+        28.875
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the second word of this list: silver, black, green, blue.\nA. silver\nB. blue\nC. black\nD. green\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "C",
+      "base_logits": [
+        15.3125,
+        18.0,
+        20.125,
+        15.9375
+      ],
+      "adapter": "C",
+      "adapter_logits": [
+        19.75,
+        23.5,
+        26.75,
+        22.5
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the third word of this list: blue, purple, silver, red.\nA. silver\nB. blue\nC. purple\nD. red\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "A",
+      "base_logits": [
+        18.625,
+        14.6875,
+        17.0,
+        14.1875
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        25.25,
+        19.0,
+        20.875,
+        20.0
+      ]
+    },
+    {
+      "group": "instructions",
+      "prompt": "Select only the fourth word of this list: orange, black, green, silver.\nA. silver\nB. green\nC. orange\nD. black\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "D",
+      "base_logits": [
+        17.375,
+        17.125,
+        16.25,
+        18.625
+      ],
+      "adapter": "D",
+      "adapter_logits": [
+        23.875,
+        23.0,
+        21.375,
+        25.0
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 24 + 7?\nA. 31\nB. 29\nC. 35\nD. 32\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "A",
+      "base_logits": [
+        19.625,
+        13.875,
+        13.6875,
+        13.5625
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        25.375,
+        17.0,
+        16.0,
+        18.5
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 13 minus 7?\nA. 4\nB. 10\nC. 7\nD. 6\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "D",
+      "base_logits": [
+        16.75,
+        17.625,
+        16.125,
+        19.125
+      ],
+      "adapter": "D",
+      "adapter_logits": [
+        20.75,
+        21.75,
+        20.0,
+        26.5
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 19 times 7?\nA. 137\nB. 134\nC. 133\nD. 131\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "C",
+      "base_logits": [
+        14.1875,
+        13.625,
+        21.0,
+        13.8125
+      ],
+      "adapter": "C",
+      "adapter_logits": [
+        16.75,
+        16.0,
+        27.0,
+        17.625
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 23 plus twice 3?\nA. 30\nB. 27\nC. 29\nD. 33\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "B",
+      "base_logits": [
+        17.625,
+        19.0,
+        18.25,
+        15.3125
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        22.875,
+        23.625,
+        22.625,
+        22.0
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 22 + 7?\nA. 30\nB. 27\nC. 33\nD. 29\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "B",
+      "base_logits": [
+        16.75,
+        19.875,
+        18.75,
+        15.0
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        19.75,
+        25.25,
+        20.625,
+        21.25
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 14 minus 3?\nA. 11\nB. 15\nC. 12\nD. 9\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "A",
+      "base_logits": [
+        19.75,
+        12.0,
+        14.0625,
+        13.0625
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        25.125,
+        15.4375,
+        17.875,
+        19.625
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 28 times 6?\nA. 168\nB. 172\nC. 169\nD. 166\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "A",
+      "base_logits": [
+        19.625,
+        11.625,
+        11.75,
+        10.9375
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        25.625,
+        14.75,
+        14.0,
+        14.625
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 13 plus twice 7?\nA. 31\nB. 27\nC. 28\nD. 25\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "A",
+      "base_logits": [
+        19.125,
+        18.375,
+        17.875,
+        14.5625
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        24.625,
+        22.125,
+        20.375,
+        19.0
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 33 + 7?\nA. 44\nB. 40\nC. 41\nD. 38\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "A",
+      "base_logits": [
+        19.5,
+        13.5625,
+        13.0625,
+        12.0
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        24.625,
+        15.3125,
+        14.1875,
+        14.5
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 31 minus 3?\nA. 32\nB. 29\nC. 26\nD. 28\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "B",
+      "base_logits": [
+        13.625,
+        19.25,
+        14.6875,
+        15.0
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        17.5,
+        25.5,
+        16.75,
+        20.0
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 36 times 6?\nA. 214\nB. 216\nC. 220\nD. 217\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "B",
+      "base_logits": [
+        13.0625,
+        20.5,
+        13.0,
+        11.5625
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        15.8125,
+        26.5,
+        15.0,
+        14.125
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 28 plus twice 5?\nA. 38\nB. 36\nC. 39\nD. 42\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "A",
+      "base_logits": [
+        19.25,
+        18.375,
+        16.0,
+        14.6875
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        23.875,
+        22.625,
+        18.75,
+        20.25
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 33 + 5?\nA. 39\nB. 36\nC. 42\nD. 38\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "A",
+      "base_logits": [
+        19.375,
+        16.5,
+        15.375,
+        17.25
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        24.75,
+        20.5,
+        18.25,
+        22.5
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 13 minus 7?\nA. 10\nB. 7\nC. 6\nD. 4\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "A",
+      "base_logits": [
+        19.25,
+        15.4375,
+        16.875,
+        15.9375
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        24.25,
+        18.125,
+        17.875,
+        19.75
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 13 times 7?\nA. 89\nB. 95\nC. 91\nD. 92\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "C",
+      "base_logits": [
+        13.5,
+        12.625,
+        21.125,
+        12.75
+      ],
+      "adapter": "C",
+      "adapter_logits": [
+        16.75,
+        15.1875,
+        28.125,
+        16.625
+      ]
+    },
+    {
+      "group": "math",
+      "prompt": "What is 29 plus twice 8?\nA. 49\nB. 45\nC. 43\nD. 46\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "A",
+      "base_logits": [
+        19.0,
+        18.375,
+        17.875,
+        18.5
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        24.25,
+        21.25,
+        19.875,
+        23.75
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "What is frozen water called?\nA. ice\nB. rain\nC. salt\nD. steam\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "A",
+      "base_logits": [
+        20.75,
+        10.25,
+        10.75,
+        10.25
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        26.5,
+        13.5,
+        13.375,
+        12.75
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "Which planet is closest to the Sun?\nA. Mercury\nB. Mars\nC. Earth\nD. Venus\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "A",
+      "base_logits": [
+        20.25,
+        10.875,
+        10.75,
+        9.9375
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        27.125,
+        14.75,
+        14.5,
+        13.75
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "Where is the city of Madrid?\nA. Italy\nB. Greece\nC. Spain\nD. Portugal\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "C",
+      "base_logits": [
+        15.0,
+        13.0625,
+        23.75,
+        13.25
+      ],
+      "adapter": "C",
+      "adapter_logits": [
+        18.625,
+        17.0,
+        30.625,
+        17.375
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "Which organ pumps blood?\nA. heart\nB. lung\nC. liver\nD. kidney\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "A",
+      "base_logits": [
+        20.25,
+        10.25,
+        10.625,
+        9.875
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        26.375,
+        14.0625,
+        13.875,
+        12.8125
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "What is the capital of Kenya?\nA. Accra\nB. Lagos\nC. Dakar\nD. Nairobi\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "D",
+      "base_logits": [
+        12.875,
+        11.375,
+        12.3125,
+        21.0
+      ],
+      "adapter": "D",
+      "adapter_logits": [
+        16.25,
+        14.75,
+        14.875,
+        27.625
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "How many sides does a hexagon have?\nA. five\nB. six\nC. eight\nD. seven\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "B",
+      "base_logits": [
+        14.75,
+        21.125,
+        14.0625,
+        11.3125
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        16.875,
+        27.5,
+        15.625,
+        14.625
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "Which of these is a mammal?\nA. salmon\nB. snake\nC. frog\nD. whale\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "D",
+      "base_logits": [
+        12.9375,
+        10.9375,
+        12.1875,
+        21.625
+      ],
+      "adapter": "D",
+      "adapter_logits": [
+        16.25,
+        15.25,
+        15.875,
+        29.375
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "Where does photosynthesis mainly occur in plants?\nA. roots\nB. fruit\nC. seeds\nD. leaves\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "D",
+      "base_logits": [
+        12.875,
+        10.875,
+        11.9375,
+        21.5
+      ],
+      "adapter": "D",
+      "adapter_logits": [
+        16.625,
+        15.125,
+        15.8125,
+        30.0
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "What is the plural of mouse?\nA. moose\nB. mouse\nC. mice\nD. mouses\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "C",
+      "base_logits": [
+        13.0625,
+        12.875,
+        21.375,
+        12.4375
+      ],
+      "adapter": "C",
+      "adapter_logits": [
+        17.5,
+        17.625,
+        29.625,
+        17.625
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "Which metal has chemical symbol Au?\nA. gold\nB. copper\nC. zinc\nD. silver\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "A",
+      "base_logits": [
+        19.5,
+        10.9375,
+        11.0,
+        10.8125
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        25.25,
+        13.5,
+        13.0625,
+        13.5625
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "Who wrote Pride and Prejudice?\nA. Virginia Woolf\nB. Jane Austen\nC. Mark Twain\nD. Mary Shelley\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "B",
+      "base_logits": [
+        12.6875,
+        20.375,
+        11.625,
+        10.625
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        16.875,
+        27.5,
+        14.75,
+        14.375
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "Which language was the Iliad originally composed in?\nA. Italian\nB. Greek\nC. English\nD. Latin\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "B",
+      "base_logits": [
+        13.5625,
+        21.5,
+        12.25,
+        11.5625
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        16.875,
+        28.625,
+        15.4375,
+        14.8125
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "Which instrument measures air pressure?\nA. compass\nB. barometer\nC. odometer\nD. thermometer\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "B",
+      "base_logits": [
+        14.1875,
+        22.25,
+        12.4375,
+        11.1875
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        17.5,
+        29.625,
+        16.125,
+        15.375
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "Which continent contains Peru?\nA. Europe\nB. Africa\nC. South America\nD. North America\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "C",
+      "base_logits": [
+        13.625,
+        13.125,
+        22.5,
+        12.625
+      ],
+      "adapter": "C",
+      "adapter_logits": [
+        17.0,
+        15.8125,
+        29.0,
+        15.875
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "How many minutes are in an hour?\nA. 30\nB. 24\nC. 100\nD. 60\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "D",
+      "base_logits": [
+        12.9375,
+        10.9375,
+        12.0625,
+        21.375
+      ],
+      "adapter": "D",
+      "adapter_logits": [
+        16.125,
+        14.3125,
+        15.0625,
+        29.125
+      ]
+    },
+    {
+      "group": "facts",
+      "prompt": "Which color results from mixing blue and yellow paint?\nA. orange\nB. red\nC. green\nD. purple\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "C",
+      "base_logits": [
+        17.625,
+        14.125,
+        20.75,
+        12.8125
+      ],
+      "adapter": "C",
+      "adapter_logits": [
+        19.5,
+        17.25,
+        26.25,
+        17.625
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: Find a meeting at 14:00.\nA. tasks.list\nB. calendar.find\nC. calendar.delete\nD. mail.send\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "B",
+      "base_logits": [
+        16.5,
+        23.375,
+        12.8125,
+        12.625
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        19.625,
+        32.0,
+        16.375,
+        17.0
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: Add a reminder for tomorrow.\nA. reminder.create\nB. weather.get\nC. calendar.search\nD. reminder.remove\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "A",
+      "base_logits": [
+        22.125,
+        14.625,
+        16.5,
+        13.375
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        28.25,
+        16.625,
+        16.75,
+        16.125
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: Read the text of notes.txt.\nA. file.move\nB. folder.list\nC. file.read\nD. file.write\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "C",
+      "base_logits": [
+        16.25,
+        15.125,
+        24.0,
+        13.8125
+      ],
+      "adapter": "C",
+      "adapter_logits": [
+        20.25,
+        19.75,
+        31.875,
+        18.5
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: Convert 10 miles to kilometers.\nA. currency.quote\nB. map.search\nC. units.convert\nD. route.plan\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "C",
+      "base_logits": [
+        15.625,
+        14.0,
+        23.375,
+        15.0
+      ],
+      "adapter": "C",
+      "adapter_logits": [
+        19.625,
+        18.5,
+        32.25,
+        20.75
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: Check the forecast for Oslo.\nA. travel.book\nB. weather.forecast\nC. timezone.now\nD. map.route\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "B",
+      "base_logits": [
+        15.875,
+        23.125,
+        14.25,
+        12.4375
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        20.625,
+        33.0,
+        18.125,
+        17.375
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: Find the email titled Budget.\nA. mail.search\nB. drive.search\nC. mail.send\nD. contact.find\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "A",
+      "base_logits": [
+        21.875,
+        14.75,
+        12.25,
+        11.875
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        29.875,
+        18.5,
+        16.0,
+        15.875
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: Save the supplied text as a draft.\nA. mail.draft\nB. mail.send\nC. mail.delete\nD. mail.search\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "A",
+      "base_logits": [
+        21.875,
+        16.625,
+        13.0,
+        13.8125
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        28.5,
+        18.5,
+        16.0,
+        17.75
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: Set the volume to 30 percent.\nA. audio.play\nB. audio.pause\nC. device.status\nD. audio.set_volume\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "D",
+      "base_logits": [
+        15.0,
+        10.9375,
+        13.9375,
+        22.875
+      ],
+      "adapter": "D",
+      "adapter_logits": [
+        18.125,
+        16.0,
+        17.875,
+        32.25
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: Count all records in the table.\nA. table.insert\nB. table.sort\nC. table.drop\nD. table.count\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "D",
+      "base_logits": [
+        15.4375,
+        12.9375,
+        14.5,
+        22.25
+      ],
+      "adapter": "D",
+      "adapter_logits": [
+        18.25,
+        17.125,
+        17.625,
+        31.75
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: Look up the city for a postal code.\nA. order.list\nB. postcode.lookup\nC. parcel.track\nD. address.change\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "B",
+      "base_logits": [
+        15.5625,
+        23.375,
+        13.625,
+        13.125
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        19.5,
+        31.5,
+        17.125,
+        16.375
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: Get a train timetable.\nA. route.walk\nB. rail.book\nC. rail.schedule\nD. flight.lookup\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "C",
+      "base_logits": [
+        14.875,
+        14.875,
+        23.0,
+        14.125
+      ],
+      "adapter": "C",
+      "adapter_logits": [
+        18.25,
+        18.625,
+        30.75,
+        18.75
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: List the current running tasks.\nA. job.create\nB. task.start\nC. task.list\nD. task.stop\nAnswer with the letter only.",
+      "answer": "C",
+      "base": "C",
+      "base_logits": [
+        14.75,
+        14.125,
+        23.375,
+        12.625
+      ],
+      "adapter": "C",
+      "adapter_logits": [
+        18.25,
+        18.375,
+        31.5,
+        18.125
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: Translate a sentence into French.\nA. text.summarize\nB. text.translate\nC. speech.read\nD. text.spellcheck\nAnswer with the letter only.",
+      "answer": "B",
+      "base": "B",
+      "base_logits": [
+        15.1875,
+        24.625,
+        14.1875,
+        13.6875
+      ],
+      "adapter": "B",
+      "adapter_logits": [
+        18.0,
+        31.25,
+        17.375,
+        17.5
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: Find the definition of orbit.\nA. wiki.edit\nB. text.translate\nC. dictionary.synonyms\nD. dictionary.define\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "D",
+      "base_logits": [
+        16.5,
+        13.5625,
+        17.5,
+        23.375
+      ],
+      "adapter": "D",
+      "adapter_logits": [
+        20.375,
+        19.5,
+        20.875,
+        33.0
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: Read the status of an existing ticket.\nA. ticket.create\nB. mail.read\nC. ticket.close\nD. ticket.get\nAnswer with the letter only.",
+      "answer": "D",
+      "base": "D",
+      "base_logits": [
+        15.875,
+        13.25,
+        13.8125,
+        23.25
+      ],
+      "adapter": "D",
+      "adapter_logits": [
+        18.625,
+        18.125,
+        17.5,
+        31.625
+      ]
+    },
+    {
+      "group": "tool_selection",
+      "prompt": "Choose a tool to do this: List the names in this folder.\nA. folder.list\nB. folder.create\nC. file.read\nD. storage.stats\nAnswer with the letter only.",
+      "answer": "A",
+      "base": "A",
+      "base_logits": [
+        21.75,
+        14.4375,
+        13.8125,
+        12.5625
+      ],
+      "adapter": "A",
+      "adapter_logits": [
+        29.125,
+        17.75,
+        17.875,
+        16.75
+      ]
+    }
+  ]
+}

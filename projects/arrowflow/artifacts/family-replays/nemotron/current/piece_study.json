@@ -1,0 +1,118 @@
+{
+  "model": {
+    "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+    "revision": "a9904d24bcc1d289a1950fa9d2b978c47cf903b9"
+  },
+  "tokenizer_json_sha256": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7",
+  "implementation_sha256": "efad3ea69e20799b9daeaf9d51c59cbfaf5baabed4b6113bd291792673e3ae6a",
+  "study_sha256": "8f97004eba4c10f190eeab973d8876fa8aaaa646d97e886a5e9125d418181304",
+  "python": "3.14.4",
+  "machine": "x86_64",
+  "affinity_count": 1,
+  "versions": {
+    "tokenizers": "0.23.3",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1"
+  },
+  "workloads": {
+    "prose": {
+      "documents": 4096,
+      "characters": 19473135,
+      "ids": 4283638,
+      "input_sha256": "5dcdba1e91af211e34fb70b331b2bd57d396c7136b12501b6b3fd374976ddbec",
+      "offsets_and_ids_sha256": "f4522acf41b68326615232ec89673576ed8202da9f545488ddf49a80cada0bd0",
+      "rows_in_dictionary_batches": 4096,
+      "order": [
+        "whole",
+        "auto",
+        "auto",
+        "whole",
+        "whole",
+        "auto",
+        "auto",
+        "whole"
+      ],
+      "elapsed_s": {
+        "whole": [
+          6.373474191,
+          6.495086623,
+          6.657190379,
+          7.182571886
+        ],
+        "auto": [
+          2.40300648,
+          2.428045995,
+          2.45601407,
+          2.466813019
+        ]
+      },
+      "ratio": 2.6928982909631762
+    },
+    "repeated": {
+      "documents": 1024,
+      "characters": 416768,
+      "ids": 370688,
+      "input_sha256": "c7eb2a2fb49697216aec9ef9d32eca834f28ad2b9380a25ed6e8dd784a9478ec",
+      "offsets_and_ids_sha256": "51bd67d53d0dfdb34539031f261c67558a28a6ced8b9496dbb7edd85837f14e0",
+      "rows_in_dictionary_batches": 1024,
+      "order": [
+        "whole",
+        "auto",
+        "auto",
+        "whole",
+        "whole",
+        "auto",
+        "auto",
+        "whole"
+      ],
+      "elapsed_s": {
+        "whole": [
+          0.295485832,
+          0.267085253,
+          0.293351995,
+          0.277931994
+        ],
+        "auto": [
+          0.023260301,
+          0.019575687,
+          0.021164201,
+          0.021490089
+        ]
+      },
+      "ratio": 13.393353611090468
+    },
+    "distinct": {
+      "documents": 1024,
+      "characters": 416768,
+      "ids": 367996,
+      "input_sha256": "fd80d4be33668302d9fe674dc1ca16b806f4d059941b11b9fcd21476e59fcd04",
+      "offsets_and_ids_sha256": "f24ae2f31559d3b7ad9c835b55b91a0bc23ca65be5ec3915c11d04d16806cf3e",
+      "rows_in_dictionary_batches": 0,
+      "order": [
+        "whole",
+        "auto",
+        "auto",
+        "whole",
+        "whole",
+        "auto",
+        "auto",
+        "whole"
+      ],
+      "elapsed_s": {
+        "whole": [
+          0.253535551,
+          0.262255342,
+          0.25769385,
+          0.288068222
+        ],
+        "auto": [
+          0.263119785,
+          0.274846766,
+          0.29255396,
+          0.297538934
+        ]
+      },
+      "ratio": 0.9163703325962963
+    }
+  }
+}

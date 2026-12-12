@@ -1,0 +1,1846 @@
+{
+  "stock": {
+    "command": [
+      "python",
+      "scripts/benchmarks/reference/compare.py",
+      "measure",
+      "gemma4-26b-a4b-data-processing-cpu16"
+    ],
+    "returncode": 0,
+    "elapsed_s": 81.013,
+    "sample_fields": [
+      "seconds",
+      "processes",
+      "sum_rss_B",
+      "sum_pss_B"
+    ],
+    "samples": [
+      [
+        0.001,
+        1,
+        1359872,
+        384000
+      ],
+      [
+        0.502,
+        1,
+        44310528,
+        32790528
+      ],
+      [
+        1.003,
+        1,
+        64622592,
+        52438016
+      ],
+      [
+        1.505,
+        1,
+        501821440,
+        379841536
+      ],
+      [
+        2.013,
+        1,
+        556904448,
+        432524288
+      ],
+      [
+        2.521,
+        1,
+        583270400,
+        459160576
+      ],
+      [
+        3.029,
+        1,
+        625221632,
+        498888704
+      ],
+      [
+        3.538,
+        2,
+        713932800,
+        558958592
+      ],
+      [
+        4.046,
+        2,
+        743698432,
+        585476096
+      ],
+      [
+        4.556,
+        2,
+        768851968,
+        607463424
+      ],
+      [
+        5.066,
+        2,
+        776294400,
+        614549504
+      ],
+      [
+        5.577,
+        2,
+        794202112,
+        630984704
+      ],
+      [
+        6.088,
+        2,
+        855764992,
+        669026304
+      ],
+      [
+        6.6,
+        2,
+        1258688512,
+        907487232
+      ],
+      [
+        7.115,
+        2,
+        1298866176,
+        947030016
+      ],
+      [
+        7.63,
+        2,
+        1346355200,
+        993818624
+      ],
+      [
+        8.146,
+        2,
+        1362161664,
+        1009554432
+      ],
+      [
+        8.662,
+        2,
+        1364430848,
+        1011876864
+      ],
+      [
+        9.176,
+        2,
+        1370767360,
+        1015406592
+      ],
+      [
+        9.693,
+        2,
+        1379151872,
+        1020880896
+      ],
+      [
+        10.21,
+        2,
+        1432952832,
+        1062024192
+      ],
+      [
+        10.728,
+        2,
+        1443127296,
+        1072202752
+      ],
+      [
+        11.244,
+        2,
+        1465901056,
+        1090604032
+      ],
+      [
+        11.762,
+        2,
+        1507721216,
+        1129145344
+      ],
+      [
+        12.279,
+        2,
+        1517756416,
+        1138699264
+      ],
+      [
+        12.797,
+        2,
+        1531461632,
+        1152107520
+      ],
+      [
+        13.318,
+        2,
+        1559846912,
+        1180525568
+      ],
+      [
+        13.838,
+        2,
+        1570160640,
+        1190831104
+      ],
+      [
+        14.358,
+        2,
+        1581588480,
+        1202181120
+      ],
+      [
+        14.873,
+        2,
+        1594376192,
+        1214379008
+      ],
+      [
+        15.394,
+        2,
+        1710776320,
+        1329479680
+      ],
+      [
+        15.917,
+        2,
+        1768603648,
+        1387307008
+      ],
+      [
+        16.44,
+        2,
+        1739923456,
+        1358626816
+      ],
+      [
+        16.962,
+        2,
+        1790533632,
+        1409236992
+      ],
+      [
+        17.483,
+        2,
+        1812197376,
+        1430900736
+      ],
+      [
+        18.008,
+        2,
+        1814728704,
+        1433432064
+      ],
+      [
+        18.537,
+        2,
+        1851355136,
+        1470058496
+      ],
+      [
+        19.061,
+        2,
+        2027589632,
+        1646292992
+      ],
+      [
+        19.587,
+        2,
+        2044567552,
+        1656098816
+      ],
+      [
+        20.116,
+        2,
+        1934360576,
+        1553063936
+      ],
+      [
+        20.641,
+        2,
+        1969889280,
+        1588592640
+      ],
+      [
+        21.165,
+        2,
+        1975828480,
+        1594531840
+      ],
+      [
+        21.688,
+        2,
+        2004606976,
+        1623302144
+      ],
+      [
+        22.212,
+        2,
+        2019418112,
+        1638121472
+      ],
+      [
+        22.737,
+        2,
+        2109026304,
+        1718079488
+      ],
+      [
+        23.26,
+        2,
+        2353692672,
+        1972396032
+      ],
+      [
+        23.783,
+        2,
+        2082811904,
+        1701515264
+      ],
+      [
+        24.306,
+        2,
+        2106486784,
+        1741680640
+      ],
+      [
+        24.832,
+        2,
+        2116657152,
+        1735360512
+      ],
+      [
+        25.358,
+        2,
+        2149609472,
+        1768312832
+      ],
+      [
+        25.882,
+        2,
+        2157088768,
+        1791475712
+      ],
+      [
+        26.411,
+        2,
+        2175987712,
+        1794691072
+      ],
+      [
+        26.937,
+        2,
+        2252021760,
+        1870712832
+      ],
+      [
+        27.463,
+        2,
+        2293981184,
+        1912471552
+      ],
+      [
+        27.989,
+        2,
+        2269851648,
+        1888342016
+      ],
+      [
+        28.517,
+        2,
+        2270109696,
+        1888600064
+      ],
+      [
+        29.047,
+        2,
+        2463158272,
+        2078957568
+      ],
+      [
+        29.574,
+        2,
+        3131154432,
+        2749435904
+      ],
+      [
+        30.108,
+        2,
+        3131666432,
+        2749947904
+      ],
+      [
+        30.641,
+        2,
+        3112280064,
+        2730561536
+      ],
+      [
+        31.175,
+        2,
+        625221632,
+        460135424
+      ],
+      [
+        31.684,
+        1,
+        639004672,
+        509252608
+      ],
+      [
+        32.193,
+        2,
+        679235584,
+        539408384
+      ],
+      [
+        32.702,
+        2,
+        748056576,
+        586536960
+      ],
+      [
+        33.213,
+        2,
+        766365696,
+        603496448
+      ],
+      [
+        33.723,
+        2,
+        792539136,
+        626948096
+      ],
+      [
+        34.234,
+        2,
+        803352576,
+        636920832
+      ],
+      [
+        34.745,
+        2,
+        823128064,
+        654308352
+      ],
+      [
+        35.257,
+        2,
+        1185632256,
+        860722176
+      ],
+      [
+        35.774,
+        2,
+        1299181568,
+        943188992
+      ],
+      [
+        36.29,
+        2,
+        1332867072,
+        976650240
+      ],
+      [
+        36.81,
+        2,
+        1374978048,
+        1018220544
+      ],
+      [
+        37.329,
+        2,
+        1384706048,
+        1027951616
+      ],
+      [
+        37.849,
+        2,
+        1392455680,
+        1030629376
+      ],
+      [
+        38.366,
+        2,
+        1412644864,
+        1033200640
+      ],
+      [
+        38.883,
+        2,
+        1420845056,
+        1038461952
+      ],
+      [
+        39.4,
+        2,
+        1473863680,
+        1078697984
+      ],
+      [
+        39.916,
+        2,
+        1485180928,
+        1090105344
+      ],
+      [
+        40.435,
+        2,
+        1504915456,
+        1106915328
+      ],
+      [
+        40.955,
+        2,
+        1543553024,
+        1138591744
+      ],
+      [
+        41.473,
+        2,
+        1559715840,
+        1156013056
+      ],
+      [
+        41.992,
+        2,
+        1573347328,
+        1169847296
+      ],
+      [
+        42.511,
+        2,
+        1595621376,
+        1191969792
+      ],
+      [
+        43.029,
+        4,
+        1659445248,
+        1252080640
+      ],
+      [
+        43.55,
+        2,
+        1632075776,
+        1227408384
+      ],
+      [
+        44.071,
+        2,
+        1643433984,
+        1238766592
+      ],
+      [
+        44.594,
+        2,
+        1657458688,
+        1252783104
+      ],
+      [
+        45.117,
+        2,
+        1811595264,
+        1513006080
+      ],
+      [
+        45.647,
+        2,
+        1935372288,
+        1669999616
+      ],
+      [
+        46.176,
+        2,
+        1961807872,
+        1554938880
+      ],
+      [
+        46.702,
+        2,
+        1968705536,
+        1574091776
+      ],
+      [
+        47.229,
+        2,
+        2496741376,
+        2088056832
+      ],
+      [
+        47.762,
+        2,
+        2944335872,
+        2492938240
+      ],
+      [
+        48.297,
+        2,
+        2760097792,
+        2351040512
+      ],
+      [
+        48.835,
+        2,
+        2630946816,
+        2215069696
+      ],
+      [
+        49.37,
+        2,
+        2533109760,
+        2123970560
+      ],
+      [
+        49.902,
+        2,
+        2533498880,
+        2124359680
+      ],
+      [
+        50.433,
+        2,
+        2541113344,
+        2131654656
+      ],
+      [
+        50.968,
+        2,
+        2564153344,
+        2154424320
+      ],
+      [
+        51.502,
+        2,
+        2635829248,
+        2225895424
+      ],
+      [
+        52.039,
+        2,
+        2667941888,
+        2257893376
+      ],
+      [
+        52.575,
+        2,
+        2698792960,
+        2288982016
+      ],
+      [
+        53.114,
+        2,
+        2769727488,
+        2359891968
+      ],
+      [
+        53.652,
+        2,
+        2577346560,
+        1270269952
+      ],
+      [
+        54.389,
+        19,
+        29284200448,
+        3485678592
+      ],
+      [
+        55.152,
+        19,
+        33895346176,
+        9990453248
+      ],
+      [
+        55.978,
+        19,
+        35816890368,
+        11966822400
+      ],
+      [
+        56.766,
+        19,
+        36069150720,
+        12221929472
+      ],
+      [
+        57.551,
+        19,
+        33331097600,
+        12696787968
+      ],
+      [
+        58.41,
+        19,
+        28986494976,
+        12819217408
+      ],
+      [
+        59.19,
+        19,
+        29063725056,
+        12978367488
+      ],
+      [
+        59.964,
+        19,
+        29238505472,
+        13170463744
+      ],
+      [
+        60.764,
+        19,
+        29272084480,
+        13206198272
+      ],
+      [
+        61.636,
+        19,
+        29356806144,
+        13294827520
+      ],
+      [
+        62.491,
+        19,
+        29426647040,
+        13371907072
+      ],
+      [
+        63.3,
+        19,
+        29459337216,
+        13405638656
+      ],
+      [
+        64.086,
+        19,
+        29519601664,
+        13470526464
+      ],
+      [
+        64.878,
+        19,
+        29553926144,
+        13508322304
+      ],
+      [
+        65.656,
+        19,
+        29611020288,
+        13570653184
+      ],
+      [
+        66.449,
+        19,
+        29649649664,
+        13612109824
+      ],
+      [
+        67.224,
+        19,
+        29692518400,
+        13649213440
+      ],
+      [
+        68.003,
+        19,
+        29127368704,
+        13130595328
+      ],
+      [
+        68.788,
+        19,
+        28101849088,
+        12168187904
+      ],
+      [
+        69.561,
+        19,
+        28102647808,
+        12174056448
+      ],
+      [
+        70.347,
+        5,
+        7124000768,
+        1249445888
+      ],
+      [
+        71.112,
+        19,
+        28844822528,
+        3105096704
+      ],
+      [
+        71.849,
+        19,
+        28956516352,
+        3231176704
+      ],
+      [
+        72.584,
+        19,
+        29181038592,
+        3460926464
+      ],
+      [
+        73.28,
+        19,
+        29207797760,
+        3497912320
+      ],
+      [
+        74.016,
+        19,
+        28964986880,
+        3265453056
+      ],
+      [
+        74.747,
+        18,
+        4092526592,
+        1010562048
+      ],
+      [
+        75.364,
+        18,
+        13462863872,
+        2201579520
+      ],
+      [
+        76.032,
+        2,
+        1958146048,
+        1548894208
+      ],
+      [
+        76.558,
+        2,
+        2125000704,
+        1715748864
+      ],
+      [
+        77.085,
+        2,
+        2025979904,
+        1518161920
+      ],
+      [
+        77.614,
+        2,
+        2081026048,
+        1668435968
+      ],
+      [
+        78.142,
+        2,
+        2125512704,
+        1716260864
+      ],
+      [
+        78.667,
+        2,
+        2157993984,
+        1748742144
+      ],
+      [
+        79.193,
+        2,
+        2152816640,
+        1743564800
+      ],
+      [
+        79.736,
+        2,
+        1983078400,
+        1573826560
+      ],
+      [
+        80.261,
+        2,
+        1963053056,
+        1552119808
+      ],
+      [
+        80.786,
+        1,
+        646074368,
+        515810304
+      ]
+    ],
+    "measurement": {
+      "row": "gemma4-26b-a4b-data-processing-cpu16",
+      "point": null,
+      "unit": "rows/s",
+      "rate": 3224.038430538092,
+      "seconds": 48.4,
+      "batch_digests_sha256": "909344254774501d91573536a06a43a582ce095db1e918a077a9af6fe4166b25",
+      "tokenizer_sha256": "bca34862f49c6a63155300a313b0d3f901ad1c16d619d19c2677ba963449085d",
+      "sample_sha256": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+      "workers": 16,
+      "cpus_pinned": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "digest_columns": [
+        "input_ids",
+        "seq_lengths"
+      ],
+      "world_size": null,
+      "gpu_name": null,
+      "data_sha256": {
+        "text_sha256": "387c4828c71b4461d730216b73216f3bd748445a3dada02bd49e5a1d554933c5",
+        "file_sha256": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf"
+      },
+      "kit": {
+        "scripts/benchmarks/reference/canonical.py": "334a061279052b0dcccd49f5812c45c4071773c7648d0c2396c847d108c415ec",
+        "scripts/benchmarks/reference/compare.py": "efa3e05b0ca11f247a03fbe4b2fd40e36817fe54b2347093ef78a568c124f1d2",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-dpo-lora-ep8.yaml": "ae516465079fa62e1abc12b6e299258bbd7ea8e400dc15e2680281ad45312931",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-embedding-ep8.yaml": "65c4df482479061d152ee007bbad09d704d8545996265bfae38c779d5587ccf8",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-offline-grpo-ep8.yaml": "0b66e6b04be315c62c2e760438e24e3cb990701c46c654c03edb15db8f59fa6c",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-reward-ep8.yaml": "504d633aa319e6b81ff118b4c812b4f6ba7eac43cf68874dc6601324d9d5e638",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-self-distill-ep8.yaml": "1b6aa6b0f652387f92d16cda4b9dd0e8b29b114e010860bbeaec4e19178fd7b4",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-sft-ep2.yaml": "50909f3b0f11be103530031aefac5a4c2866575f7840cfaae30b6beabddd0c19",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-sft-ep8.yaml": "d47bf172e42776cc062e0d826146681fdab93bb4a8fe46b9500f6e093d985b9c",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-smpo-ep8.yaml": "a3e90f68d8fdd89636cbfe4d5ace9a1ebed477a9be715ba134bef221534aa75f",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-classification-ep8.yaml": "7af5db0f4ba9267b02863f52ed3f9792d26c2c77fbe5a6942cbc2ddad7f6994f",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-dpo-lora-ep8.yaml": "cde1a50c2607ce8190a47f78fdc6542ffc3656e1aa2e50c649e24e898407c2bb",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-embedding-ep8.yaml": "2546c80411bd3fd6505ae65c541c60e9a91b6a547d618e85a78475b9dce77cdc",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-offline-grpo-ep8.yaml": "cd3fd823e08e1295f39ae8c08d839a4d944f32aff70bb2ca9e0230baf34b3d67",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-online-grpo-ep2.yaml": "7b970cedeb9eef4e5b120f45f44fa06d4126a58253d0799c4539e66423d8f84a",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-reward-ep8.yaml": "387d1858df945db288f7cef18b1bce251204410f3acb91f0ec2907681b591d16",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-self-distill-ep8.yaml": "02720f3ef37f9775b8c80c5961df86b7cf7c7c9b26db4535d1c7c970750a7eab",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-ep2.yaml": "dd886a624f53d1d624ab702cc159263adb9b7945e7db4d7908cbde24b24a992d",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-ep8-cp8.yaml": "696eb9fe9c9862768cfcd55ed73239231ca8ef8dbefc3334349a5d327cb17788",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-ep8.yaml": "9c468e836c85c9e867cb6260c1091ede97e1c802eb253bf3a98757703838ac6b",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-par-ep1.yaml": "647859653f73042b40e42d4285ad7615ffb94b56bfcda7357b84c4a0c4329d19",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-par-ep2.yaml": "bed7bd3f6adeba62f5d57746c547e9bf13f748436c125cdd06e0f4be74a2bc48",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-par-ep4-etp2.yaml": "f6d4de8f5b094697bbe9383d740b747f70b2636a6ef88d7fb7eabc529b161367",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-par-ep8-cp2.yaml": "485164c57395965fee203741affae56c4420d08c00ad2292aee9b18739fd81db",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-par-ep8-tp2.yaml": "1b2488579b93385821bbd138118109775ff0b4fe042a416ad4ba8f14634559c5",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-par-ep8.yaml": "1c02109cd2b15e6caa7cf4cddbca208d25bcc2b97cf97ab28018c42a6b2c3032",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-smpo-ep8.yaml": "15be6350129d76a27d8069e1ce543195ac8ad953b5df5848bd7372c51017e405",
+        "scripts/benchmarks/reference/configs/inkling2-mini-sft-lora-1gpu.yaml": "087453508891542a410d0777c7bba1aed1707d62b84d0120cc8e3c678023a5e6",
+        "scripts/benchmarks/reference/configs/inkling2-small-sft-lora-ep4.yaml": "23fa7db26222f8db931eb4c1d9c22304c2828f9bd58a472ceda1d912b82e7c8a",
+        "scripts/benchmarks/reference/configs/mistral-small-4-offline-grpo-ep8.yaml": "0099f25e1bdd9d55f1f788ffddebfe68ff56fc9a4daa624f6c2859278f0a37d6",
+        "scripts/benchmarks/reference/configs/mistral-small-4-sft-ep8.yaml": "f00e07704cdb542b519f2920a1ea0f474063b29ff92eda6b518e77406856410e",
+        "scripts/benchmarks/reference/configs/muse-glimmer-30b-offline-grpo-fsdp2.yaml": "783eb9b2c16a2c2526c5ac52b680ec378c42328834b6d33a8b51ccbab55ba46e",
+        "scripts/benchmarks/reference/configs/muse-glimmer-30b-sft-cp2.yaml": "4bc2d9edd5d5de8d5169ec4aa871ed809ba7e322e8ad1320f8f9f9b99653bd02",
+        "scripts/benchmarks/reference/configs/muse-glimmer-30b-sft-fsdp2.yaml": "4803a8016457c90fda92e07e15f4d2bc675834cfee0474faa618bb04f9657ed6",
+        "scripts/benchmarks/reference/configs/muse-glimmer-30b-sft-lora-1gpu.yaml": "b2b5558e2dba664a74075368da1f21d763c2afaaf749b5b8d0c9311ec7fb1f8b",
+        "scripts/benchmarks/reference/configs/muse-glimmer-30b-sft-tp2.yaml": "2f20d11bb33f2a4c2d6662468758f2205a85a46c7c58c113d9a4537f8238d960",
+        "scripts/benchmarks/reference/configs/muse-glimmer-30b-weight-sync-fsdp2.yaml": "f9e72975f43886af9714ae33b71b67a2a72c0fb7465403f8a0fdc9f650e5bd5f",
+        "scripts/benchmarks/reference/configs/muse-spark-open-offline-grpo-ep8.yaml": "96dcb049074c8a1c4de12d91b1f5820d0a8a64292f076c6b5b22c9ef440f2387",
+        "scripts/benchmarks/reference/configs/muse-spark-open-sft-lora-ep8.yaml": "e26daafded5a92ce5c8ee2d782057e231d3a54be2ca07e247d89d78215b736e7",
+        "scripts/benchmarks/reference/configs/nemotron-3.5-lightning-dpo-ep8.yaml": "2429185454b02a439a8e58ba55c6017f217c0896a799e944a68ba17e4ceaecdb",
+        "scripts/benchmarks/reference/configs/nemotron-3.5-lightning-offline-grpo-ep8.yaml": "e6a7f63764ce8a68c99da661d99681babb7e46a745767a774d60e87dbdf1a8d4",
+        "scripts/benchmarks/reference/configs/nemotron-3.5-lightning-sft-ep8.yaml": "2683b49bcb8b923a72bd1489ccf5713d1417d83c66a1065f2f53e6f4f6633bd0",
+        "scripts/benchmarks/reference/configs/nemotron-3.5-lightning-sft-lora-ep8.yaml": "43a925d4348e4cd64fedb0fa90530c469dd72f22171ec13395008a9bd11f7261",
+        "scripts/benchmarks/reference/configs/nemotron-3.5-lightning-smpo-ep8.yaml": "4751f71191404c0493f1d24ca82448091f2efed0b376e4aa21f9e0a39c20dab1",
+        "scripts/benchmarks/reference/configs/preparation-fineweb-edu.yaml": "5ec292d7736b23e1213c716bcad30267a3ee908d639c7bf9f32dd10f2f5a93ea",
+        "scripts/benchmarks/reference/configs/qwen3-4b-offline-grpo-1gpu.yaml": "3a15b9d5f0614b7600fb01f468a6f41c0806e65fef95142aa24b983c988fdd0f",
+        "scripts/benchmarks/reference/configs/qwen3-4b-sft-1gpu.yaml": "df85e2d19fbe4bfb1e9d4f42aad19ca94fffb05a69e6c1ec2af8c0b880aa6aac",
+        "scripts/benchmarks/reference/configs/qwen3-4b-sft-lora-1gpu.yaml": "4a12508d23c4207f99ae64e2fab528608a29db33dfae09e80ef49070c0809bb6",
+        "scripts/benchmarks/reference/configs/qwen3-8b-sft-cp2.yaml": "4b7328db90f769e26e6956d6de3401767c9bac8fe0562c47bf6874342b0beb63",
+        "scripts/benchmarks/reference/configs/qwen3-8b-sft-fsdp2.yaml": "9a06e402ed49f37b62141f681c0e7caf19868bc8094818b4fe0d327d47d25ca6",
+        "scripts/benchmarks/reference/configs/qwen3-8b-sft-tp2.yaml": "75a1f0c463a7df0c3361802c05679fccc46007933cb2d3ed1e4b8007f0f7cff9",
+        "scripts/benchmarks/reference/configs/qwen3.5-35b-a3b-sft-ep8.yaml": "f953ec11bab510aed4ce3b91fc187b862799dc33b7909445dfb7dc12b19f7dfe",
+        "scripts/benchmarks/reference/configs/qwen3.5-9b-kto-fsdp2.yaml": "a4ef6a76e30318b69c83b9c86634add7f658c07307d4c0c0b3062472a099fa1e",
+        "scripts/benchmarks/reference/data.py": "6612ccef1a3e1f726aaf0b6d9534cae97c51023ac8757ce21a0f581508c74ef8",
+        "scripts/benchmarks/reference/host.py": "5f574446dd8618078d6085160a1425649212ef2df420024234b5b930e5bd33a5",
+        "scripts/benchmarks/reference/judging.py": "37f3181cfbd2abbc6168be30afe6be374cdb2a24ab9167dcf576d33b9b0ddabc",
+        "scripts/benchmarks/reference/labelled_data.py": "5f805ca7d197b885c8a89590a7e0ab9441c137e8d6f9771527d6178c18db50bc",
+        "scripts/benchmarks/reference/launching.py": "c785ce19cb84d6ff03142c3f34a06107cf204883d5682f9ad1bf3f40f166bd77",
+        "scripts/benchmarks/reference/preference_data.py": "c7ba841ee4e64ef36878e51173814565fc6e4b5efada06509e70ab75fbfa29e8",
+        "scripts/benchmarks/reference/preparation.py": "f03686383a126ed11047d0a58cc8a1d90835c44418d3e6009f99c3d7df9ea07d",
+        "scripts/benchmarks/reference/provenance.py": "6c7d9bda014662c94b3d5c37665bea29c9c1894a8a226fe3866773cb6a84aed6",
+        "scripts/benchmarks/reference/recording.py": "da224509c6dd0096b8dc833ed6f301726652babf03cb8a7d6709c4d34ee959db",
+        "scripts/benchmarks/reference/rl_metrics.py": "42f6de184b6e1bc6ca88806fdbfbe95035e30c7a191ad3b22b329425c3470f65",
+        "scripts/benchmarks/reference/rollouts.py": "94ac934bc24f882aed3ab40bf56e43b8715d9045ec13da1824cb1867c8875a47",
+        "scripts/benchmarks/reference/rows.py": "d04fbde7f6a55e7356676b4d004265532c6cf7c916ae74d4a588922e6e7f9d5a",
+        "scripts/benchmarks/reference/rows.yaml": "dc9b1b2ffb49ab14c8ce13560b874b531c0f62e52acbe5ca483ca8750760e211",
+        "tests/common/equivalence/revisions.py": "34a84b78f94219ccbb5ab2322cba199fb55440cf31d5eed713fb4a019c9def56",
+        "tests/common/ports.py": "d16162ddf249b2407162d50b7ef5f47e7e6e5f07b422445e16ef374e32973507",
+        "tests/common/repo.py": "444633217890b095c15027d00621efbdbe227df17014c983c444a9f12e13f608",
+        "scripts/__init__.py": null,
+        "scripts/benchmarks/__init__.py": null,
+        "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/common/__init__.py": "ccc187b4d731f3e83a2a68657efa90df4c737a9022473171892bed340b53cc17",
+        "tests/common/equivalence/__init__.py": "a8abd0f0c4cee2b1019dbc9d2e1fd59e70776412d577852043d578b8551f125d"
+      }
+    }
+  },
+  "candidate": {
+    "command": [
+      "python",
+      "scripts/benchmarks/reference/compare.py",
+      "measure",
+      "gemma4-26b-a4b-data-processing-cpu16"
+    ],
+    "returncode": 0,
+    "elapsed_s": 64.857,
+    "sample_fields": [
+      "seconds",
+      "processes",
+      "sum_rss_B",
+      "sum_pss_B"
+    ],
+    "samples": [
+      [
+        0.001,
+        1,
+        2785280,
+        657408
+      ],
+      [
+        0.502,
+        1,
+        47841280,
+        36493312
+      ],
+      [
+        1.003,
+        1,
+        149262336,
+        119589888
+      ],
+      [
+        1.505,
+        1,
+        529203200,
+        405361664
+      ],
+      [
+        2.011,
+        1,
+        568459264,
+        444402688
+      ],
+      [
+        2.518,
+        1,
+        601047040,
+        477010944
+      ],
+      [
+        3.025,
+        2,
+        669224960,
+        528636928
+      ],
+      [
+        3.536,
+        2,
+        729120768,
+        571634688
+      ],
+      [
+        4.055,
+        2,
+        746717184,
+        587792384
+      ],
+      [
+        4.573,
+        2,
+        771248128,
+        609652736
+      ],
+      [
+        5.085,
+        2,
+        785915904,
+        622844928
+      ],
+      [
+        5.598,
+        2,
+        803180544,
+        637885440
+      ],
+      [
+        6.111,
+        2,
+        1244307456,
+        893707264
+      ],
+      [
+        6.639,
+        2,
+        1290391552,
+        938515456
+      ],
+      [
+        7.168,
+        2,
+        1336299520,
+        983809024
+      ],
+      [
+        7.699,
+        2,
+        1359781888,
+        1006528512
+      ],
+      [
+        8.23,
+        2,
+        1363480576,
+        1010792448
+      ],
+      [
+        8.75,
+        2,
+        1369911296,
+        1014469632
+      ],
+      [
+        9.269,
+        2,
+        1377759232,
+        1019368448
+      ],
+      [
+        9.8,
+        2,
+        1432035328,
+        1060338688
+      ],
+      [
+        10.321,
+        2,
+        1442369536,
+        1071328256
+      ],
+      [
+        10.854,
+        2,
+        1471066112,
+        1097060352
+      ],
+      [
+        11.434,
+        2,
+        1507098624,
+        1128278016
+      ],
+      [
+        11.969,
+        2,
+        1517469696,
+        1138166784
+      ],
+      [
+        12.499,
+        2,
+        1535139840,
+        1155609600
+      ],
+      [
+        13.021,
+        2,
+        1559220224,
+        1179689984
+      ],
+      [
+        13.543,
+        2,
+        1569165312,
+        1189630976
+      ],
+      [
+        14.062,
+        2,
+        1580347392,
+        1200817152
+      ],
+      [
+        14.577,
+        2,
+        1592774656,
+        1212966912
+      ],
+      [
+        15.094,
+        2,
+        1662550016,
+        1281100800
+      ],
+      [
+        15.613,
+        2,
+        1734819840,
+        1350470656
+      ],
+      [
+        16.134,
+        2,
+        1802510336,
+        1421089792
+      ],
+      [
+        16.656,
+        2,
+        1806811136,
+        1425390592
+      ],
+      [
+        17.177,
+        2,
+        1848049664,
+        1466629120
+      ],
+      [
+        17.7,
+        2,
+        1877311488,
+        1495890944
+      ],
+      [
+        18.222,
+        2,
+        1882943488,
+        1501522944
+      ],
+      [
+        18.744,
+        2,
+        1863487488,
+        1482066944
+      ],
+      [
+        19.266,
+        2,
+        1837944832,
+        1456524288
+      ],
+      [
+        19.789,
+        2,
+        1897639936,
+        1516219392
+      ],
+      [
+        20.314,
+        2,
+        1890840576,
+        1509420032
+      ],
+      [
+        20.835,
+        2,
+        1907183616,
+        1525763072
+      ],
+      [
+        21.354,
+        2,
+        1954344960,
+        1572924416
+      ],
+      [
+        21.877,
+        2,
+        1955852288,
+        1574431744
+      ],
+      [
+        22.399,
+        2,
+        1983586304,
+        1602165760
+      ],
+      [
+        22.922,
+        2,
+        2008719360,
+        1627298816
+      ],
+      [
+        23.443,
+        2,
+        2013143040,
+        1631722496
+      ],
+      [
+        23.966,
+        2,
+        2355617792,
+        1974197248
+      ],
+      [
+        24.495,
+        2,
+        2352087040,
+        1970666496
+      ],
+      [
+        25.022,
+        2,
+        2069114880,
+        1696082944
+      ],
+      [
+        25.548,
+        2,
+        2110947328,
+        1729526784
+      ],
+      [
+        26.073,
+        2,
+        2112372736,
+        1730935808
+      ],
+      [
+        26.601,
+        2,
+        2126004224,
+        1744567296
+      ],
+      [
+        27.126,
+        2,
+        2153545728,
+        1772108800
+      ],
+      [
+        27.667,
+        2,
+        2161491968,
+        1780055040
+      ],
+      [
+        28.194,
+        2,
+        2186530816,
+        1805093888
+      ],
+      [
+        28.722,
+        2,
+        2247426048,
+        1865774080
+      ],
+      [
+        29.249,
+        2,
+        2261147648,
+        1879495680
+      ],
+      [
+        29.775,
+        2,
+        2261147648,
+        1879495680
+      ],
+      [
+        30.303,
+        2,
+        2275069952,
+        1879495680
+      ],
+      [
+        30.83,
+        2,
+        2602438656,
+        2218079232
+      ],
+      [
+        31.361,
+        2,
+        3112288256,
+        2730423296
+      ],
+      [
+        31.895,
+        2,
+        3112644608,
+        2730420224
+      ],
+      [
+        32.432,
+        2,
+        3101634560,
+        2719750144
+      ],
+      [
+        32.967,
+        1,
+        624005120,
+        497868800
+      ],
+      [
+        33.518,
+        2,
+        669323264,
+        528720896
+      ],
+      [
+        34.027,
+        2,
+        740663296,
+        582908928
+      ],
+      [
+        34.536,
+        2,
+        750424064,
+        591418368
+      ],
+      [
+        35.046,
+        2,
+        771436544,
+        609938432
+      ],
+      [
+        35.556,
+        2,
+        785694720,
+        622608384
+      ],
+      [
+        36.065,
+        2,
+        802885632,
+        637601792
+      ],
+      [
+        36.576,
+        2,
+        1242894336,
+        891641856
+      ],
+      [
+        37.092,
+        2,
+        1289310208,
+        937416704
+      ],
+      [
+        37.606,
+        2,
+        1333927936,
+        981440512
+      ],
+      [
+        38.126,
+        2,
+        1358491648,
+        1005777920
+      ],
+      [
+        38.646,
+        2,
+        1363116032,
+        1010406400
+      ],
+      [
+        39.164,
+        2,
+        1390919680,
+        1015491584
+      ],
+      [
+        39.681,
+        2,
+        1392582656,
+        1016941568
+      ],
+      [
+        40.195,
+        2,
+        1444425728,
+        1053295616
+      ],
+      [
+        40.712,
+        2,
+        1462915072,
+        1071886336
+      ],
+      [
+        41.237,
+        2,
+        1473794048,
+        1081364480
+      ],
+      [
+        41.759,
+        2,
+        1519587328,
+        1118998528
+      ],
+      [
+        42.276,
+        2,
+        1537667072,
+        1138840576
+      ],
+      [
+        42.802,
+        2,
+        1551880192,
+        1152263168
+      ],
+      [
+        43.32,
+        2,
+        1572519936,
+        1172927488
+      ],
+      [
+        43.838,
+        4,
+        1633873920,
+        1230423040
+      ],
+      [
+        44.356,
+        2,
+        1607176192,
+        1206429696
+      ],
+      [
+        44.873,
+        2,
+        1620717568,
+        1219979264
+      ],
+      [
+        45.392,
+        2,
+        1633079296,
+        1232328704
+      ],
+      [
+        45.91,
+        3,
+        1639710720,
+        1261342720
+      ],
+      [
+        46.429,
+        2,
+        1822248960,
+        1402992640
+      ],
+      [
+        46.946,
+        2,
+        1940307968,
+        1537484800
+      ],
+      [
+        47.467,
+        2,
+        1940348928,
+        1537525760
+      ],
+      [
+        47.99,
+        2,
+        1947095040,
+        1544194048
+      ],
+      [
+        48.512,
+        2,
+        2479489024,
+        2075038720
+      ],
+      [
+        49.038,
+        2,
+        2884653056,
+        2450330624
+      ],
+      [
+        49.565,
+        2,
+        2832809984,
+        2490901504
+      ],
+      [
+        50.093,
+        2,
+        2527850496,
+        2109340672
+      ],
+      [
+        50.619,
+        2,
+        2589675520,
+        2184678400
+      ],
+      [
+        51.146,
+        18,
+        20783517696,
+        2385873920
+      ],
+      [
+        51.825,
+        19,
+        20990046208,
+        4044124160
+      ],
+      [
+        52.519,
+        19,
+        21221822464,
+        4416151552
+      ],
+      [
+        53.211,
+        19,
+        21417496576,
+        4693624832
+      ],
+      [
+        53.902,
+        19,
+        21480345600,
+        4962108416
+      ],
+      [
+        54.593,
+        19,
+        21561548800,
+        7480605696
+      ],
+      [
+        55.318,
+        19,
+        21612703744,
+        7931095040
+      ],
+      [
+        56.071,
+        19,
+        21474504704,
+        7862283264
+      ],
+      [
+        56.775,
+        19,
+        21119881216,
+        7583915008
+      ],
+      [
+        57.464,
+        18,
+        2505535488,
+        1824362496
+      ],
+      [
+        57.997,
+        18,
+        2506539008,
+        713480192
+      ],
+      [
+        58.529,
+        19,
+        21292306432,
+        3211590656
+      ],
+      [
+        59.236,
+        2,
+        1870921728,
+        1473468416
+      ],
+      [
+        59.758,
+        2,
+        2038001664,
+        1632876544
+      ],
+      [
+        60.282,
+        2,
+        2201673728,
+        1796548608
+      ],
+      [
+        60.808,
+        2,
+        1994186752,
+        1589061632
+      ],
+      [
+        61.33,
+        2,
+        2135195648,
+        1727240192
+      ],
+      [
+        61.857,
+        2,
+        2108497920,
+        1703372800
+      ],
+      [
+        62.383,
+        2,
+        2140999680,
+        1735874560
+      ],
+      [
+        62.91,
+        2,
+        2143170560,
+        1739094016
+      ],
+      [
+        63.438,
+        2,
+        1890521088,
+        1486428160
+      ],
+      [
+        63.96,
+        2,
+        1888428032,
+        1483302912
+      ],
+      [
+        64.485,
+        2,
+        624218112,
+        498000896
+      ]
+    ],
+    "measurement": {
+      "row": "gemma4-26b-a4b-data-processing-cpu16",
+      "point": null,
+      "unit": "rows/s",
+      "rate": 7482.789583956899,
+      "seconds": 31.3,
+      "batch_digests_sha256": "909344254774501d91573536a06a43a582ce095db1e918a077a9af6fe4166b25",
+      "tokenizer_sha256": "bca34862f49c6a63155300a313b0d3f901ad1c16d619d19c2677ba963449085d",
+      "sample_sha256": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+      "workers": 16,
+      "cpus_pinned": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "digest_columns": [
+        "input_ids",
+        "seq_lengths"
+      ],
+      "world_size": null,
+      "gpu_name": null,
+      "data_sha256": {
+        "text_sha256": "387c4828c71b4461d730216b73216f3bd748445a3dada02bd49e5a1d554933c5",
+        "file_sha256": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf"
+      },
+      "kit": {
+        "scripts/benchmarks/reference/canonical.py": "334a061279052b0dcccd49f5812c45c4071773c7648d0c2396c847d108c415ec",
+        "scripts/benchmarks/reference/compare.py": "efa3e05b0ca11f247a03fbe4b2fd40e36817fe54b2347093ef78a568c124f1d2",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-dpo-lora-ep8.yaml": "ae516465079fa62e1abc12b6e299258bbd7ea8e400dc15e2680281ad45312931",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-embedding-ep8.yaml": "65c4df482479061d152ee007bbad09d704d8545996265bfae38c779d5587ccf8",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-offline-grpo-ep8.yaml": "0b66e6b04be315c62c2e760438e24e3cb990701c46c654c03edb15db8f59fa6c",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-reward-ep8.yaml": "504d633aa319e6b81ff118b4c812b4f6ba7eac43cf68874dc6601324d9d5e638",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-self-distill-ep8.yaml": "1b6aa6b0f652387f92d16cda4b9dd0e8b29b114e010860bbeaec4e19178fd7b4",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-sft-ep2.yaml": "50909f3b0f11be103530031aefac5a4c2866575f7840cfaae30b6beabddd0c19",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-sft-ep8.yaml": "d47bf172e42776cc062e0d826146681fdab93bb4a8fe46b9500f6e093d985b9c",
+        "scripts/benchmarks/reference/configs/gemma4-26b-a4b-smpo-ep8.yaml": "a3e90f68d8fdd89636cbfe4d5ace9a1ebed477a9be715ba134bef221534aa75f",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-classification-ep8.yaml": "7af5db0f4ba9267b02863f52ed3f9792d26c2c77fbe5a6942cbc2ddad7f6994f",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-dpo-lora-ep8.yaml": "cde1a50c2607ce8190a47f78fdc6542ffc3656e1aa2e50c649e24e898407c2bb",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-embedding-ep8.yaml": "2546c80411bd3fd6505ae65c541c60e9a91b6a547d618e85a78475b9dce77cdc",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-offline-grpo-ep8.yaml": "cd3fd823e08e1295f39ae8c08d839a4d944f32aff70bb2ca9e0230baf34b3d67",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-online-grpo-ep2.yaml": "7b970cedeb9eef4e5b120f45f44fa06d4126a58253d0799c4539e66423d8f84a",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-reward-ep8.yaml": "387d1858df945db288f7cef18b1bce251204410f3acb91f0ec2907681b591d16",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-self-distill-ep8.yaml": "02720f3ef37f9775b8c80c5961df86b7cf7c7c9b26db4535d1c7c970750a7eab",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-ep2.yaml": "dd886a624f53d1d624ab702cc159263adb9b7945e7db4d7908cbde24b24a992d",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-ep8-cp8.yaml": "696eb9fe9c9862768cfcd55ed73239231ca8ef8dbefc3334349a5d327cb17788",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-ep8.yaml": "9c468e836c85c9e867cb6260c1091ede97e1c802eb253bf3a98757703838ac6b",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-par-ep1.yaml": "647859653f73042b40e42d4285ad7615ffb94b56bfcda7357b84c4a0c4329d19",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-par-ep2.yaml": "bed7bd3f6adeba62f5d57746c547e9bf13f748436c125cdd06e0f4be74a2bc48",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-par-ep4-etp2.yaml": "f6d4de8f5b094697bbe9383d740b747f70b2636a6ef88d7fb7eabc529b161367",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-par-ep8-cp2.yaml": "485164c57395965fee203741affae56c4420d08c00ad2292aee9b18739fd81db",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-par-ep8-tp2.yaml": "1b2488579b93385821bbd138118109775ff0b4fe042a416ad4ba8f14634559c5",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-sft-par-ep8.yaml": "1c02109cd2b15e6caa7cf4cddbca208d25bcc2b97cf97ab28018c42a6b2c3032",
+        "scripts/benchmarks/reference/configs/gpt-oss-20b-smpo-ep8.yaml": "15be6350129d76a27d8069e1ce543195ac8ad953b5df5848bd7372c51017e405",
+        "scripts/benchmarks/reference/configs/inkling2-mini-sft-lora-1gpu.yaml": "087453508891542a410d0777c7bba1aed1707d62b84d0120cc8e3c678023a5e6",
+        "scripts/benchmarks/reference/configs/inkling2-small-sft-lora-ep4.yaml": "23fa7db26222f8db931eb4c1d9c22304c2828f9bd58a472ceda1d912b82e7c8a",
+        "scripts/benchmarks/reference/configs/mistral-small-4-offline-grpo-ep8.yaml": "0099f25e1bdd9d55f1f788ffddebfe68ff56fc9a4daa624f6c2859278f0a37d6",
+        "scripts/benchmarks/reference/configs/mistral-small-4-sft-ep8.yaml": "f00e07704cdb542b519f2920a1ea0f474063b29ff92eda6b518e77406856410e",
+        "scripts/benchmarks/reference/configs/muse-glimmer-30b-offline-grpo-fsdp2.yaml": "783eb9b2c16a2c2526c5ac52b680ec378c42328834b6d33a8b51ccbab55ba46e",
+        "scripts/benchmarks/reference/configs/muse-glimmer-30b-sft-cp2.yaml": "4bc2d9edd5d5de8d5169ec4aa871ed809ba7e322e8ad1320f8f9f9b99653bd02",
+        "scripts/benchmarks/reference/configs/muse-glimmer-30b-sft-fsdp2.yaml": "4803a8016457c90fda92e07e15f4d2bc675834cfee0474faa618bb04f9657ed6",
+        "scripts/benchmarks/reference/configs/muse-glimmer-30b-sft-lora-1gpu.yaml": "b2b5558e2dba664a74075368da1f21d763c2afaaf749b5b8d0c9311ec7fb1f8b",
+        "scripts/benchmarks/reference/configs/muse-glimmer-30b-sft-tp2.yaml": "2f20d11bb33f2a4c2d6662468758f2205a85a46c7c58c113d9a4537f8238d960",
+        "scripts/benchmarks/reference/configs/muse-glimmer-30b-weight-sync-fsdp2.yaml": "f9e72975f43886af9714ae33b71b67a2a72c0fb7465403f8a0fdc9f650e5bd5f",
+        "scripts/benchmarks/reference/configs/muse-spark-open-offline-grpo-ep8.yaml": "96dcb049074c8a1c4de12d91b1f5820d0a8a64292f076c6b5b22c9ef440f2387",
+        "scripts/benchmarks/reference/configs/muse-spark-open-sft-lora-ep8.yaml": "e26daafded5a92ce5c8ee2d782057e231d3a54be2ca07e247d89d78215b736e7",
+        "scripts/benchmarks/reference/configs/nemotron-3.5-lightning-dpo-ep8.yaml": "2429185454b02a439a8e58ba55c6017f217c0896a799e944a68ba17e4ceaecdb",
+        "scripts/benchmarks/reference/configs/nemotron-3.5-lightning-offline-grpo-ep8.yaml": "e6a7f63764ce8a68c99da661d99681babb7e46a745767a774d60e87dbdf1a8d4",
+        "scripts/benchmarks/reference/configs/nemotron-3.5-lightning-sft-ep8.yaml": "2683b49bcb8b923a72bd1489ccf5713d1417d83c66a1065f2f53e6f4f6633bd0",
+        "scripts/benchmarks/reference/configs/nemotron-3.5-lightning-sft-lora-ep8.yaml": "43a925d4348e4cd64fedb0fa90530c469dd72f22171ec13395008a9bd11f7261",
+        "scripts/benchmarks/reference/configs/nemotron-3.5-lightning-smpo-ep8.yaml": "4751f71191404c0493f1d24ca82448091f2efed0b376e4aa21f9e0a39c20dab1",
+        "scripts/benchmarks/reference/configs/preparation-fineweb-edu.yaml": "5ec292d7736b23e1213c716bcad30267a3ee908d639c7bf9f32dd10f2f5a93ea",
+        "scripts/benchmarks/reference/configs/qwen3-4b-offline-grpo-1gpu.yaml": "3a15b9d5f0614b7600fb01f468a6f41c0806e65fef95142aa24b983c988fdd0f",
+        "scripts/benchmarks/reference/configs/qwen3-4b-sft-1gpu.yaml": "df85e2d19fbe4bfb1e9d4f42aad19ca94fffb05a69e6c1ec2af8c0b880aa6aac",
+        "scripts/benchmarks/reference/configs/qwen3-4b-sft-lora-1gpu.yaml": "4a12508d23c4207f99ae64e2fab528608a29db33dfae09e80ef49070c0809bb6",
+        "scripts/benchmarks/reference/configs/qwen3-8b-sft-cp2.yaml": "4b7328db90f769e26e6956d6de3401767c9bac8fe0562c47bf6874342b0beb63",
+        "scripts/benchmarks/reference/configs/qwen3-8b-sft-fsdp2.yaml": "9a06e402ed49f37b62141f681c0e7caf19868bc8094818b4fe0d327d47d25ca6",
+        "scripts/benchmarks/reference/configs/qwen3-8b-sft-tp2.yaml": "75a1f0c463a7df0c3361802c05679fccc46007933cb2d3ed1e4b8007f0f7cff9",
+        "scripts/benchmarks/reference/configs/qwen3.5-35b-a3b-sft-ep8.yaml": "f953ec11bab510aed4ce3b91fc187b862799dc33b7909445dfb7dc12b19f7dfe",
+        "scripts/benchmarks/reference/configs/qwen3.5-9b-kto-fsdp2.yaml": "a4ef6a76e30318b69c83b9c86634add7f658c07307d4c0c0b3062472a099fa1e",
+        "scripts/benchmarks/reference/data.py": "6612ccef1a3e1f726aaf0b6d9534cae97c51023ac8757ce21a0f581508c74ef8",
+        "scripts/benchmarks/reference/host.py": "5f574446dd8618078d6085160a1425649212ef2df420024234b5b930e5bd33a5",
+        "scripts/benchmarks/reference/judging.py": "37f3181cfbd2abbc6168be30afe6be374cdb2a24ab9167dcf576d33b9b0ddabc",
+        "scripts/benchmarks/reference/labelled_data.py": "5f805ca7d197b885c8a89590a7e0ab9441c137e8d6f9771527d6178c18db50bc",
+        "scripts/benchmarks/reference/launching.py": "c785ce19cb84d6ff03142c3f34a06107cf204883d5682f9ad1bf3f40f166bd77",
+        "scripts/benchmarks/reference/preference_data.py": "c7ba841ee4e64ef36878e51173814565fc6e4b5efada06509e70ab75fbfa29e8",
+        "scripts/benchmarks/reference/preparation.py": "f03686383a126ed11047d0a58cc8a1d90835c44418d3e6009f99c3d7df9ea07d",
+        "scripts/benchmarks/reference/provenance.py": "6c7d9bda014662c94b3d5c37665bea29c9c1894a8a226fe3866773cb6a84aed6",
+        "scripts/benchmarks/reference/recording.py": "da224509c6dd0096b8dc833ed6f301726652babf03cb8a7d6709c4d34ee959db",
+        "scripts/benchmarks/reference/rl_metrics.py": "42f6de184b6e1bc6ca88806fdbfbe95035e30c7a191ad3b22b329425c3470f65",
+        "scripts/benchmarks/reference/rollouts.py": "94ac934bc24f882aed3ab40bf56e43b8715d9045ec13da1824cb1867c8875a47",
+        "scripts/benchmarks/reference/rows.py": "d04fbde7f6a55e7356676b4d004265532c6cf7c916ae74d4a588922e6e7f9d5a",
+        "scripts/benchmarks/reference/rows.yaml": "dc9b1b2ffb49ab14c8ce13560b874b531c0f62e52acbe5ca483ca8750760e211",
+        "tests/common/equivalence/revisions.py": "34a84b78f94219ccbb5ab2322cba199fb55440cf31d5eed713fb4a019c9def56",
+        "tests/common/ports.py": "d16162ddf249b2407162d50b7ef5f47e7e6e5f07b422445e16ef374e32973507",
+        "tests/common/repo.py": "444633217890b095c15027d00621efbdbe227df17014c983c444a9f12e13f608",
+        "scripts/__init__.py": null,
+        "scripts/benchmarks/__init__.py": null,
+        "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/common/__init__.py": "ccc187b4d731f3e83a2a68657efa90df4c737a9022473171892bed340b53cc17",
+        "tests/common/equivalence/__init__.py": "a8abd0f0c4cee2b1019dbc9d2e1fd59e70776412d577852043d578b8551f125d"
+      }
+    }
+  }
+}

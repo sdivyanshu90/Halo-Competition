@@ -1,0 +1,118 @@
+{
+  "model": {
+    "id": "mistralai/Mistral-Small-4-119B-2603",
+    "revision": "a11f36bebf709121056b1dbcc943d1c6afbe494d"
+  },
+  "tokenizer_json_sha256": "2ba5b3330fd84d5376fcca797cfb3b42eee6241ce23e3271e6fb2a115a8751bd",
+  "implementation_sha256": "efad3ea69e20799b9daeaf9d51c59cbfaf5baabed4b6113bd291792673e3ae6a",
+  "study_sha256": "8f97004eba4c10f190eeab973d8876fa8aaaa646d97e886a5e9125d418181304",
+  "python": "3.14.4",
+  "machine": "x86_64",
+  "affinity_count": 1,
+  "versions": {
+    "tokenizers": "0.23.3",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1"
+  },
+  "workloads": {
+    "prose": {
+      "documents": 4096,
+      "characters": 19473135,
+      "ids": 4283637,
+      "input_sha256": "5dcdba1e91af211e34fb70b331b2bd57d396c7136b12501b6b3fd374976ddbec",
+      "offsets_and_ids_sha256": "4561d93d8863fb582aeacfc77cd46f48272ac3dde0146ba9569eebc5ef7aa2a6",
+      "rows_in_dictionary_batches": 4096,
+      "order": [
+        "whole",
+        "auto",
+        "auto",
+        "whole",
+        "whole",
+        "auto",
+        "auto",
+        "whole"
+      ],
+      "elapsed_s": {
+        "whole": [
+          6.166267616,
+          6.542217792,
+          6.830902753,
+          7.384088254
+        ],
+        "auto": [
+          2.441285975,
+          2.311719764,
+          2.442781486,
+          2.497232989
+        ]
+      },
+      "ratio": 2.7381113491544378
+    },
+    "repeated": {
+      "documents": 1024,
+      "characters": 416768,
+      "ids": 370688,
+      "input_sha256": "c7eb2a2fb49697216aec9ef9d32eca834f28ad2b9380a25ed6e8dd784a9478ec",
+      "offsets_and_ids_sha256": "51bd67d53d0dfdb34539031f261c67558a28a6ced8b9496dbb7edd85837f14e0",
+      "rows_in_dictionary_batches": 1024,
+      "order": [
+        "whole",
+        "auto",
+        "auto",
+        "whole",
+        "whole",
+        "auto",
+        "auto",
+        "whole"
+      ],
+      "elapsed_s": {
+        "whole": [
+          0.329518026,
+          0.300215458,
+          0.254024989,
+          0.275168572
+        ],
+        "auto": [
+          0.020483792,
+          0.024021764,
+          0.020622611,
+          0.018862953
+        ]
+      },
+      "ratio": 13.997430765226525
+    },
+    "distinct": {
+      "documents": 1024,
+      "characters": 416768,
+      "ids": 367996,
+      "input_sha256": "fd80d4be33668302d9fe674dc1ca16b806f4d059941b11b9fcd21476e59fcd04",
+      "offsets_and_ids_sha256": "f24ae2f31559d3b7ad9c835b55b91a0bc23ca65be5ec3915c11d04d16806cf3e",
+      "rows_in_dictionary_batches": 0,
+      "order": [
+        "whole",
+        "auto",
+        "auto",
+        "whole",
+        "whole",
+        "auto",
+        "auto",
+        "whole"
+      ],
+      "elapsed_s": {
+        "whole": [
+          0.349350371,
+          0.262847913,
+          0.278459292,
+          0.288009493
+        ],
+        "auto": [
+          0.273501462,
+          0.255442785,
+          0.28209263,
+          0.292607553
+        ]
+      },
+      "ratio": 1.0195730897008892
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "criteria": {
+    "primary": "release",
+    "strategy": "clarification_first",
+    "selection_data": [
+      "audit",
+      "practice_matched",
+      "varied_dev",
+      "practice_dev"
+    ],
+    "selection_rule": "Use enriched only for a gain over 231/288 on the audit comparison with no more than four unwanted repairs, 48/48 missing rules, and at least 58/64 general checks. Otherwise keep varied. Report zero, three, and selected clarification-first results on the release comparison.",
+    "new_data": [
+      "release",
+      "witness"
+    ],
+    "max_tokens": 1024,
+    "temperature": "greedy",
+    "datasets": {
+      "audit": {
+        "n": 288,
+        "cases_sha256": "41af033fceffaf686af2aa3b358242870036d40894ee4e7f9bc3c7d69f172183",
+        "counts": {
+          "no_change": 48,
+          "repair": 192,
+          "needs_clarification": 48
+        }
+      },
+      "release": {
+        "n": 288,
+        "cases_sha256": "48bb49e4503b1c32ade940947f60363bcd0ce3305cd02470620645c868e6fc48",
+        "counts": {
+          "no_change": 48,
+          "repair": 192,
+          "needs_clarification": 48
+        }
+      },
+      "witness": {
+        "n": 72,
+        "cases_sha256": "a6346573e868a8ce5de80c080fe091c3bc1256b1707e16a126b46e1ac2b7cbe8",
+        "counts": {
+          "no_change": 12,
+          "repair": 48,
+          "needs_clarification": 12
+        }
+      }
+    },
+    "fixed_scripts": {
+      "datasuture/__init__.py": "8077889cad5b580a83052b52e676315d2a84d69de358cd9e4e55986b94a01677",
+      "datasuture/migrations.py": "988dbd24e851e54549c27e463b9020bd258462cf9906a278512fd00a5b899ec9",
+      "datasuture/migration_check.py": "0c9ef2a4f6806824f43e6691cce76b2b250e6899f6342b2f0ca3fc28ad4203bf",
+      "datasuture/migration_run.py": "a3a13c8b32bb702e428bf0ff03689fb2c998eb788e6b75dcab318a8c7dd7cf9f",
+      "datasuture/retention.py": "76fd6d048dce8ad60a51a3d4afe8dcc72da166b8d348ccdb062fa4ee97f9c041",
+      "datasuture/configs/ministral-sft.yaml": "53e12d4c3eb3c99eb5dc5022852644c0375072c57c2b135e8b47a0ad6117479b"
+    },
+    "time_utc": "2026-12-12T15:56:20.334172+00:00",
+    "correction": "Pin demonstration bank at 256 groups for the comparison to varied. Earlier validation outputs with demonstrations from a 384-group bank are a separate control.",
+    "demonstration_sha256": "00d53e9a270482c08e8531d393d8889c87d3c6b49ad984c6e2a491e1a70d07bd"
+  },
+  "decision": {
+    "job": "migration-practice",
+    "count": 384,
+    "steps": 576,
+    "policy_digest": "4de170a8b229b48be8b2a2d47237bf32d96f891d928c1a70e45a822bc3e517a2",
+    "varied": {
+      "pass_count": 231,
+      "unwanted": 4,
+      "missing": 48,
+      "skills": 60,
+      "all_six": 22,
+      "zero": 256,
+      "three": 231
+    },
+    "enriched": {
+      "pass_count": 267,
+      "unwanted": 1,
+      "missing": 48,
+      "skills": 60,
+      "all_six": 36,
+      "zero": 286,
+      "three": 261
+    },
+    "base_files_match": {
+      "base.jsonl": true,
+      "base-three.jsonl": true,
+      "base-zero.jsonl": true,
+      "base-audit.jsonl": true
+    },
+    "examples_sha256": "00d53e9a270482c08e8531d393d8889c87d3c6b49ad984c6e2a491e1a70d07bd",
+    "alternative_bank": 278
+  }
+}

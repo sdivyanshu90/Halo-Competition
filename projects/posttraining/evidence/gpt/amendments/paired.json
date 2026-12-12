@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "adapter_only": 721,
+    "both": 350,
+    "gained_groups": 213,
+    "tied_groups": 3,
+    "neither": 9
+  },
+  "gain_pp": 66.75925925925925,
+  "interval_95_pp": [
+    62.407407407407405,
+    71.11111111111111
+  ],
+  "resamples": 5000,
+  "unit": "whole six-clause panels within each case seed"
+}

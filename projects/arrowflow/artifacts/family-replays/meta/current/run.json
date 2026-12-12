@@ -1,0 +1,67 @@
+{
+  "comparison": {
+    "job_id": "6b1d869dcc12545d6565d872",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 398.86,
+    "step_seconds": [
+      395.93
+    ]
+  },
+  "comparison_archive_sha256": "510e08bf2b7813ba607fcd415d91cee494ab8a293edfd3818b37becfb9caa7bb",
+  "edge_checks": {
+    "job_id": "6b1d83efcc12545d6565d665",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 606.81,
+    "step_seconds": [
+      34.61,
+      569.42
+    ]
+  },
+  "start_methods": {
+    "job_id": "6b1d8699cc12545d6565d86b",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 307.63,
+    "step_seconds": [
+      304.84
+    ]
+  },
+  "common_commit": "9503652dd8c6902db6f282b9e8003f995ea325f5",
+  "standalone": {
+    "job_id": "6b1d870bcc12545d6565d8de",
+    "gpu": "rtx-pro-6000",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:828187917641e74394a435d907de31fb69a8d3d579dc8cf974fc009e16f4040c",
+    "halo_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "job_wall_seconds": 975.2,
+    "step_seconds": [
+      972.47
+    ]
+  },
+  "before_dictionary": {
+    "source": "https://github.com/sdivyanshu90/halo/blob/e64d4a6915a046ce1095ae61dd3c4c6b0b18b0b0/artifacts/arrowflow/result.json",
+    "candidate": "27a6b5108cc16ba5af37e15336c674c4ff9bb7ff",
+    "gain": 1.5314884342647623
+  },
+  "local_single_cpu_check_sha256": "41ad571c81cdf04a9676e50d7d8b519651247e27b8c200f51af13ecb81ccd6d5",
+  "row": "muse-glimmer-30b-data-processing-cpu16",
+  "rows_per_second": {
+    "base": 3945.9966492606627,
+    "head": 8200.130217704767
+  },
+  "gain": 2.0780884898220013,
+  "output_rows": 21713,
+  "output_tokens": 88599483,
+  "content_sha256": "31a052ca37adf2422b670c8509ae50aa040d0d1109d2050bc57689f2ee1f77f8",
+  "batch_digests_sha256": "4fbb7debba25ae51c0c5d9f2b4941abe477cfd6fdad78e35920e55b300e569d2",
+  "versions": {
+    "transformers": "5.24.1",
+    "tokenizers": "0.23.1",
+    "pyarrow": "24.0.0",
+    "datasets": "5.0.1"
+  }
+}

@@ -17,6 +17,7 @@ VARIANTS = ("correct", "counterfactual", "operator", "compound",
             "correct_refactor", "faulty_refactor")
 ADDITIONAL_TRAIN_FAMILIES = ("warranty", "quality", "expense", "membership")
 CHALLENGE_FAMILIES = ("museum", "rental")
+TRANSFER_FAMILIES = ("freight", "royalties")
 
 
 def integers(name, start, stop):
@@ -159,6 +160,29 @@ def task_shape(family, cutoff):
                 "0 if canceled else 3 * days + service_fee if 3 * days + service_fee < {n} else {n} - 1",
                 "2 * days + service_fee if 2 * days + service_fee < {n} else {n} - 1",
             )
+        case "freight":
+            return (
+                Domain((integers("gross", 5, 140), integers("crate", 0, 4),
+                        Field("permit", ("ordinary", "inspection", "waiver")))),
+                {"permit": "A shipment marked inspection goes to review. A waiver always returns clear.",
+                 "scale": "Ordinary loads qualify for express if gross minus twice the crate weight "
+                 "is at least {n}. Below that threshold return queue."},
+                "'review' if permit == 'inspection' else 'clear' if permit == 'waiver' else "
+                "'express' if gross - 2 * crate >= {n} else 'queue'",
+                "'review' if permit == 'inspection' else 'clear' if permit == 'waiver' else "
+                "'express' if gross - 2 * crate > {n} else 'queue'",
+                "'review' if permit == 'inspection' else 'express' if gross - crate > {n} else 'queue'",
+            )
+        case "royalties":
+            return (
+                Domain((integers("units", 5, 140), integers("returns", 0, 4), boolean("void"))),
+                {"void": "A void contract pays 0.",
+                 "minimum": "Other contracts pay twice the difference between units and returns, "
+                 "subject to a guaranteed minimum payment of {n}."},
+                "0 if void else 2 * (units - returns) if 2 * (units - returns) > {n} else {n}",
+                "0 if void else 2 * (units - returns) if 2 * (units - returns) > {n} else {n} + 1",
+                "2 * units - returns if 2 * units - returns > {n} else {n} + 1",
+            )
     raise ValueError(f"unknown family: {family}")
 
 
@@ -187,20 +211,20 @@ class Task:
 
     @property
     def old_cutoff(self):
-        if self.family in CHALLENGE_FAMILIES:
+        if self.family in CHALLENGE_FAMILIES + TRANSFER_FAMILIES:
             return self.cutoff
         return self.cutoff + (self.direction or -2)
 
     @property
     def revised_cutoff(self):
-        if self.family in CHALLENGE_FAMILIES:
+        if self.family in CHALLENGE_FAMILIES + TRANSFER_FAMILIES:
             return self.cutoff - self.direction if self.variant == "counterfactual" else self.nominal_cutoff
         shift = 2 * self.direction if self.direction else 1
         return self.cutoff + shift if self.variant == "counterfactual" else self.cutoff
 
     @property
     def nominal_cutoff(self):
-        return self.cutoff + self.direction if self.family in CHALLENGE_FAMILIES else self.cutoff
+        return self.cutoff + self.direction if self.family in CHALLENGE_FAMILIES + TRANSFER_FAMILIES else self.cutoff
 
     def private(self):
         row = {"id": self.id, "family": self.family, "cutoff": self.cutoff, "variant": self.variant}
@@ -233,7 +257,7 @@ class Task:
             "candidate_code": candidate_code,
             "valid_inputs": [field.public() for field in domain.fields],
             "output_type": "integer" if self.family in (
-                "shipping", "discount", "expense", "membership", "rental"
+                "shipping", "discount", "expense", "membership", "rental", "royalties"
             ) else "string",
         }
         return domain, public, Program.parse(old_code, fields), Program.parse(candidate_code, fields)
@@ -276,10 +300,10 @@ def generate(seed, groups, splits=("train", "dev", "test"), expanded=False):
                     yield split, Task(family, cutoff, variant, direction)
 
 
-def generate_challenge(seed, groups):
+def generate_challenge(seed, groups, *, transfer=False):
     if not 1 <= groups <= 100:
         raise ValueError("groups per challenge family must be between 1 and 100")
-    for family in CHALLENGE_FAMILIES:
+    for family in (TRANSFER_FAMILIES if transfer else CHALLENGE_FAMILIES):
         sampler = random.Random(f"challenge/{seed}/{family}")
         for cutoff in sampler.sample(range(24, 124), groups):
             for direction in (-1, 1):

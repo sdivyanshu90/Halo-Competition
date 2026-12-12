@@ -1,0 +1,118 @@
+{
+  "model": {
+    "id": "openai/gpt-oss-20b",
+    "revision": "6cee5e81ee83917806bbde320786a8fb61efebee"
+  },
+  "tokenizer_json_sha256": "0614fe83cadab421296e664e1f48f4261fa8fef6e03e63bb75c20f38e37d07d3",
+  "implementation_sha256": "efad3ea69e20799b9daeaf9d51c59cbfaf5baabed4b6113bd291792673e3ae6a",
+  "study_sha256": "8f97004eba4c10f190eeab973d8876fa8aaaa646d97e886a5e9125d418181304",
+  "python": "3.14.4",
+  "machine": "x86_64",
+  "affinity_count": 1,
+  "versions": {
+    "tokenizers": "0.23.3",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1"
+  },
+  "workloads": {
+    "prose": {
+      "documents": 4096,
+      "characters": 19473135,
+      "ids": 4111804,
+      "input_sha256": "5dcdba1e91af211e34fb70b331b2bd57d396c7136b12501b6b3fd374976ddbec",
+      "offsets_and_ids_sha256": "af0803a7794e63ff0060e0087ebf13dde61f59db353123a4553ece06bb15237a",
+      "rows_in_dictionary_batches": 4096,
+      "order": [
+        "whole",
+        "auto",
+        "auto",
+        "whole",
+        "whole",
+        "auto",
+        "auto",
+        "whole"
+      ],
+      "elapsed_s": {
+        "whole": [
+          6.178970163,
+          7.284967692,
+          7.383169499,
+          8.138091193
+        ],
+        "auto": [
+          2.40645198,
+          2.547911476,
+          2.585496481,
+          2.881268889
+        ]
+      },
+      "ratio": 2.8573877848531963
+    },
+    "repeated": {
+      "documents": 1024,
+      "characters": 416768,
+      "ids": 246944,
+      "input_sha256": "c7eb2a2fb49697216aec9ef9d32eca834f28ad2b9380a25ed6e8dd784a9478ec",
+      "offsets_and_ids_sha256": "c1e77a95e65bc47f78fdfc4436a75ebe89cb1fd7ea94d7d7ae2dfb7a736b48e8",
+      "rows_in_dictionary_batches": 1024,
+      "order": [
+        "whole",
+        "auto",
+        "auto",
+        "whole",
+        "whole",
+        "auto",
+        "auto",
+        "whole"
+      ],
+      "elapsed_s": {
+        "whole": [
+          0.180799572,
+          0.161340314,
+          0.188867206,
+          0.232704575
+        ],
+        "auto": [
+          0.01683334,
+          0.018112166,
+          0.017241932,
+          0.02047221
+        ]
+      },
+      "ratio": 10.456122455733421
+    },
+    "distinct": {
+      "documents": 1024,
+      "characters": 416768,
+      "ids": 246154,
+      "input_sha256": "fd80d4be33668302d9fe674dc1ca16b806f4d059941b11b9fcd21476e59fcd04",
+      "offsets_and_ids_sha256": "2812913fbbb0fd1e04ffaf8879a51b662eac83e9390d81edc3ad8cd60b3fa730",
+      "rows_in_dictionary_batches": 0,
+      "order": [
+        "whole",
+        "auto",
+        "auto",
+        "whole",
+        "whole",
+        "auto",
+        "auto",
+        "whole"
+      ],
+      "elapsed_s": {
+        "whole": [
+          0.194159452,
+          0.183887164,
+          0.215003887,
+          0.191867654
+        ],
+        "auto": [
+          0.210977173,
+          0.242336387,
+          0.218222201,
+          0.217552712
+        ]
+      },
+      "ratio": 0.8858405899102318
+    }
+  }
+}

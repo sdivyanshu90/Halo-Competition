@@ -2,12 +2,13 @@
 
 import argparse
 import json
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
 from .dataset import load_bundle, read_jsonl, write_jsonl
 from .evaluation import ERRORS, REGRESSIONS, inspect, report
-from .generation import Task, VARIANTS, families_for
+from .generation import VARIANTS, Task, families_for
 from .probes import covered, fit_and_prompts, prepared_inputs, score_assertions
 
 
@@ -49,7 +50,8 @@ def evaluate(args):
     families = defaultdict(list)
     for task, problem in records:
         domain, constructed, truth = inspect(task)
-        probes, cost = prepared_inputs(problem, getattr(args, "features", False))
+        probes, cost = prepared_inputs(problem, getattr(args, "features", False),
+                                       ensure_change=getattr(args, "ensure_change", False))
         if constructed != problem or by_plan[task.id] != {"id": task.id, "inputs": probes, **cost}:
             raise ValueError("probe plan or public problem changed after export")
         raw = by_id.get(task.id)
@@ -95,7 +97,7 @@ def main():
     if args.command == "prepare":
         prepare(args)
     else:
-        print(json.dumps(evaluate(args), indent=2, sort_keys=True, allow_nan=False))
+        sys.stdout.write(json.dumps(evaluate(args), indent=2, sort_keys=True, allow_nan=False) + "\n")
 
 
 if __name__ == "__main__":

@@ -1,26 +1,50 @@
 #!/usr/bin/env bash
-# Create a full Halo tree with the selected project's monorepo files overlaid.
+# Track IDs reproduce the pinned public checkout. Project aliases also overlay local edits.
 set -euo pipefail
 if [[ $# != 2 ]]; then
-    echo "Usage: tools/checkout-submission {arrowflow|datasuture|specwitness} NEW_DIRECTORY" >&2
+    echo "Usage: tools/checkout-submission TRACK_OR_PROJECT NEW_DIRECTORY" >&2
     exit 2
 fi
-case "$1" in
-    arrowflow) branch=arrowflow-opt-hf ;;
-    datasuture) branch=datasuture-ft-mistral ;;
-    specwitness) branch=work ;;
-    *) echo "Unknown submission: $1" >&2; exit 2 ;;
+projects="$(cd "$(dirname "$0")/../projects" && pwd)"
+selection="$1"
+overlay=
+case "$selection" in
+    arrowflow) selection=opt-hf; overlay=arrowflow ;;
+    datasuture) selection=ft-mistral; overlay=datasuture ;;
+    specwitness) selection=ft-hf; overlay=specwitness ;;
 esac
-project="$(cd "$(dirname "$0")/../projects/$1" && pwd)"
-revision="$(cat "$project/SUBMISSION_REVISION")"
+pin="$(python3 - "$projects/submission-receipts.json" "$selection" <<'PY'
+import json
+import re
+import sys
+
+with open(sys.argv[1], encoding="utf-8") as handle:
+    receipts = json.load(handle)["entries"]
+valid = {r["primary"]: r for r in receipts if r["final_review"] is True}
+if sys.argv[2] not in valid:
+    raise SystemExit("Choose a primary track from " + ", ".join(sorted(valid)))
+item = valid[sys.argv[2]]
+branch, sha = item["branch"], item["revision"]
+if not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_/-]*", branch) or not re.fullmatch("[a-f0-9]{40}", sha):
+    raise SystemExit("Invalid submission receipt")
+print(branch, sha)
+PY
+)"
+read -r branch revision <<< "$pin"
+if [[ -n "$overlay" && "$(cat "$projects/$overlay/SUBMISSION_REVISION")" != "$revision" ]]; then
+    echo "Project revision disagrees with receipt" >&2
+    exit 1
+fi
 destination="$2"
 mkdir -- "$destination"
 git clone --single-branch --branch "$branch" --no-checkout -- \
     https://github.com/sdivyanshu90/halo.git "$destination"
 git -C "$destination" checkout --detach "$revision"
-for path in "$project"/*; do
-    case "${path##*/}" in
-        SUBMISSION_REVISION|pytest.ini|requirements*.txt) continue ;;
-    esac
-    cp -R -- "$path" "$destination/"
-done
+if [[ -n "$overlay" ]]; then
+    for path in "$projects/$overlay"/*; do
+        case "${path##*/}" in
+            SUBMISSION_REVISION|pytest.ini|requirements*.txt) continue ;;
+        esac
+        cp -R -- "$path" "$destination/"
+    done
+fi

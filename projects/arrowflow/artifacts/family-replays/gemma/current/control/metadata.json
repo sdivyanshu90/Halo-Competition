@@ -1,0 +1,26 @@
+{
+  "row": "gemma4-26b-a4b-data-processing-cpu16",
+  "files": {
+    "halo/data/pipeline/text_rows.py": "c881354f89b7d7087007c2e6ecf5435e57b4e57c8c2c4519ea3f294262821add",
+    "halo/data/preprocessed/tokenization.py": "0f81cddfd63e29df26f240be9c36d2364b299df39410c941c5d7ae3036d757de",
+    "tests/cpu/data/test_raw_text_batches.py": "8966cb388fdbd4ffcc3047a94a57236db21fc948b800bd741611f54361adb327"
+  },
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 620.73.04",
+  "cpu": "Intel(R) Xeon(R) Platinum 8559C",
+  "candidate": "c5e5490ecc483f12dc4f013467e3a82ac15aa68f",
+  "base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+  "python": "3.12.3",
+  "command": [
+    "python",
+    "scripts/benchmarks/reference/compare.py",
+    "run",
+    "gemma4-26b-a4b-data-processing-cpu16",
+    "--base",
+    "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "--repeats",
+    "4"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 467.62,
+  "report_exit_code": 0
+}

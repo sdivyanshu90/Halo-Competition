@@ -1,0 +1,28 @@
+{
+  "row": "gpt-oss-20b-data-processing-cpu16",
+  "files": {
+    "halo/data/pipeline/coordinated_map.py": "df029f0c27e0ff9d5ff47419d383ff9ae47a408dd3f4e1beae495f0a093be45c",
+    "halo/data/pipeline/text_pieces.py": "efad3ea69e20799b9daeaf9d51c59cbfaf5baabed4b6113bd291792673e3ae6a",
+    "halo/data/pipeline/text_rows.py": "b8c4753667d5f30da12ba9e68724c6af5dc8b32d8fa618baea149972e40c73d8",
+    "halo/data/preprocessed/tokenization.py": "8ef325932729c7c03b1b36f01ccf2f2d59e7ea6e3755c481706ae98a1fa94f99",
+    "tests/cpu/data/test_raw_text_batches.py": "729603f2eec649879ff5473bae36744b0c16d9230858654767c4044dc8d8f5a0"
+  },
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 620.73.04",
+  "cpu": "Intel(R) Xeon(R) Platinum 8559C",
+  "candidate": "9503652dd8c6902db6f282b9e8003f995ea325f5",
+  "base": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+  "python": "3.12.3",
+  "command": [
+    "python",
+    "scripts/benchmarks/reference/compare.py",
+    "run",
+    "gpt-oss-20b-data-processing-cpu16",
+    "--base",
+    "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+    "--repeats",
+    "4"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 376.0,
+  "report_exit_code": 0
+}

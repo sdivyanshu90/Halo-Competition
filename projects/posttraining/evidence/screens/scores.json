@@ -1,0 +1,7469 @@
+{
+  "native": {
+    "detected_images": 96,
+    "matched_centers": 1248,
+    "matched_crops": 1680,
+    "distinct_inputs": 936,
+    "width_train_correct": 722,
+    "width_threshold": 0.91,
+    "scores": {
+      "base": {
+        "connectors": 936,
+        "exact": 678,
+        "diagrams": 96,
+        "decisions": 60,
+        "valid": 36,
+        "routes": 48,
+        "misses": 23,
+        "false_alarms": 13,
+        "all_edges": 1,
+        "pairs": 48,
+        "both_correct": 16,
+        "both_valid": 8,
+        "kind_straight_total": 18,
+        "kind_straight_valid": 5,
+        "kind_turn_total": 18,
+        "kind_turn_valid": 0,
+        "kind_both_total": 6,
+        "kind_both_valid": 0,
+        "kind_neither_total": 6,
+        "kind_neither_valid": 3
+      },
+      "adapter": {
+        "connectors": 936,
+        "exact": 934,
+        "diagrams": 96,
+        "decisions": 95,
+        "valid": 94,
+        "routes": 48,
+        "misses": 1,
+        "false_alarms": 0,
+        "all_edges": 92,
+        "pairs": 48,
+        "both_correct": 47,
+        "both_valid": 47,
+        "kind_straight_total": 18,
+        "kind_straight_valid": 17,
+        "kind_turn_total": 18,
+        "kind_turn_valid": 18,
+        "kind_both_total": 6,
+        "kind_both_valid": 6,
+        "kind_neither_total": 6,
+        "kind_neither_valid": 6
+      },
+      "geometry": {
+        "connectors": 936,
+        "exact": 454,
+        "diagrams": 96,
+        "decisions": 55,
+        "valid": 38,
+        "routes": 48,
+        "misses": 5,
+        "false_alarms": 36,
+        "all_edges": 0,
+        "pairs": 48,
+        "both_correct": 11,
+        "both_valid": 5,
+        "kind_straight_total": 18,
+        "kind_straight_valid": 2,
+        "kind_turn_total": 18,
+        "kind_turn_valid": 1,
+        "kind_both_total": 6,
+        "kind_both_valid": 0,
+        "kind_neither_total": 6,
+        "kind_neither_valid": 2
+      },
+      "width": {
+        "connectors": 936,
+        "exact": 858,
+        "diagrams": 96,
+        "decisions": 78,
+        "valid": 66,
+        "routes": 48,
+        "misses": 12,
+        "false_alarms": 6,
+        "all_edges": 31,
+        "pairs": 48,
+        "both_correct": 31,
+        "both_valid": 27,
+        "kind_straight_total": 18,
+        "kind_straight_valid": 11,
+        "kind_turn_total": 18,
+        "kind_turn_valid": 8,
+        "kind_both_total": 6,
+        "kind_both_valid": 4,
+        "kind_neither_total": 6,
+        "kind_neither_valid": 4
+      }
+    }
+  },
+  "exports": {
+    "scores": {
+      "base": {
+        "pairs": 48,
+        "diagrams": 96,
+        "paths": 48,
+        "both_valid": 48,
+        "both_correct": 48,
+        "correct": 96,
+        "valid": 96,
+        "all_edges": 96,
+        "false_alarm": 0,
+        "missed": 0,
+        "connectors": 1392,
+        "right": 1392,
+        "all_versions": 12
+      },
+      "adapter": {
+        "pairs": 48,
+        "diagrams": 96,
+        "paths": 48,
+        "both_valid": 48,
+        "both_correct": 48,
+        "correct": 96,
+        "valid": 96,
+        "all_edges": 96,
+        "false_alarm": 0,
+        "missed": 0,
+        "connectors": 1392,
+        "right": 1392,
+        "all_versions": 12
+      },
+      "base_raw": {
+        "pairs": 48,
+        "diagrams": 96,
+        "paths": 48,
+        "both_valid": 46,
+        "both_correct": 46,
+        "correct": 93,
+        "valid": 93,
+        "all_edges": 76,
+        "false_alarm": 3,
+        "missed": 0,
+        "connectors": 1392,
+        "right": 1344,
+        "all_versions": 10
+      },
+      "adapter_raw": {
+        "pairs": 48,
+        "diagrams": 96,
+        "paths": 48,
+        "both_valid": 48,
+        "both_correct": 48,
+        "correct": 96,
+        "valid": 96,
+        "all_edges": 96,
+        "false_alarm": 0,
+        "missed": 0,
+        "connectors": 1392,
+        "right": 1392,
+        "all_versions": 12
+      },
+      "geometry": {
+        "pairs": 48,
+        "diagrams": 96,
+        "paths": 48,
+        "both_valid": 48,
+        "both_correct": 48,
+        "correct": 96,
+        "valid": 96,
+        "all_edges": 96,
+        "false_alarm": 0,
+        "missed": 0,
+        "connectors": 1392,
+        "right": 1392,
+        "all_versions": 12
+      }
+    },
+    "by_theme": {
+      "0": {
+        "base": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "adapter": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "base_raw": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 10,
+          "both_correct": 10,
+          "correct": 21,
+          "valid": 21,
+          "all_edges": 4,
+          "false_alarm": 3,
+          "missed": 0,
+          "connectors": 348,
+          "right": 300
+        },
+        "adapter_raw": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "geometry": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        }
+      },
+      "1": {
+        "base": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "adapter": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "base_raw": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "adapter_raw": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "geometry": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        }
+      },
+      "2": {
+        "base": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "adapter": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "base_raw": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "adapter_raw": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "geometry": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        }
+      },
+      "3": {
+        "base": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "adapter": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "base_raw": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "adapter_raw": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        },
+        "geometry": {
+          "pairs": 12,
+          "diagrams": 24,
+          "paths": 12,
+          "both_valid": 12,
+          "both_correct": 12,
+          "correct": 24,
+          "valid": 24,
+          "all_edges": 24,
+          "false_alarm": 0,
+          "missed": 0,
+          "connectors": 348,
+          "right": 348
+        }
+      }
+    },
+    "distinct_crops": 467,
+    "templates": 12,
+    "details": {
+      "07253f3d0a17e757ece1c141a943267df567e9e7d5fa25665b1b550272c91f6b": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N2",
+            "N3",
+            "N4",
+            "N7",
+            "N8",
+            "S"
+          ]
+        },
+        "labels": [
+          "C",
+          "B",
+          "B",
+          "C",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "D",
+          "B",
+          "D",
+          "D",
+          "D",
+          "A",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "08b6edd57e51c35dda1e2d8b632add2038ae96c3dc427c44f493e57b492a4899": {
+        "expect": {
+          "cut": [
+            "N2",
+            "N4",
+            "N7",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "D",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "D"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 10
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "09831b74081410dac0174536dfa8e0b7a5546f0af7b5feba69c201f4953c7edc": {
+        "expect": {
+          "path": [
+            "S",
+            "N5",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "D",
+          "C",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "09ea3d48e81d7857e863eedd880d40155acea92d6e3a5f6691b17b6e3c44d361": {
+        "expect": {
+          "path": [
+            "S",
+            "N5",
+            "N8",
+            "N11",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "D",
+          "D",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 15
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "0a031bfe2f0e8cd36a68f1a9a4854de85f9d3b3db4480fcb07248e54e04ae457": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N10",
+            "N2",
+            "N3",
+            "N4",
+            "N6",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "D",
+          "B",
+          "D",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 14
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "13785f682d7a5b7f8d1bd017d07c1f9d517f9d9659d0ab77f039511e74493a16": {
+        "expect": {
+          "path": [
+            "S",
+            "N5",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "C",
+          "D",
+          "A",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 11
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "189489d5c9b9e833195212818df011de18f4fe6190b407a35b48786e611b17df": {
+        "expect": {
+          "path": [
+            "S",
+            "N4",
+            "N1",
+            "N2",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "1c537eec22126655c42611dd67993c876abd9020f3c10c4364ca7a48bf6c66d8": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N2",
+            "N5",
+            "N7",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "D",
+          "C",
+          "A",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "1d554df1c12433c95e6134b32f3d0b1c00672dcbcd6b180110cd1e9b54a3f821": {
+        "expect": {
+          "path": [
+            "S",
+            "N6",
+            "N3",
+            "N2",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "1eb040c33ae47f2a231fd9a719384172c21dbd9549b8bd7000a26ce55ff90844": {
+        "expect": {
+          "cut": [
+            "N4",
+            "N5",
+            "N7",
+            "N8",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "C",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 11
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "1f1a364ce1d5f57f74d38aeecbfa6500b742bee248d21800b4e9a5e9f5265ee2": {
+        "expect": {
+          "path": [
+            "S",
+            "N2",
+            "N3",
+            "N6",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "22ce51d19269ce45eb4971ffedf57ec53bccd579edb1f0d6682f4bf41ed25dc7": {
+        "expect": {
+          "path": [
+            "S",
+            "N8",
+            "N7",
+            "N6",
+            "T"
+          ]
+        },
+        "labels": [
+          "C",
+          "B",
+          "B",
+          "C",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "D",
+          "B",
+          "D",
+          "D",
+          "D",
+          "A",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "250b5e580eb4d2355459518dd057a855f7eaf28accb4e96251762b1ed448fa0f": {
+        "expect": {
+          "path": [
+            "S",
+            "N10",
+            "N11",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "A",
+          "D",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "D",
+          "D",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "25b44e4e26d5fee842e0dbc1adc4b7ed91c050635f697ec7a4bf0f3b9d4089bc": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N2",
+            "N4",
+            "N6",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "D",
+          "A",
+          "D",
+          "C",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "283edf8bddfa60f5610093a5afa9f0a58c1026a7bb62a91bbf4980579937cf23": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N4",
+            "N5",
+            "N6",
+            "N8",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "D",
+          "D",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 15
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "2af184ec83efd8ef224c6ab62415c96c741276516395b9a8c354a1a7518f002b": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N10",
+            "N11",
+            "N12",
+            "N2",
+            "N3",
+            "N4",
+            "N7",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "C",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "D",
+          "D",
+          "A",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "2cb5276edab3de44d4efa1d24d4932fb1f4366e87771aef1bcd7dc6a8d441428": {
+        "expect": {
+          "path": [
+            "S",
+            "N6",
+            "N9",
+            "N12",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "D",
+          "D",
+          "B",
+          "A",
+          "D",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "35ede9bdbc55e55473a979571785eb9b0ffcb1ff93a56a89d2f15150598af28f": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N11",
+            "N12",
+            "N2",
+            "N3",
+            "N4",
+            "N7",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "C",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "D",
+          "D",
+          "A",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "38fecfe8a2ac3cc27efe7a6fc0ba35b67cdda3969457f3858ea45c6d7e5ffe06": {
+        "expect": {
+          "cut": [
+            "N12",
+            "N2",
+            "N6",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "D",
+          "D",
+          "A",
+          "A",
+          "D",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "3bc51cb1706911ad296e81b0ebd85f756db8332a516d7aeabf97a7b0f0ee2323": {
+        "expect": {
+          "path": [
+            "S",
+            "N11",
+            "N10",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "D",
+          "B",
+          "B",
+          "B",
+          "D",
+          "A",
+          "A",
+          "D",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "3ecb48bd3b0946a97d1b223170afe5f26f6a63695a1033468a06320ac8d9054e": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N3",
+            "N6",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "415b07eda880e92b4e55843f92338986dbc1261616287eaca9816ce04424d202": {
+        "expect": {
+          "path": [
+            "S",
+            "N11",
+            "N10",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "D",
+          "B",
+          "B",
+          "B",
+          "D",
+          "A",
+          "A",
+          "D",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "41f18063d99592db58c3317414173ed8c9b5e6c69dc4f0fb48af663b55d93e13": {
+        "expect": {
+          "cut": [
+            "N10",
+            "N11",
+            "N12",
+            "N5",
+            "N6",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "C",
+          "A",
+          "A",
+          "C",
+          "A",
+          "A",
+          "B",
+          "D",
+          "D",
+          "D",
+          "A",
+          "D"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 13
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "41f72bfd1f559c41d01b4572e069bd4f80d546e43d360b9cfd8c49ee59848434": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N10",
+            "N11",
+            "N12",
+            "N2",
+            "N6",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "D",
+          "D",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "420f81bbfa2a394c4471bea1fc3bce6263533cfde9b9f2e402cb303ffdb84368": {
+        "expect": {
+          "path": [
+            "S",
+            "N8",
+            "N5",
+            "N2",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "D",
+          "D",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "43534c6d4f35758aa45d2ef5c5d4cb17a1178355696d55fc6bfa6406602cc098": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N4",
+            "N8",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "A",
+          "D",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "D",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "43abb874ff96f5c125cdfe2c9c89ee41be4242836944f4ae54790e358e86d161": {
+        "expect": {
+          "cut": [
+            "N10",
+            "N11",
+            "N12",
+            "N2",
+            "N3",
+            "N4",
+            "N7",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "C",
+          "B",
+          "B",
+          "A",
+          "D",
+          "D",
+          "D",
+          "B",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "4d6920b3afd06f8312866f93a7ace6cc69d9210b8d4795363c96c53ac2f95c86": {
+        "expect": {
+          "path": [
+            "S",
+            "N4",
+            "N3",
+            "N2",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "D",
+          "D",
+          "A",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "5ac82b51c12d693a4dd80c1e6ec44683141efe6e7d264c35d958515c25414c2a": {
+        "expect": {
+          "path": [
+            "S",
+            "N9",
+            "N10",
+            "N11",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "D",
+          "B",
+          "D",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 14
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "5c1532db1045e90f4a92fbd35a3288492a99fa79286c7858b09795c2bbfa556c": {
+        "expect": {
+          "cut": [
+            "N3",
+            "N5",
+            "N8",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "C",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "5d4b3575050c38ddf0368d5ad7efb3345b4368bbca6860f3a0fe21863cf5c5a9": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N2",
+            "N4",
+            "N5",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "C",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "D",
+          "A",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "5f3e8802427def2e59b638696adfab1460cc3289cb7d2395fec6cf1721f8f4ff": {
+        "expect": {
+          "cut": [
+            "N2",
+            "N6",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "B",
+          "D",
+          "B",
+          "A",
+          "B",
+          "D",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "601948c952047f52d585dc71df3ab0fc69ed401e2f55ff967d6e65d3460fe657": {
+        "expect": {
+          "path": [
+            "S",
+            "N6",
+            "N5",
+            "N4",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "B",
+          "C",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "D",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "62db304786d7d7b10b7d190b45fe7c284be6b29a2eb0733096125402b2adce10": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N10",
+            "N11",
+            "N12",
+            "N2",
+            "N3",
+            "N6",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "C",
+          "A",
+          "B",
+          "A",
+          "D",
+          "B",
+          "D",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "633024e33aaef777c0155a0f0f10688c9c1660d432e999ade464c370843acf90": {
+        "expect": {
+          "path": [
+            "S",
+            "N4",
+            "N7",
+            "N8",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "D",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "D"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 10
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "644c3078b3b6ca310f226419fb261abb191aba0df1b20908afeed488d4e861fb": {
+        "expect": {
+          "path": [
+            "S",
+            "N5",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "C",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "6683386e0b17b5d5de256c3d053bf93ae53c8a33818905625fd90a4679fa3499": {
+        "expect": {
+          "path": [
+            "S",
+            "N4",
+            "N1",
+            "N2",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "66f714bfc7a545f7a5465ccc85b2b4d9135609317d463d366cc834438391cfd1": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N10",
+            "N11",
+            "N12",
+            "N2",
+            "N6",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "C",
+          "A",
+          "B",
+          "A",
+          "D",
+          "B",
+          "D",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "68c62157519e90f4c5878ba0533512004f01b556bb54571ac6bf759bc1957f2f": {
+        "expect": {
+          "path": [
+            "S",
+            "N2",
+            "N3",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "A",
+          "D",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "D",
+          "B",
+          "B",
+          "D"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 14
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "69eebceed6d1e4bc3f6cfdab6fbc8489c5bccea2d76adf618cbb5792a2374f66": {
+        "expect": {
+          "cut": [
+            "N10",
+            "N11",
+            "N12",
+            "N7",
+            "N8",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "B",
+          "C",
+          "A",
+          "B",
+          "C",
+          "B",
+          "B",
+          "A",
+          "D",
+          "D",
+          "D",
+          "B",
+          "D",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "6ab7e7f05c17067c78510c750858957f317476133feafdc9e80fd8a0285c2fae": {
+        "expect": {
+          "path": [
+            "S",
+            "N2",
+            "N3",
+            "N6",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "6aeac7a100e2974d5280cd9006ccd51a6c293397c1e4c05e26afbdc5976cc097": {
+        "expect": {
+          "path": [
+            "S",
+            "N2",
+            "N3",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "A",
+          "D",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "D",
+          "B",
+          "B",
+          "D"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 14
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "6b7c6df6e9710f39a1d4846a4559664dd1d45d880c4abeed0fd0ce446dc8038a": {
+        "expect": {
+          "cut": [
+            "N3",
+            "N4",
+            "N5",
+            "N6",
+            "N7",
+            "N8",
+            "S"
+          ]
+        },
+        "labels": [
+          "D",
+          "A",
+          "B",
+          "D",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "6c25fd7c7063cf487d83b735115fd41f9ebe0fded57e35cb0a51b327c7bc486a": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N10",
+            "N11",
+            "N2",
+            "N3",
+            "N4",
+            "N6",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "C",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "D",
+          "D",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 14
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "70398ff1c6723190084d0c65696fe229933553628261bd7d62b1c72eece1279a": {
+        "expect": {
+          "path": [
+            "S",
+            "N6",
+            "N3",
+            "N2",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "7666016cc431ffd0e9aa7b2117a0d20e2bd24e8243cffb37fcd4da48d7360424": {
+        "expect": {
+          "cut": [
+            "N10",
+            "N2",
+            "N4",
+            "N7",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "A",
+          "A",
+          "D",
+          "A",
+          "B",
+          "D",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "D",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": false,
+          "valid": false,
+          "all_edges": false,
+          "false_alarm": true,
+          "missed": false,
+          "connectors": 17,
+          "right": 14
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "773d57b17ff28ad8717c60399a703bb250894d7a35f0abe8aab9e870f4745e3f": {
+        "expect": {
+          "path": [
+            "S",
+            "N7",
+            "N4",
+            "N1",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "7913c01192cd01734ff479210ea3751f36560e696c180b83f776db94d6d44a42": {
+        "expect": {
+          "path": [
+            "S",
+            "N1",
+            "N4",
+            "N7",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "7928fd273b451d696e59d0681253ce08f2fb4fcce45f80495c817b791389470b": {
+        "expect": {
+          "cut": [
+            "N12",
+            "N4",
+            "N5",
+            "N7",
+            "N8",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "D",
+          "D",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "7a451f4b819577f866349c2a19441ddb589b6d47548a308044413b304aa24474": {
+        "expect": {
+          "cut": [
+            "N3",
+            "N6",
+            "N8",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "A",
+          "B",
+          "D",
+          "A",
+          "B",
+          "D",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "7e03fea8a1197ee40263ce1e0397afb74a780470dc6de02d4a7bc7c5531db833": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N11",
+            "N4",
+            "N7",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "D",
+          "D",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "D",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "808e053567089fccebde859c64ca7f43683f761b86c5e368041c2c7f7afdb0ba": {
+        "expect": {
+          "path": [
+            "S",
+            "N10",
+            "N11",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "B",
+          "D",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "D",
+          "D",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "839590d1a494878c9a9cdc0bcde51e22818054c8e058d0608bd1ce47db179575": {
+        "expect": {
+          "path": [
+            "S",
+            "N6",
+            "N5",
+            "N4",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "B",
+          "C",
+          "B",
+          "B",
+          "B",
+          "A",
+          "D",
+          "A",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "877650d55df39cf4a8c5d322b1568b6ccd1fd8dc72750ce3e0e38239ab4b9645": {
+        "expect": {
+          "cut": [
+            "N10",
+            "N11",
+            "N12",
+            "N3",
+            "N4",
+            "N7",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "D",
+          "D",
+          "A",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "8bea20dffeebe4c0ae4b949e6e12ee8544bc469ce73994e1e467c22b827bab60": {
+        "expect": {
+          "path": [
+            "S",
+            "N5",
+            "N8",
+            "N11",
+            "T"
+          ]
+        },
+        "labels": [
+          "D",
+          "A",
+          "B",
+          "D",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "9057ed03374f0cb007880577786d11e89ceab394260e64f84d46b31bd2e7fa7d": {
+        "expect": {
+          "path": [
+            "S",
+            "N7",
+            "N4",
+            "N1",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "D",
+          "D",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "D",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "9258a61eb55c102031672a500cf3565cc7f59602b6c49087aa57b218e65ae10b": {
+        "expect": {
+          "path": [
+            "S",
+            "N3",
+            "N2",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "D",
+          "A",
+          "B",
+          "B",
+          "B",
+          "D",
+          "D",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "939cf43126266c0121768d5856170ca5454a5df37acd6d00a72c5b07382a03bd": {
+        "expect": {
+          "path": [
+            "S",
+            "N2",
+            "N1",
+            "N4",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "943edbd0de16589f4f80f216a20c90ef1e34752017a0b19cfe3b7ea3dba71c37": {
+        "expect": {
+          "path": [
+            "S",
+            "N9",
+            "N6",
+            "N3",
+            "T"
+          ]
+        },
+        "labels": [
+          "D",
+          "B",
+          "B",
+          "D",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "D",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "9b534b7bdc99d3e8784cc328d6d7372603905fd5b7f5ccd82be14655b0e23134": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N5",
+            "N7",
+            "N8",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "C",
+          "D",
+          "A",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 11
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "9b6b4241df7197e5c76e3941bb624ea28648408107530d62bf62280ba6043815": {
+        "expect": {
+          "path": [
+            "S",
+            "N12",
+            "N11",
+            "N10",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "D",
+          "D",
+          "D",
+          "B",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "9c43643db4be6a09c57e0dff88deba983ea876e8cd3c9fb643b3d5554c45e297": {
+        "expect": {
+          "path": [
+            "S",
+            "N6",
+            "N3",
+            "N2",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "B",
+          "D",
+          "A",
+          "B",
+          "D",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "9c8d52a2ea9ff401aed0d308d8a13d3b1a15bedd215267ff9cd19cf8c91f14f5": {
+        "expect": {
+          "path": [
+            "S",
+            "N6",
+            "N9",
+            "N8",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "B",
+          "D",
+          "B",
+          "B",
+          "B",
+          "D",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "9eb0bd874f30c41a4ed39eda1b784fb2ec01431aa8cd4f119271a6e6ee3cd75f": {
+        "expect": {
+          "path": [
+            "S",
+            "N5",
+            "N6",
+            "N7",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "C",
+          "A",
+          "A",
+          "C",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "D",
+          "A",
+          "D",
+          "D",
+          "D",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "a1cb01d93ec1d7119d614620849998d5b51e0585ad447c7fbdb32f920be8988d": {
+        "expect": {
+          "cut": [
+            "N2",
+            "N3",
+            "N4",
+            "N6",
+            "N7",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "D",
+          "A",
+          "A",
+          "A",
+          "C",
+          "A",
+          "A",
+          "D"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": false,
+          "valid": false,
+          "all_edges": false,
+          "false_alarm": true,
+          "missed": false,
+          "connectors": 12,
+          "right": 10
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "aaff910080aaee124a6d01132bc1f295e3c022de9410d1756650d362dbb6bda1": {
+        "expect": {
+          "path": [
+            "S",
+            "N4",
+            "N5",
+            "N6",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "C",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 11
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "ac187138974f79ec44364a360c09649f1762cc2a8ce240ecd40e4dfda9a47629": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N4",
+            "N7",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "b185dd336e5a2b393b3910b3eb0de65e8ece61d1cade61030778d4833f76d9b5": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N4",
+            "N6",
+            "N8",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "D",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "C",
+          "D",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "b351f233096c2871993f92cb64015f3881b3d04471a1b5f747d8e55bb9ab111a": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N3",
+            "N4",
+            "N7",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "b3f91be1f564d58d83cc1f1e1dbe4ca00eb3aeee38316f32a5a67660bfc7e728": {
+        "expect": {
+          "path": [
+            "S",
+            "N2",
+            "N1",
+            "N4",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "b6a30af5b3bf6aaf4a8851874d8173a9ec08599199ae8eb2be8f773dc387626f": {
+        "expect": {
+          "cut": [
+            "N3",
+            "N4",
+            "N6",
+            "N7",
+            "N8",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "D",
+          "A",
+          "B",
+          "B",
+          "B",
+          "D",
+          "B",
+          "B",
+          "C",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "b962f2e7648a256e5db5153f9af6e9c7afdbaf7724ef17bf66dd0b3d9c4f7bbf": {
+        "expect": {
+          "path": [
+            "S",
+            "N4",
+            "N1",
+            "N2",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "D",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "D",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "bb4559c74f24912256a2b613a6a0f9face7a64d8050211380abca3d0e4937ea9": {
+        "expect": {
+          "path": [
+            "S",
+            "N9",
+            "N6",
+            "N3",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "bc12a833ab29544d01101fd2a16bcbbcf326ee6c1e3f22d3dc70c2b2941ac6df": {
+        "expect": {
+          "cut": [
+            "N3",
+            "N6",
+            "N7",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "c14f6aba6a0c9dba0baf5cba5a7d985e96249094ae190673f8a730c10dca9054": {
+        "expect": {
+          "cut": [
+            "N10",
+            "N5",
+            "N6",
+            "N7",
+            "N8",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "D",
+          "A",
+          "B",
+          "D",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "c2ebd61d5107baa7dc16818c44eb9e5db1005ce30abe506d5eca6863f2e2192e": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N4",
+            "N8",
+            "S"
+          ]
+        },
+        "labels": [
+          "D",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "C",
+          "D",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "c6f0c26b91d36f9e663a5c396dea543f99449041d62dd980289aa1bc2d5f9065": {
+        "expect": {
+          "path": [
+            "S",
+            "N4",
+            "N5",
+            "N6",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "C",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "D",
+          "A",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "c754a6c40670158416a91805300d81ebb504a2dc444f7cc027a6b7312ac173b6": {
+        "expect": {
+          "cut": [
+            "N11",
+            "N3",
+            "N6",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "D",
+          "A",
+          "B",
+          "D",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "D",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "ce5ce4a5e9a0e1974fb99fac9a61561e2ed2194653924fb25eceb3917c8b03bd": {
+        "expect": {
+          "cut": [
+            "N2",
+            "N3",
+            "N5",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "D",
+          "C",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "ce9a85e7e6378bc4aa720607dedb69251b2133c43afced2081dfb8e4cf44a156": {
+        "expect": {
+          "path": [
+            "S",
+            "N5",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "D",
+          "C",
+          "A",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "d503e8e686606cf01b87d9b2f05280136b2a7adc2cc24573b116b9fdffe303f0": {
+        "expect": {
+          "path": [
+            "S",
+            "N8",
+            "N5",
+            "N2",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "D",
+          "A",
+          "B",
+          "D",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "d61432a5a5f998e5d14275c39f2a6299052196cc1a27581eddc99b1be8c27eba": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N11",
+            "N12",
+            "N2",
+            "N3",
+            "N4",
+            "N7",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "D",
+          "D",
+          "D",
+          "B",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "d6c96b0773e6a618730438c5a1b6a53ab084fc723674ca57aa8adcb03b5ae490": {
+        "expect": {
+          "cut": [
+            "N2",
+            "N4",
+            "N7",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "D",
+          "A",
+          "A",
+          "A",
+          "C",
+          "A",
+          "A",
+          "D"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": false,
+          "valid": false,
+          "all_edges": false,
+          "false_alarm": true,
+          "missed": false,
+          "connectors": 12,
+          "right": 10
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "d7691e35b09067727acc6bf8288598a4b9e7e6c92fef9390c9555d6bde8793f3": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N10",
+            "N2",
+            "N3",
+            "N4",
+            "N6",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "C",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "D",
+          "D",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 14
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "d78c840893419c084c39f57ecdda8c35fb64a84845387bd61e4686ec2aaf074e": {
+        "expect": {
+          "path": [
+            "S",
+            "N1",
+            "N2",
+            "N3",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "D",
+          "D",
+          "D",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "db3a1cbdb3c364ef54a0284c76b55adb323983d95891c3784627dcd2dfc98dc9": {
+        "expect": {
+          "path": [
+            "S",
+            "N5",
+            "N6",
+            "N7",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "C",
+          "A",
+          "A",
+          "C",
+          "A",
+          "A",
+          "B",
+          "D",
+          "D",
+          "D",
+          "A",
+          "D"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 13
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "e116900366322e2a2d6d5026978ca3eb20f029ecaf16c096d395a7952876cefc": {
+        "expect": {
+          "path": [
+            "S",
+            "N3",
+            "N2",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "D",
+          "B",
+          "B",
+          "B",
+          "B",
+          "D",
+          "D",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "e4ce25413d23751131cc603f5ed757f45b3142c7bce77dadb0906f17d593e7a7": {
+        "expect": {
+          "path": [
+            "S",
+            "N8",
+            "N7",
+            "N6",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "B",
+          "C",
+          "B",
+          "B",
+          "C",
+          "B",
+          "B",
+          "A",
+          "D",
+          "D",
+          "D",
+          "B",
+          "D",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "eab240aa499c3b9506b0f00c74077e00de33b355d72603b19ec4951f59297fe1": {
+        "expect": {
+          "path": [
+            "S",
+            "N4",
+            "N7",
+            "N10",
+            "T"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "A",
+          "A",
+          "D",
+          "A",
+          "A",
+          "D",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "D",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": false,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 14
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "ef33829e243b09afecdb161eeaca9a41d90068e355ea9118dc058bf31c66e9d2": {
+        "expect": {
+          "cut": [
+            "N5",
+            "N6",
+            "N8",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "B",
+          "A",
+          "C",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "D",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "f0fc3f0ebcfa0f03b468827896657be913a8d903b4b39f4c94b0078e977ab975": {
+        "expect": {
+          "cut": [
+            "N2",
+            "N6",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "D",
+          "A",
+          "D",
+          "C",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "f1a970bb9834aedb6ad54f44facb7124244433bb4727393452749f36f272381b": {
+        "expect": {
+          "cut": [
+            "N10",
+            "N11",
+            "N12",
+            "N3",
+            "N4",
+            "N7",
+            "N9",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "C",
+          "B",
+          "B",
+          "A",
+          "D",
+          "D",
+          "D",
+          "B",
+          "B",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "f4bd17f909b9d7b96bd23a27fc8bbe306b97618c33c901b15d977157d2948ebf": {
+        "expect": {
+          "cut": [
+            "N2",
+            "N3",
+            "N5",
+            "N6",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "B",
+          "A",
+          "C",
+          "B",
+          "B",
+          "B",
+          "A",
+          "D",
+          "A",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "f88c0530b951d0248a109b8732adfbf316a719c31c02b2dc3a8bf37d46cc6c39": {
+        "expect": {
+          "path": [
+            "S",
+            "N3",
+            "N6",
+            "N9",
+            "T"
+          ]
+        },
+        "labels": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      },
+      "fabdafa6c833ff2cf1851aef2f308c10fef38ba1561e09d0d2913286aba5f307": {
+        "expect": {
+          "cut": [
+            "N1",
+            "N2",
+            "N3",
+            "N4",
+            "N5",
+            "N6",
+            "S"
+          ]
+        },
+        "labels": [
+          "A",
+          "A",
+          "C",
+          "A",
+          "B",
+          "C",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "D",
+          "A",
+          "D",
+          "D",
+          "D",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 17,
+          "right": 17
+        }
+      },
+      "fb04db5f715966fb240447efdfae1394dc8c6e47fc4a287ec301b6e6c88d98bb": {
+        "expect": {
+          "cut": [
+            "N3",
+            "N6",
+            "N8",
+            "S"
+          ]
+        },
+        "labels": [
+          "B",
+          "D",
+          "A",
+          "B",
+          "A",
+          "B",
+          "D",
+          "B",
+          "B",
+          "C",
+          "B",
+          "B"
+        ],
+        "base": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "base_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "adapter_raw": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        },
+        "geometry": {
+          "correct": true,
+          "valid": true,
+          "all_edges": true,
+          "false_alarm": false,
+          "missed": false,
+          "connectors": 12,
+          "right": 12
+        }
+      }
+    }
+  }
+}

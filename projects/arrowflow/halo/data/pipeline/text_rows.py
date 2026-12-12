@@ -4,7 +4,9 @@ import functools
 from collections.abc import Callable
 from typing import Any
 
-from transformers import PreTrainedTokenizer
+import numpy as np
+import pyarrow as pa
+from transformers import PreTrainedTokenizer, PreTrainedTokenizerFast
 
 from halo.data.chat_render import (
     render_chat_template,
@@ -19,6 +21,7 @@ from halo.data.conversation import (
     resolve_json_value,
 )
 from halo.data.pipeline.rejected_rows import build_rejection_row
+from halo.data.pipeline.text_pieces import encode_documents, piece_boundaries
 from halo.models.introspection.context_window import is_bounded_length
 
 _TEXT_RENDER_KNOBS = (
@@ -153,8 +156,8 @@ def build_chat_row_processor(
 
 
 def _finish_text_ids(
-    ids: list[int], eos_id: int | None, max_length: int, append_eos: bool, truncate: bool
-) -> dict[str, list[int]]:
+    ids: list[int] | np.ndarray, eos_id: int | None, max_length: int, append_eos: bool, truncate: bool
+) -> list[int] | np.ndarray:
     add_eos = append_eos and eos_id is not None
     # Reserve the last slot for EOS before appending, so an at/over-max_length doc keeps its EOS.
     if truncate:
@@ -162,8 +165,8 @@ def _finish_text_ids(
         if len(ids) > cap:
             ids = ids[:cap]
     if add_eos:
-        ids = ids + [eos_id]
-    return {"input_ids": ids, "attention_mask": [1] * len(ids)}
+        ids = np.append(ids, np.int32(eos_id)) if isinstance(ids, np.ndarray) else ids + [eos_id]
+    return ids
 
 
 def build_text_row_processor(
@@ -183,32 +186,59 @@ def build_text_row_processor(
         if not isinstance(text, str) or not text:
             return build_rejection_row()
         ids = tokenizer(text, add_special_tokens=False, truncation=False)["input_ids"]
-        return _finish_text_ids(ids, eos_id, max_length, append_eos, truncate)
+        ids = _finish_text_ids(ids, eos_id, max_length, append_eos, truncate)
+        return {"input_ids": ids, "attention_mask": [1] * len(ids)}
 
     return process_row
 
 
-def build_text_batch_processor(
-    tokenizer: PreTrainedTokenizer, max_length: int, text_field: str, append_eos: bool, truncate: bool
-) -> Callable[[dict[str, list]], dict[str, list[list[int]]]]:
-    """Encode each nonempty document independently in one fast-tokenizer call per map batch."""
-    eos_id = tokenizer.eos_token_id
+def supports_text_batches(tokenizer: PreTrainedTokenizer) -> bool:
+    """Only bypass the HF wrapper when it would send the same strings to an unpadded, untruncated encoder."""
+    if not issubclass(type(tokenizer), PreTrainedTokenizerFast):
+        return False
+    hooks = ("__call__", "_encode_plus", "_convert_encoding", "_switch_to_input_mode", "set_truncation_and_padding")
+    if any(
+        getattr(getattr(tokenizer, name, None), "__func__", None) is not getattr(PreTrainedTokenizerFast, name, None)
+        for name in hooks
+    ):
+        return False
+    encoder = tokenizer.backend_tokenizer
+    return (
+        encoder.truncation is None
+        and encoder.padding is None
+        and not getattr(encoder.model, "dropout", None)
+        and encoder.encode_special_tokens == tokenizer.split_special_tokens
+    )
 
-    def process_batch(batch):
+
+def build_text_batch_processor(
+    tokenizer: PreTrainedTokenizerFast, max_length: int, text_field: str, append_eos: bool, truncate: bool
+) -> Callable[[dict[str, list]], pa.Table]:
+    """Encode independent documents without character offsets, then share one set of Arrow list offsets."""
+    eos_id = tokenizer.eos_token_id
+    boundaries = piece_boundaries(tokenizer.backend_tokenizer)
+
+    def process_batch(batch) -> pa.Table:
         texts = batch[text_field]
         valid = [text for text in texts if isinstance(text, str) and text]
-        encoded = tokenizer(valid, add_special_tokens=False, truncation=False)["input_ids"] if valid else []
+        encoded = encode_documents(tokenizer.backend_tokenizer, valid, boundaries)
         if len(valid) != len(encoded):
             raise ValueError("Batch tokenization returned a different number of documents")
         ids = iter(encoded)
-        output = {"input_ids": [], "attention_mask": []}
-        for text in texts:
+        documents, rejected = [], []
+        for index, text in enumerate(texts):
             if isinstance(text, str) and text:
-                row = _finish_text_ids(next(ids), eos_id, max_length, append_eos, truncate)
+                documents.append(_finish_text_ids(next(ids), eos_id, max_length, append_eos, truncate))
             else:
-                row = build_rejection_row()
-            for key in output:
-                output[key].append(row[key])
-        return output
+                documents.append(build_rejection_row()["input_ids"])
+                rejected.append(index)
+
+        # Even a batch of only rejected or zero-token rows must have the normal dataset types.
+        column = pa.array(documents, type=pa.list_(pa.int32()))
+        bits = np.ones(len(column.values), dtype=np.int8)
+        if rejected:
+            bits[column.offsets.to_numpy()[rejected]] = 0
+        masks = pa.ListArray.from_arrays(column.offsets, pa.array(bits))
+        return pa.table({"input_ids": column, "attention_mask": masks})
 
     return process_batch

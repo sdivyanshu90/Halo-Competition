@@ -1,0 +1,36 @@
+{
+  "base": {
+    "earlier_invoices": {
+      "decisions": 1296,
+      "correct": 932,
+      "wrong_approval": 162,
+      "invalid": 15,
+      "all_six": 94
+    },
+    "notes": {
+      "examples": 24,
+      "exact_programs": 5,
+      "exact_result": 8,
+      "equivalent": 7,
+      "exact_witness": 5,
+      "invalid": 0
+    }
+  },
+  "adapter": {
+    "earlier_invoices": {
+      "decisions": 1296,
+      "correct": 1296,
+      "wrong_approval": 0,
+      "invalid": 0,
+      "all_six": 216
+    },
+    "notes": {
+      "examples": 24,
+      "exact_programs": 24,
+      "exact_result": 24,
+      "equivalent": 7,
+      "exact_witness": 17,
+      "invalid": 0
+    }
+  }
+}

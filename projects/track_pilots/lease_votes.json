@@ -1,0 +1,893 @@
+[
+  {
+    "case": "reward-panel/0/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 45,
+      "valid_for_minutes": 42
+    },
+    "action": "lookup",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/0/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 45,
+      "valid_for_minutes": 42
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/0/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 45,
+      "valid_for_minutes": 42
+    },
+    "action": "escalate",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/0/2",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 39,
+      "valid_for_minutes": 42
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/0/2",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 39,
+      "valid_for_minutes": 42
+    },
+    "action": "retry",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/0/2",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 39,
+      "valid_for_minutes": 42
+    },
+    "action": "escalate",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/0/4",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 42,
+      "valid_for_minutes": 42
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/0/4",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 42,
+      "valid_for_minutes": 42
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/0/4",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 42,
+      "valid_for_minutes": 42
+    },
+    "action": "escalate",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/0/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 39,
+      "valid_for_minutes": 42
+    },
+    "action": "lookup",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/0/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 39,
+      "valid_for_minutes": 42
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/0/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 39,
+      "valid_for_minutes": 42
+    },
+    "action": "escalate",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/0/3",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 30,
+      "valid_for_minutes": 42
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/0/3",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 30,
+      "valid_for_minutes": 42
+    },
+    "action": "retry",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/0/3",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 30,
+      "valid_for_minutes": 42
+    },
+    "action": "escalate",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/0/5",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 39,
+      "valid_for_minutes": 42
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/0/5",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 39,
+      "valid_for_minutes": 42
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/0/5",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 39,
+      "valid_for_minutes": 42
+    },
+    "action": "escalate",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/1/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 67,
+      "valid_for_minutes": 63
+    },
+    "action": "lookup",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/1/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 67,
+      "valid_for_minutes": 63
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/1/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 67,
+      "valid_for_minutes": 63
+    },
+    "action": "escalate",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/1/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 59,
+      "valid_for_minutes": 63
+    },
+    "action": "lookup",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/1/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 59,
+      "valid_for_minutes": 63
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/1/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 59,
+      "valid_for_minutes": 63
+    },
+    "action": "escalate",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/1/2",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 59,
+      "valid_for_minutes": 63
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/1/2",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 59,
+      "valid_for_minutes": 63
+    },
+    "action": "retry",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/1/2",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 59,
+      "valid_for_minutes": 63
+    },
+    "action": "escalate",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/1/3",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 47,
+      "valid_for_minutes": 63
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/1/3",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 47,
+      "valid_for_minutes": 63
+    },
+    "action": "retry",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/1/3",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 47,
+      "valid_for_minutes": 63
+    },
+    "action": "escalate",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/1/4",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 63,
+      "valid_for_minutes": 63
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/1/4",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 63,
+      "valid_for_minutes": 63
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/1/4",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 63,
+      "valid_for_minutes": 63
+    },
+    "action": "escalate",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/1/5",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 59,
+      "valid_for_minutes": 63
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/1/5",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 59,
+      "valid_for_minutes": 63
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/1/5",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 59,
+      "valid_for_minutes": 63
+    },
+    "action": "escalate",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/2/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 12,
+      "valid_for_minutes": 11
+    },
+    "action": "lookup",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/2/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 12,
+      "valid_for_minutes": 11
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/2/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 12,
+      "valid_for_minutes": 11
+    },
+    "action": "escalate",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/2/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 10,
+      "valid_for_minutes": 11
+    },
+    "action": "lookup",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/2/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 10,
+      "valid_for_minutes": 11
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/2/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 10,
+      "valid_for_minutes": 11
+    },
+    "action": "escalate",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/2/2",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 10,
+      "valid_for_minutes": 11
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/2/2",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 10,
+      "valid_for_minutes": 11
+    },
+    "action": "retry",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/2/2",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 10,
+      "valid_for_minutes": 11
+    },
+    "action": "escalate",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/2/3",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 7,
+      "valid_for_minutes": 11
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/2/3",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 7,
+      "valid_for_minutes": 11
+    },
+    "action": "retry",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/2/3",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 7,
+      "valid_for_minutes": 11
+    },
+    "action": "escalate",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/2/4",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 11,
+      "valid_for_minutes": 11
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/2/4",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 11,
+      "valid_for_minutes": 11
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/2/4",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": true,
+      "age_minutes": 11,
+      "valid_for_minutes": 11
+    },
+    "action": "escalate",
+    "accepted": 1
+  },
+  {
+    "case": "reward-panel/2/5",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 10,
+      "valid_for_minutes": 11
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/2/5",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 10,
+      "valid_for_minutes": 11
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "reward-panel/2/5",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 10,
+      "valid_for_minutes": 11
+    },
+    "action": "escalate",
+    "accepted": 1
+  },
+  {
+    "case": "cube/0/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 51,
+      "valid_for_minutes": 52
+    },
+    "action": "lookup",
+    "accepted": 1
+  },
+  {
+    "case": "cube/0/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 51,
+      "valid_for_minutes": 52
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "cube/0/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 51,
+      "valid_for_minutes": 52
+    },
+    "action": "escalate",
+    "accepted": 0
+  },
+  {
+    "case": "cube/0/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 36,
+      "valid_for_minutes": 38
+    },
+    "action": "lookup",
+    "accepted": 1
+  },
+  {
+    "case": "cube/0/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 36,
+      "valid_for_minutes": 38
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "cube/0/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 36,
+      "valid_for_minutes": 38
+    },
+    "action": "escalate",
+    "accepted": 0
+  },
+  {
+    "case": "cube/0/2",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 50,
+      "valid_for_minutes": 53
+    },
+    "action": "lookup",
+    "accepted": 1
+  },
+  {
+    "case": "cube/0/2",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 50,
+      "valid_for_minutes": 53
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "cube/0/2",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": false,
+      "age_minutes": 50,
+      "valid_for_minutes": 53
+    },
+    "action": "escalate",
+    "accepted": 0
+  },
+  {
+    "case": "cube/1/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 15,
+      "valid_for_minutes": 15
+    },
+    "action": "lookup",
+    "accepted": 1
+  },
+  {
+    "case": "cube/1/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 15,
+      "valid_for_minutes": 15
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "cube/1/0",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 15,
+      "valid_for_minutes": 15
+    },
+    "action": "escalate",
+    "accepted": 0
+  },
+  {
+    "case": "cube/1/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 37,
+      "valid_for_minutes": 36
+    },
+    "action": "lookup",
+    "accepted": 1
+  },
+  {
+    "case": "cube/1/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 37,
+      "valid_for_minutes": 36
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "cube/1/1",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 37,
+      "valid_for_minutes": 36
+    },
+    "action": "escalate",
+    "accepted": 0
+  },
+  {
+    "case": "cube/1/2",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 18,
+      "valid_for_minutes": 16
+    },
+    "action": "lookup",
+    "accepted": 1
+  },
+  {
+    "case": "cube/1/2",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 18,
+      "valid_for_minutes": 16
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "cube/1/2",
+    "state": {
+      "lookup_available": true,
+      "deduplicates": true,
+      "age_minutes": 18,
+      "valid_for_minutes": 16
+    },
+    "action": "escalate",
+    "accepted": 0
+  },
+  {
+    "case": "cube/2/0",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 12,
+      "valid_for_minutes": 12
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "cube/2/0",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 12,
+      "valid_for_minutes": 12
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "cube/2/0",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 12,
+      "valid_for_minutes": 12
+    },
+    "action": "escalate",
+    "accepted": 1
+  },
+  {
+    "case": "cube/2/1",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 29,
+      "valid_for_minutes": 28
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "cube/2/1",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 29,
+      "valid_for_minutes": 28
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "cube/2/1",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 29,
+      "valid_for_minutes": 28
+    },
+    "action": "escalate",
+    "accepted": 1
+  },
+  {
+    "case": "cube/2/2",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 77,
+      "valid_for_minutes": 75
+    },
+    "action": "lookup",
+    "accepted": 0
+  },
+  {
+    "case": "cube/2/2",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 77,
+      "valid_for_minutes": 75
+    },
+    "action": "retry",
+    "accepted": 0
+  },
+  {
+    "case": "cube/2/2",
+    "state": {
+      "lookup_available": false,
+      "deduplicates": false,
+      "age_minutes": 77,
+      "valid_for_minutes": 75
+    },
+    "action": "escalate",
+    "accepted": 1
+  }
+]

@@ -97,6 +97,9 @@ def replay(directory, tokenizer_dir, stock_path):
             result = []
             for start in range(0, len(rows), 64):
                 batch = encode_batch({"text": rows[start:start + 64]})
+                if hasattr(batch, "to_pylist"):
+                    result.extend(batch.to_pylist())
+                    continue
                 result.extend(dict(zip(batch, values)) for values in zip(*batch.values(), strict=True))
             return result
 

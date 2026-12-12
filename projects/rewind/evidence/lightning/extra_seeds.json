@@ -1,0 +1,10971 @@
+{
+  "split": "test",
+  "revision": "a9904d24bcc1d289a1950fa9d2b978c47cf903b9",
+  "model": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+  "steps": 480,
+  "train_worlds": 96,
+  "worlds": 12,
+  "base": [
+    {
+      "id": "f6194ac3c1f7",
+      "seed": 92357,
+      "group": 0,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        24.375,
+        21.375,
+        23.0,
+        18.375
+      ]
+    },
+    {
+      "id": "6d7d330c9cbe",
+      "seed": 92357,
+      "group": 0,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.625,
+        24.25,
+        24.125,
+        19.25
+      ]
+    },
+    {
+      "id": "c372559fdd24",
+      "seed": 92357,
+      "group": 0,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.0,
+        18.875,
+        25.125,
+        17.5
+      ]
+    },
+    {
+      "id": "054730d9e672",
+      "seed": 92357,
+      "group": 0,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.75,
+        21.625,
+        24.375,
+        22.0
+      ]
+    },
+    {
+      "id": "70783c9c4889",
+      "seed": 92357,
+      "group": 0,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.875,
+        21.5,
+        23.375,
+        21.75
+      ]
+    },
+    {
+      "id": "d00b6e4b1550",
+      "seed": 92357,
+      "group": 0,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.5,
+        22.625,
+        24.75,
+        19.875
+      ]
+    },
+    {
+      "id": "3785efb5790c",
+      "seed": 92357,
+      "group": 0,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.125,
+        24.625,
+        23.25,
+        18.625
+      ]
+    },
+    {
+      "id": "b2a11ca51522",
+      "seed": 92357,
+      "group": 0,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.75,
+        20.875,
+        24.25,
+        19.75
+      ]
+    },
+    {
+      "id": "a4879f59fe24",
+      "seed": 92357,
+      "group": 0,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        21.5,
+        20.5,
+        24.125,
+        18.75
+      ]
+    },
+    {
+      "id": "bb0d21786cc7",
+      "seed": 92357,
+      "group": 0,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        19.625,
+        25.375,
+        18.25
+      ]
+    },
+    {
+      "id": "5bc5f8d82700",
+      "seed": 92357,
+      "group": 1,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.75,
+        21.875,
+        24.5,
+        19.125
+      ]
+    },
+    {
+      "id": "d38b8c96d871",
+      "seed": 92357,
+      "group": 1,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.125,
+        22.75,
+        24.625,
+        19.5
+      ]
+    },
+    {
+      "id": "42231a1ed7c2",
+      "seed": 92357,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.625,
+        20.5,
+        25.5,
+        18.375
+      ]
+    },
+    {
+      "id": "31c1a9fa6dff",
+      "seed": 92357,
+      "group": 1,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        21.25,
+        23.625,
+        24.125,
+        19.0
+      ]
+    },
+    {
+      "id": "28fad268eb77",
+      "seed": 92357,
+      "group": 1,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.5,
+        21.5,
+        23.625,
+        18.375
+      ]
+    },
+    {
+      "id": "72a3a0cea1ce",
+      "seed": 92357,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.875,
+        21.875,
+        25.25,
+        18.0
+      ]
+    },
+    {
+      "id": "aef62a9586b0",
+      "seed": 92357,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.25,
+        25.0,
+        21.0,
+        17.5
+      ]
+    },
+    {
+      "id": "7700cb7111b1",
+      "seed": 92357,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.625,
+        24.625,
+        19.625,
+        17.0
+      ]
+    },
+    {
+      "id": "e97f8d1ac209",
+      "seed": 92357,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        20.0,
+        25.5,
+        17.625
+      ]
+    },
+    {
+      "id": "46b1c09638e9",
+      "seed": 92357,
+      "group": 1,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.375,
+        23.125,
+        23.25,
+        21.5
+      ]
+    },
+    {
+      "id": "08a705be63f9",
+      "seed": 92357,
+      "group": 1,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        23.75,
+        22.0,
+        22.875,
+        18.375
+      ]
+    },
+    {
+      "id": "f93657e2212b",
+      "seed": 92357,
+      "group": 2,
+      "expected": "D",
+      "predicted": "A",
+      "scores": [
+        23.75,
+        22.875,
+        23.5,
+        22.0
+      ]
+    },
+    {
+      "id": "f89c7ca5261c",
+      "seed": 92357,
+      "group": 2,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.625,
+        23.625,
+        24.125,
+        22.0
+      ]
+    },
+    {
+      "id": "3aab1aaa8775",
+      "seed": 92357,
+      "group": 2,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        23.0,
+        22.625,
+        24.375,
+        19.125
+      ]
+    },
+    {
+      "id": "96d1ceeaf113",
+      "seed": 92357,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.125,
+        20.5,
+        24.875,
+        18.125
+      ]
+    },
+    {
+      "id": "f3f753b887ac",
+      "seed": 92357,
+      "group": 2,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        21.5,
+        22.25,
+        23.875,
+        19.25
+      ]
+    },
+    {
+      "id": "07130a239b59",
+      "seed": 92357,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        23.75,
+        24.125,
+        23.125,
+        18.25
+      ]
+    },
+    {
+      "id": "c2b647ea6a0c",
+      "seed": 92357,
+      "group": 2,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.125,
+        23.25,
+        23.875,
+        19.25
+      ]
+    },
+    {
+      "id": "b220f12a785d",
+      "seed": 92357,
+      "group": 2,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        23.0,
+        22.25,
+        24.125,
+        19.125
+      ]
+    },
+    {
+      "id": "1c1ebf172999",
+      "seed": 92357,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.5,
+        19.875,
+        25.125,
+        18.0
+      ]
+    },
+    {
+      "id": "3b355a0d014b",
+      "seed": 92357,
+      "group": 2,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.0,
+        22.125,
+        24.5,
+        18.25
+      ]
+    },
+    {
+      "id": "e2b9eed1174c",
+      "seed": 92357,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.375,
+        25.0,
+        23.875,
+        18.125
+      ]
+    },
+    {
+      "id": "3f60f4b16365",
+      "seed": 92357,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.5,
+        20.375,
+        25.75,
+        18.25
+      ]
+    },
+    {
+      "id": "8480d8c9a94c",
+      "seed": 92357,
+      "group": 3,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        22.125,
+        23.125,
+        23.25,
+        18.625
+      ]
+    },
+    {
+      "id": "c19d91e8e7a0",
+      "seed": 92357,
+      "group": 3,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.125,
+        23.0,
+        23.625,
+        20.25
+      ]
+    },
+    {
+      "id": "10e5e0db2011",
+      "seed": 92357,
+      "group": 3,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.625,
+        21.25,
+        24.25,
+        20.375
+      ]
+    },
+    {
+      "id": "4f4b5b521b68",
+      "seed": 92357,
+      "group": 3,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.125,
+        19.5,
+        24.5,
+        17.625
+      ]
+    },
+    {
+      "id": "fd6b14b50e9c",
+      "seed": 92357,
+      "group": 3,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        23.375,
+        22.25,
+        23.625,
+        18.75
+      ]
+    },
+    {
+      "id": "1b39e4c23cd5",
+      "seed": 92357,
+      "group": 3,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        24.625,
+        22.125,
+        23.5,
+        18.0
+      ]
+    },
+    {
+      "id": "aa45f4ce20be",
+      "seed": 92357,
+      "group": 3,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.5,
+        24.875,
+        21.875,
+        16.5
+      ]
+    },
+    {
+      "id": "9200029e22a5",
+      "seed": 92357,
+      "group": 3,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.125,
+        19.25,
+        26.0,
+        17.75
+      ]
+    },
+    {
+      "id": "8c9c0cb80999",
+      "seed": 92357,
+      "group": 4,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.625,
+        22.25,
+        24.75,
+        19.5
+      ]
+    },
+    {
+      "id": "769e8bcf3879",
+      "seed": 92357,
+      "group": 4,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.25,
+        22.875,
+        25.125,
+        20.25
+      ]
+    },
+    {
+      "id": "3832ebb3fffe",
+      "seed": 92357,
+      "group": 4,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        22.25,
+        22.5,
+        24.875,
+        19.0
+      ]
+    },
+    {
+      "id": "4dc301baddd5",
+      "seed": 92357,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.75,
+        20.5,
+        25.625,
+        18.0
+      ]
+    },
+    {
+      "id": "d1748aa6ea34",
+      "seed": 92357,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        23.0,
+        24.375,
+        21.75,
+        17.25
+      ]
+    },
+    {
+      "id": "7d3ad7bcde5f",
+      "seed": 92357,
+      "group": 4,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.875,
+        22.375,
+        22.875,
+        20.25
+      ]
+    },
+    {
+      "id": "c2b7aef2bec2",
+      "seed": 92357,
+      "group": 4,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        23.125,
+        21.875,
+        24.625,
+        18.75
+      ]
+    },
+    {
+      "id": "32eb67573ed3",
+      "seed": 92357,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.375,
+        18.875,
+        24.25,
+        17.875
+      ]
+    },
+    {
+      "id": "256454b57b42",
+      "seed": 92357,
+      "group": 4,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        21.25,
+        23.25,
+        22.75,
+        19.25
+      ]
+    },
+    {
+      "id": "84cdd8d41a96",
+      "seed": 92357,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        20.0,
+        24.75,
+        18.125
+      ]
+    },
+    {
+      "id": "5fb4f6a7fb1b",
+      "seed": 92357,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.875,
+        24.125,
+        18.5,
+        17.25
+      ]
+    },
+    {
+      "id": "c87b628c5301",
+      "seed": 92357,
+      "group": 4,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.625,
+        22.875,
+        23.0,
+        21.5
+      ]
+    },
+    {
+      "id": "e54808279d48",
+      "seed": 92357,
+      "group": 4,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.25,
+        22.125,
+        22.5,
+        20.125
+      ]
+    },
+    {
+      "id": "8065f861a516",
+      "seed": 92357,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.125,
+        22.0,
+        25.875,
+        18.125
+      ]
+    },
+    {
+      "id": "d9183c03cd87",
+      "seed": 92357,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.125,
+        24.875,
+        23.25,
+        18.75
+      ]
+    },
+    {
+      "id": "6f0d43929404",
+      "seed": 92357,
+      "group": 5,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.75,
+        22.875,
+        24.125,
+        21.25
+      ]
+    },
+    {
+      "id": "2b1e8b37fcac",
+      "seed": 92357,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.5,
+        24.875,
+        23.625,
+        16.75
+      ]
+    },
+    {
+      "id": "2484b5bd7e45",
+      "seed": 92357,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.125,
+        20.0,
+        25.5,
+        17.125
+      ]
+    },
+    {
+      "id": "4ccb0464a78f",
+      "seed": 92357,
+      "group": 5,
+      "expected": "A",
+      "predicted": "B",
+      "scores": [
+        21.25,
+        23.625,
+        23.5,
+        19.0
+      ]
+    },
+    {
+      "id": "6b2e9ec83c5d",
+      "seed": 92357,
+      "group": 5,
+      "expected": "D",
+      "predicted": "A",
+      "scores": [
+        24.375,
+        22.625,
+        23.25,
+        20.5
+      ]
+    },
+    {
+      "id": "67cb3a5083e3",
+      "seed": 92357,
+      "group": 5,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        23.625,
+        23.25,
+        24.0,
+        19.125
+      ]
+    },
+    {
+      "id": "a1b4e948fe71",
+      "seed": 92357,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.5,
+        25.375,
+        19.875,
+        16.875
+      ]
+    },
+    {
+      "id": "e2e573c30dbb",
+      "seed": 92357,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        21.875,
+        20.375,
+        21.375,
+        23.75
+      ]
+    },
+    {
+      "id": "6da230d840c4",
+      "seed": 92357,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.5,
+        19.625,
+        25.625,
+        18.0
+      ]
+    },
+    {
+      "id": "24d78c46925b",
+      "seed": 92357,
+      "group": 6,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        24.0,
+        21.125,
+        25.125,
+        18.25
+      ]
+    },
+    {
+      "id": "2350142f537d",
+      "seed": 92357,
+      "group": 6,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        23.125,
+        24.375,
+        23.625,
+        21.5
+      ]
+    },
+    {
+      "id": "1018c867debc",
+      "seed": 92357,
+      "group": 6,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.25,
+        24.375,
+        23.0,
+        19.625
+      ]
+    },
+    {
+      "id": "60b3104982c1",
+      "seed": 92357,
+      "group": 6,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        24.5,
+        20.75,
+        20.5,
+        19.375
+      ]
+    },
+    {
+      "id": "7a77f7b34bd9",
+      "seed": 92357,
+      "group": 6,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.75,
+        22.375,
+        24.125,
+        22.125
+      ]
+    },
+    {
+      "id": "d6f4ac1e43a7",
+      "seed": 92357,
+      "group": 6,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.125,
+        22.75,
+        24.5,
+        19.125
+      ]
+    },
+    {
+      "id": "b2c88d15f93c",
+      "seed": 92357,
+      "group": 6,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.875,
+        23.0,
+        25.5,
+        18.875
+      ]
+    },
+    {
+      "id": "b5c54e8435c8",
+      "seed": 92357,
+      "group": 6,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.625,
+        22.125,
+        25.0,
+        21.75
+      ]
+    },
+    {
+      "id": "75645f309846",
+      "seed": 92357,
+      "group": 6,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.25,
+        25.5,
+        18.5,
+        17.25
+      ]
+    },
+    {
+      "id": "8650a00e77bf",
+      "seed": 92357,
+      "group": 7,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        22.25,
+        22.625,
+        21.75,
+        17.875
+      ]
+    },
+    {
+      "id": "2f5ad9997d5f",
+      "seed": 92357,
+      "group": 7,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.0,
+        23.0,
+        24.0,
+        18.625
+      ]
+    },
+    {
+      "id": "6d7f32b30fde",
+      "seed": 92357,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.375,
+        19.375,
+        24.375,
+        17.5
+      ]
+    },
+    {
+      "id": "b73032176819",
+      "seed": 92357,
+      "group": 7,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.0,
+        21.875,
+        24.125,
+        18.875
+      ]
+    },
+    {
+      "id": "c08cb0a5a271",
+      "seed": 92357,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.875,
+        20.875,
+        24.875,
+        17.875
+      ]
+    },
+    {
+      "id": "3ae599716602",
+      "seed": 92357,
+      "group": 7,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        22.5,
+        23.5,
+        23.875,
+        20.0
+      ]
+    },
+    {
+      "id": "9a729c67ef89",
+      "seed": 92357,
+      "group": 7,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        23.75,
+        22.125,
+        23.875,
+        19.375
+      ]
+    },
+    {
+      "id": "cf2daba9cede",
+      "seed": 92357,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.75,
+        21.75,
+        25.0,
+        17.25
+      ]
+    },
+    {
+      "id": "1b3f7fbc09fc",
+      "seed": 92357,
+      "group": 7,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        20.875,
+        23.625,
+        23.875,
+        19.375
+      ]
+    },
+    {
+      "id": "b647aadc040c",
+      "seed": 92357,
+      "group": 7,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.875,
+        23.0,
+        24.25,
+        19.875
+      ]
+    },
+    {
+      "id": "718b08429855",
+      "seed": 92357,
+      "group": 7,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        19.75,
+        22.125,
+        23.875,
+        18.375
+      ]
+    },
+    {
+      "id": "02336a6ffc5e",
+      "seed": 92357,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.875,
+        22.375,
+        25.25,
+        18.0
+      ]
+    },
+    {
+      "id": "e791a27ec058",
+      "seed": 92357,
+      "group": 8,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        20.75,
+        23.875,
+        23.625,
+        19.25
+      ]
+    },
+    {
+      "id": "0b20fcbb36aa",
+      "seed": 92357,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.0,
+        25.375,
+        22.625,
+        18.625
+      ]
+    },
+    {
+      "id": "7dd0a502ee76",
+      "seed": 92357,
+      "group": 8,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        19.0,
+        21.75,
+        24.5,
+        20.5
+      ]
+    },
+    {
+      "id": "5973fbd85dcd",
+      "seed": 92357,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.125,
+        21.375,
+        25.25,
+        17.5
+      ]
+    },
+    {
+      "id": "176e232a28c9",
+      "seed": 92357,
+      "group": 8,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        21.25,
+        24.75,
+        23.375,
+        20.125
+      ]
+    },
+    {
+      "id": "a986bad4825c",
+      "seed": 92357,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.625,
+        25.125,
+        19.875,
+        17.625
+      ]
+    },
+    {
+      "id": "9ee339228687",
+      "seed": 92357,
+      "group": 8,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.25,
+        21.625,
+        24.375,
+        19.625
+      ]
+    },
+    {
+      "id": "2b87ff47b799",
+      "seed": 92357,
+      "group": 8,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        24.0,
+        21.25,
+        22.375,
+        17.125
+      ]
+    },
+    {
+      "id": "3e8ae93cf80b",
+      "seed": 92357,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.0,
+        25.25,
+        20.625,
+        17.375
+      ]
+    },
+    {
+      "id": "57cf5e785e0c",
+      "seed": 92357,
+      "group": 8,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.625,
+        22.5,
+        24.25,
+        20.625
+      ]
+    },
+    {
+      "id": "29df7551c16a",
+      "seed": 92357,
+      "group": 8,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.375,
+        22.75,
+        24.625,
+        22.125
+      ]
+    },
+    {
+      "id": "f3bcae31ab19",
+      "seed": 92357,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.0,
+        20.375,
+        25.375,
+        17.875
+      ]
+    },
+    {
+      "id": "e8ddd550ac16",
+      "seed": 92357,
+      "group": 9,
+      "expected": "D",
+      "predicted": "A",
+      "scores": [
+        23.375,
+        23.125,
+        23.125,
+        19.75
+      ]
+    },
+    {
+      "id": "4238a511322f",
+      "seed": 92357,
+      "group": 9,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        23.75,
+        22.875,
+        23.25,
+        18.625
+      ]
+    },
+    {
+      "id": "133b89dea187",
+      "seed": 92357,
+      "group": 9,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.375,
+        20.625,
+        25.625,
+        18.25
+      ]
+    },
+    {
+      "id": "b203cf2881b1",
+      "seed": 92357,
+      "group": 9,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.625,
+        24.875,
+        22.75,
+        19.375
+      ]
+    },
+    {
+      "id": "e8a03c45856f",
+      "seed": 92357,
+      "group": 9,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        23.75,
+        21.125,
+        22.875,
+        17.25
+      ]
+    },
+    {
+      "id": "8812353fb7e4",
+      "seed": 92357,
+      "group": 9,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        19.625,
+        20.625,
+        25.125,
+        17.5
+      ]
+    },
+    {
+      "id": "2ff0be753714",
+      "seed": 92357,
+      "group": 9,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.75,
+        18.875,
+        25.125,
+        17.375
+      ]
+    },
+    {
+      "id": "7ec0b296af7c",
+      "seed": 92357,
+      "group": 10,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        24.25,
+        21.75,
+        23.125,
+        18.375
+      ]
+    },
+    {
+      "id": "350bee3ed247",
+      "seed": 92357,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.0,
+        25.375,
+        19.125,
+        16.875
+      ]
+    },
+    {
+      "id": "68babda49a63",
+      "seed": 92357,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        18.75,
+        25.625,
+        17.75
+      ]
+    },
+    {
+      "id": "4c7106a0d497",
+      "seed": 92357,
+      "group": 10,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.5,
+        22.625,
+        24.125,
+        21.75
+      ]
+    },
+    {
+      "id": "a343d7acf596",
+      "seed": 92357,
+      "group": 10,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.875,
+        22.625,
+        24.5,
+        18.5
+      ]
+    },
+    {
+      "id": "dc141a83c519",
+      "seed": 92357,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.5,
+        21.375,
+        25.625,
+        17.875
+      ]
+    },
+    {
+      "id": "69cae898e0fb",
+      "seed": 92357,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.75,
+        23.875,
+        23.75,
+        18.875
+      ]
+    },
+    {
+      "id": "c158ee809f6f",
+      "seed": 92357,
+      "group": 10,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.125,
+        22.0,
+        24.5,
+        20.5
+      ]
+    },
+    {
+      "id": "d3c3dd785ee5",
+      "seed": 92357,
+      "group": 10,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.75,
+        22.125,
+        24.125,
+        22.125
+      ]
+    },
+    {
+      "id": "fcec02167657",
+      "seed": 92357,
+      "group": 10,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.375,
+        23.125,
+        24.625,
+        21.25
+      ]
+    },
+    {
+      "id": "b19b154aaae1",
+      "seed": 92357,
+      "group": 10,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.75,
+        20.625,
+        24.375,
+        19.0
+      ]
+    },
+    {
+      "id": "16654ecc64a1",
+      "seed": 92357,
+      "group": 10,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        21.75,
+        22.625,
+        25.125,
+        19.5
+      ]
+    },
+    {
+      "id": "a42a756162fc",
+      "seed": 92357,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.5,
+        21.125,
+        25.5,
+        18.25
+      ]
+    },
+    {
+      "id": "2ac0d3fbecbc",
+      "seed": 92357,
+      "group": 11,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        22.0,
+        24.375,
+        24.125,
+        18.75
+      ]
+    },
+    {
+      "id": "847f766b006e",
+      "seed": 92357,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.125,
+        24.375,
+        24.0,
+        18.25
+      ]
+    },
+    {
+      "id": "ce55a797523d",
+      "seed": 92357,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.375,
+        19.875,
+        24.875,
+        17.75
+      ]
+    },
+    {
+      "id": "2b5977bfc75b",
+      "seed": 92357,
+      "group": 11,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.75,
+        22.75,
+        24.625,
+        20.875
+      ]
+    },
+    {
+      "id": "500be986adb7",
+      "seed": 92357,
+      "group": 11,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.5,
+        21.25,
+        23.75,
+        18.25
+      ]
+    },
+    {
+      "id": "e7ae1749a48b",
+      "seed": 92357,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.0,
+        22.25,
+        25.25,
+        18.125
+      ]
+    },
+    {
+      "id": "a2347423d745",
+      "seed": 92357,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.375,
+        24.5,
+        20.375,
+        17.25
+      ]
+    },
+    {
+      "id": "47574938b889",
+      "seed": 92357,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        21.75,
+        22.25,
+        25.0,
+        17.875
+      ]
+    },
+    {
+      "id": "376badb9f6fc",
+      "seed": 92357,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.625,
+        24.25,
+        21.25,
+        18.0
+      ]
+    },
+    {
+      "id": "bad5b7c37e9b",
+      "seed": 92357,
+      "group": 11,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        24.25,
+        22.25,
+        20.75,
+        21.0
+      ]
+    },
+    {
+      "id": "6092f2c4bd7c",
+      "seed": 92357,
+      "group": 11,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.375,
+        22.75,
+        23.0,
+        22.375
+      ]
+    },
+    {
+      "id": "3483016b42fc",
+      "seed": 92357,
+      "group": 11,
+      "expected": "D",
+      "predicted": "A",
+      "scores": [
+        23.25,
+        21.5,
+        21.875,
+        21.75
+      ]
+    },
+    {
+      "id": "f0b6b5f8eb88",
+      "seed": 92173,
+      "group": 0,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        21.125,
+        21.0,
+        25.375,
+        17.5
+      ]
+    },
+    {
+      "id": "60d5277165b6",
+      "seed": 92173,
+      "group": 0,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        23.0,
+        22.625,
+        23.75,
+        19.5
+      ]
+    },
+    {
+      "id": "5ac61f2ae4e0",
+      "seed": 92173,
+      "group": 0,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        23.5,
+        22.125,
+        23.625,
+        22.0
+      ]
+    },
+    {
+      "id": "f34c8dfe399d",
+      "seed": 92173,
+      "group": 0,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.375,
+        21.625,
+        22.625,
+        18.625
+      ]
+    },
+    {
+      "id": "bf024f94d79e",
+      "seed": 92173,
+      "group": 0,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        23.875,
+        21.0,
+        21.25,
+        18.5
+      ]
+    },
+    {
+      "id": "d2751b84b89a",
+      "seed": 92173,
+      "group": 0,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.0,
+        24.125,
+        18.375,
+        16.625
+      ]
+    },
+    {
+      "id": "1311e0077efb",
+      "seed": 92173,
+      "group": 0,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.125,
+        22.625,
+        23.875,
+        22.625
+      ]
+    },
+    {
+      "id": "4b274238ff23",
+      "seed": 92173,
+      "group": 0,
+      "expected": "D",
+      "predicted": "A",
+      "scores": [
+        24.25,
+        21.75,
+        22.5,
+        22.25
+      ]
+    },
+    {
+      "id": "550e9c3d6ff4",
+      "seed": 92173,
+      "group": 0,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.375,
+        19.375,
+        24.875,
+        17.75
+      ]
+    },
+    {
+      "id": "ad8ff3b47643",
+      "seed": 92173,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.5,
+        22.625,
+        22.625,
+        17.875
+      ]
+    },
+    {
+      "id": "a09330d63394",
+      "seed": 92173,
+      "group": 1,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.0,
+        22.125,
+        25.0,
+        19.75
+      ]
+    },
+    {
+      "id": "3954b1766052",
+      "seed": 92173,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.625,
+        20.375,
+        25.0,
+        18.25
+      ]
+    },
+    {
+      "id": "43bb0a7c589a",
+      "seed": 92173,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.875,
+        21.375,
+        25.375,
+        17.125
+      ]
+    },
+    {
+      "id": "7852dbc10b06",
+      "seed": 92173,
+      "group": 1,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        24.25,
+        22.375,
+        23.625,
+        18.25
+      ]
+    },
+    {
+      "id": "5b2e587a62d0",
+      "seed": 92173,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.0,
+        24.875,
+        18.25,
+        16.0
+      ]
+    },
+    {
+      "id": "15f3787254b3",
+      "seed": 92173,
+      "group": 1,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        23.0,
+        23.25,
+        24.375,
+        20.0
+      ]
+    },
+    {
+      "id": "bea1a51241d8",
+      "seed": 92173,
+      "group": 1,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.0,
+        23.375,
+        24.0,
+        20.375
+      ]
+    },
+    {
+      "id": "d56208a8a79d",
+      "seed": 92173,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.5,
+        21.5,
+        24.875,
+        16.875
+      ]
+    },
+    {
+      "id": "8e765fd3eb2d",
+      "seed": 92173,
+      "group": 1,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        20.875,
+        23.875,
+        23.75,
+        20.375
+      ]
+    },
+    {
+      "id": "c6965d21444f",
+      "seed": 92173,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        22.375,
+        24.75,
+        23.125,
+        19.25
+      ]
+    },
+    {
+      "id": "01da7754baee",
+      "seed": 92173,
+      "group": 1,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.375,
+        22.875,
+        24.375,
+        20.25
+      ]
+    },
+    {
+      "id": "5a622a7c6e38",
+      "seed": 92173,
+      "group": 1,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.25,
+        22.875,
+        24.375,
+        18.75
+      ]
+    },
+    {
+      "id": "659764fb9e64",
+      "seed": 92173,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.875,
+        22.25,
+        25.375,
+        18.25
+      ]
+    },
+    {
+      "id": "d01b9efda656",
+      "seed": 92173,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.5,
+        24.75,
+        20.125,
+        17.75
+      ]
+    },
+    {
+      "id": "b0da1e1098b9",
+      "seed": 92173,
+      "group": 2,
+      "expected": "A",
+      "predicted": "D",
+      "scores": [
+        22.0,
+        22.0,
+        23.0,
+        23.5
+      ]
+    },
+    {
+      "id": "4c4733fbd971",
+      "seed": 92173,
+      "group": 2,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        21.125,
+        22.25,
+        22.875,
+        23.25
+      ]
+    },
+    {
+      "id": "94ec392754cd",
+      "seed": 92173,
+      "group": 2,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        20.875,
+        24.875,
+        23.375,
+        19.0
+      ]
+    },
+    {
+      "id": "8f9bea7f2cab",
+      "seed": 92173,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.25,
+        25.375,
+        20.5,
+        17.125
+      ]
+    },
+    {
+      "id": "68a360970557",
+      "seed": 92173,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.25,
+        19.0,
+        25.375,
+        17.625
+      ]
+    },
+    {
+      "id": "8433f6223c71",
+      "seed": 92173,
+      "group": 2,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        23.875,
+        21.75,
+        24.0,
+        19.125
+      ]
+    },
+    {
+      "id": "adf82e304009",
+      "seed": 92173,
+      "group": 2,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.625,
+        22.5,
+        24.25,
+        21.5
+      ]
+    },
+    {
+      "id": "f7613d499cfd",
+      "seed": 92173,
+      "group": 2,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        21.0,
+        22.375,
+        24.625,
+        18.875
+      ]
+    },
+    {
+      "id": "912365733732",
+      "seed": 92173,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.375,
+        20.0,
+        25.5,
+        18.75
+      ]
+    },
+    {
+      "id": "3d4e93b9bad0",
+      "seed": 92173,
+      "group": 2,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.625,
+        22.0,
+        23.0,
+        22.625
+      ]
+    },
+    {
+      "id": "6df8f72c8a60",
+      "seed": 92173,
+      "group": 3,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        22.875,
+        23.875,
+        23.25,
+        18.25
+      ]
+    },
+    {
+      "id": "8d67404022bf",
+      "seed": 92173,
+      "group": 3,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.875,
+        21.625,
+        25.75,
+        18.375
+      ]
+    },
+    {
+      "id": "95e92f745bad",
+      "seed": 92173,
+      "group": 3,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        24.0,
+        22.25,
+        22.75,
+        21.5
+      ]
+    },
+    {
+      "id": "0baec7d4a531",
+      "seed": 92173,
+      "group": 3,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        21.5,
+        20.375,
+        21.875,
+        23.75
+      ]
+    },
+    {
+      "id": "b9a9a6152377",
+      "seed": 92173,
+      "group": 3,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.375,
+        21.125,
+        24.5,
+        21.625
+      ]
+    },
+    {
+      "id": "3d488344385c",
+      "seed": 92173,
+      "group": 3,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        21.0,
+        22.375,
+        24.875,
+        17.75
+      ]
+    },
+    {
+      "id": "a604b67fe510",
+      "seed": 92173,
+      "group": 3,
+      "expected": "A",
+      "predicted": "B",
+      "scores": [
+        21.375,
+        24.5,
+        24.125,
+        21.5
+      ]
+    },
+    {
+      "id": "3fbc5ec8ab58",
+      "seed": 92173,
+      "group": 3,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.25,
+        23.375,
+        24.0,
+        21.125
+      ]
+    },
+    {
+      "id": "160bef749906",
+      "seed": 92173,
+      "group": 3,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.75,
+        25.25,
+        18.75,
+        16.875
+      ]
+    },
+    {
+      "id": "e8a732949111",
+      "seed": 92173,
+      "group": 4,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.625,
+        23.625,
+        23.875,
+        18.875
+      ]
+    },
+    {
+      "id": "f5923f8377dd",
+      "seed": 92173,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.25,
+        20.625,
+        25.0,
+        17.25
+      ]
+    },
+    {
+      "id": "88520228bb0c",
+      "seed": 92173,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.625,
+        24.5,
+        20.0,
+        17.375
+      ]
+    },
+    {
+      "id": "24c9b408d6f7",
+      "seed": 92173,
+      "group": 4,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.375,
+        23.375,
+        24.0,
+        20.25
+      ]
+    },
+    {
+      "id": "8ad6565d5dda",
+      "seed": 92173,
+      "group": 4,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        21.75,
+        23.875,
+        23.25,
+        21.125
+      ]
+    },
+    {
+      "id": "a6ae55e4c4b7",
+      "seed": 92173,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.375,
+        25.375,
+        18.625,
+        16.5
+      ]
+    },
+    {
+      "id": "4fe4d9f1a24f",
+      "seed": 92173,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.125,
+        20.5,
+        25.625,
+        17.75
+      ]
+    },
+    {
+      "id": "18fe32e62465",
+      "seed": 92173,
+      "group": 4,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        21.625,
+        24.0,
+        22.625,
+        20.5
+      ]
+    },
+    {
+      "id": "3723bb5436e8",
+      "seed": 92173,
+      "group": 4,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        19.875,
+        23.125,
+        24.375,
+        22.25
+      ]
+    },
+    {
+      "id": "f9420a55a274",
+      "seed": 92173,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.375,
+        23.25,
+        25.5,
+        18.0
+      ]
+    },
+    {
+      "id": "48f113560080",
+      "seed": 92173,
+      "group": 4,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.0,
+        23.625,
+        24.5,
+        19.875
+      ]
+    },
+    {
+      "id": "9bef9174868d",
+      "seed": 92173,
+      "group": 4,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        21.625,
+        24.625,
+        23.25,
+        20.875
+      ]
+    },
+    {
+      "id": "7c17e1ae4732",
+      "seed": 92173,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.0,
+        25.5,
+        21.875,
+        18.375
+      ]
+    },
+    {
+      "id": "3d2838d967fc",
+      "seed": 92173,
+      "group": 4,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.125,
+        21.75,
+        24.125,
+        20.125
+      ]
+    },
+    {
+      "id": "6c5a20ab7ee1",
+      "seed": 92173,
+      "group": 5,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.0,
+        21.5,
+        24.375,
+        17.625
+      ]
+    },
+    {
+      "id": "a11950a85e07",
+      "seed": 92173,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.75,
+        19.75,
+        25.5,
+        17.25
+      ]
+    },
+    {
+      "id": "4148cea53b29",
+      "seed": 92173,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.0,
+        25.125,
+        22.0,
+        18.375
+      ]
+    },
+    {
+      "id": "0cabf24ea7e3",
+      "seed": 92173,
+      "group": 5,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.5,
+        22.75,
+        23.875,
+        20.125
+      ]
+    },
+    {
+      "id": "de056439eb0d",
+      "seed": 92173,
+      "group": 5,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.5,
+        23.375,
+        23.75,
+        18.25
+      ]
+    },
+    {
+      "id": "c406524cc907",
+      "seed": 92173,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.875,
+        24.625,
+        21.75,
+        16.875
+      ]
+    },
+    {
+      "id": "8c3309104b2a",
+      "seed": 92173,
+      "group": 5,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.875,
+        23.375,
+        24.75,
+        19.5
+      ]
+    },
+    {
+      "id": "e35a93b3168e",
+      "seed": 92173,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        17.625,
+        18.625,
+        24.625,
+        17.375
+      ]
+    },
+    {
+      "id": "7861fce0f586",
+      "seed": 92173,
+      "group": 5,
+      "expected": "D",
+      "predicted": "A",
+      "scores": [
+        24.125,
+        23.0,
+        22.5,
+        19.5
+      ]
+    },
+    {
+      "id": "d6da957f299f",
+      "seed": 92173,
+      "group": 5,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.375,
+        24.0,
+        24.375,
+        20.625
+      ]
+    },
+    {
+      "id": "553b94512269",
+      "seed": 92173,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.25,
+        20.375,
+        25.25,
+        17.875
+      ]
+    },
+    {
+      "id": "30414526e580",
+      "seed": 92173,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.25,
+        24.875,
+        19.375,
+        17.5
+      ]
+    },
+    {
+      "id": "d5e04dd3d9e2",
+      "seed": 92173,
+      "group": 5,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        23.875,
+        21.5,
+        21.5,
+        19.875
+      ]
+    },
+    {
+      "id": "827d1ea46d69",
+      "seed": 92173,
+      "group": 6,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        23.25,
+        22.0,
+        24.125,
+        20.25
+      ]
+    },
+    {
+      "id": "e313a259f771",
+      "seed": 92173,
+      "group": 6,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.75,
+        22.25,
+        24.625,
+        21.625
+      ]
+    },
+    {
+      "id": "1fbb0e8a630d",
+      "seed": 92173,
+      "group": 6,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        23.75,
+        21.375,
+        23.375,
+        18.875
+      ]
+    },
+    {
+      "id": "2dec5a7ad6b9",
+      "seed": 92173,
+      "group": 6,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        19.5,
+        25.25,
+        17.5
+      ]
+    },
+    {
+      "id": "88fdbef926fa",
+      "seed": 92173,
+      "group": 6,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        22.5,
+        23.0,
+        24.375,
+        19.375
+      ]
+    },
+    {
+      "id": "bd28ae532243",
+      "seed": 92173,
+      "group": 6,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.875,
+        23.25,
+        24.0,
+        18.625
+      ]
+    },
+    {
+      "id": "e024542c7060",
+      "seed": 92173,
+      "group": 6,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.125,
+        24.875,
+        22.5,
+        17.0
+      ]
+    },
+    {
+      "id": "15e4f04abd5f",
+      "seed": 92173,
+      "group": 6,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        17.125,
+        18.5,
+        25.0,
+        17.125
+      ]
+    },
+    {
+      "id": "3181ace10b3f",
+      "seed": 92173,
+      "group": 7,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        22.625,
+        24.0,
+        24.0,
+        18.75
+      ]
+    },
+    {
+      "id": "4af7df482057",
+      "seed": 92173,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.0,
+        20.375,
+        25.625,
+        18.0
+      ]
+    },
+    {
+      "id": "a19182c7f222",
+      "seed": 92173,
+      "group": 7,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.875,
+        23.0,
+        23.375,
+        21.875
+      ]
+    },
+    {
+      "id": "a13bfe548941",
+      "seed": 92173,
+      "group": 7,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.125,
+        22.25,
+        24.75,
+        18.875
+      ]
+    },
+    {
+      "id": "e7cace161b3e",
+      "seed": 92173,
+      "group": 7,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        20.125,
+        22.875,
+        24.625,
+        18.375
+      ]
+    },
+    {
+      "id": "a6a4a562c101",
+      "seed": 92173,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.0,
+        19.375,
+        25.25,
+        18.5
+      ]
+    },
+    {
+      "id": "17ee13ec80a4",
+      "seed": 92173,
+      "group": 7,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        21.75,
+        21.875,
+        24.125,
+        19.875
+      ]
+    },
+    {
+      "id": "67003ffabb29",
+      "seed": 92173,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        21.375,
+        21.125,
+        24.875,
+        17.625
+      ]
+    },
+    {
+      "id": "b2a1ada38d23",
+      "seed": 92173,
+      "group": 7,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.0,
+        22.5,
+        24.625,
+        20.625
+      ]
+    },
+    {
+      "id": "b096fdfa25f4",
+      "seed": 92173,
+      "group": 7,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.125,
+        21.75,
+        24.5,
+        19.375
+      ]
+    },
+    {
+      "id": "e17c56c4fa5f",
+      "seed": 92173,
+      "group": 7,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        21.25,
+        22.875,
+        23.875,
+        18.5
+      ]
+    },
+    {
+      "id": "9640f135358b",
+      "seed": 92173,
+      "group": 8,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        23.75,
+        20.875,
+        22.75,
+        17.125
+      ]
+    },
+    {
+      "id": "8ba726487add",
+      "seed": 92173,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.75,
+        24.125,
+        23.75,
+        17.875
+      ]
+    },
+    {
+      "id": "a01486548798",
+      "seed": 92173,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.5,
+        21.375,
+        25.5,
+        17.5
+      ]
+    },
+    {
+      "id": "afef2925cd2b",
+      "seed": 92173,
+      "group": 8,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.0,
+        23.625,
+        24.625,
+        19.125
+      ]
+    },
+    {
+      "id": "57590700bd4b",
+      "seed": 92173,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.25,
+        25.125,
+        23.625,
+        18.375
+      ]
+    },
+    {
+      "id": "bb4193c00b05",
+      "seed": 92173,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.375,
+        19.5,
+        25.625,
+        17.375
+      ]
+    },
+    {
+      "id": "def703737a9d",
+      "seed": 92173,
+      "group": 8,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        24.625,
+        20.875,
+        21.875,
+        18.625
+      ]
+    },
+    {
+      "id": "f171c67b02f6",
+      "seed": 92173,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        22.625,
+        22.25,
+        23.25,
+        24.0
+      ]
+    },
+    {
+      "id": "86ec216607d1",
+      "seed": 92173,
+      "group": 8,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.75,
+        22.625,
+        24.5,
+        21.75
+      ]
+    },
+    {
+      "id": "a924972c7c73",
+      "seed": 92173,
+      "group": 8,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        22.75,
+        23.875,
+        24.125,
+        18.875
+      ]
+    },
+    {
+      "id": "472fde14a437",
+      "seed": 92173,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.5,
+        19.875,
+        25.625,
+        18.375
+      ]
+    },
+    {
+      "id": "a4394b18884f",
+      "seed": 92173,
+      "group": 9,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        24.625,
+        21.5,
+        22.125,
+        18.125
+      ]
+    },
+    {
+      "id": "aef597eb3dcd",
+      "seed": 92173,
+      "group": 9,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        19.0,
+        21.5,
+        25.0,
+        17.875
+      ]
+    },
+    {
+      "id": "eab568e5deb9",
+      "seed": 92173,
+      "group": 9,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.875,
+        21.25,
+        24.125,
+        22.375
+      ]
+    },
+    {
+      "id": "138bc214ff93",
+      "seed": 92173,
+      "group": 9,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.25,
+        18.5,
+        25.375,
+        18.25
+      ]
+    },
+    {
+      "id": "eec1a7891235",
+      "seed": 92173,
+      "group": 9,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        23.5,
+        23.625,
+        23.0,
+        19.625
+      ]
+    },
+    {
+      "id": "1958c413ff1d",
+      "seed": 92173,
+      "group": 9,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.375,
+        22.125,
+        25.625,
+        18.875
+      ]
+    },
+    {
+      "id": "247a20ba5681",
+      "seed": 92173,
+      "group": 9,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        24.0,
+        22.75,
+        22.5,
+        19.375
+      ]
+    },
+    {
+      "id": "e50aad432e41",
+      "seed": 92173,
+      "group": 9,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.625,
+        23.375,
+        23.625,
+        22.75
+      ]
+    },
+    {
+      "id": "1b2189a12c1d",
+      "seed": 92173,
+      "group": 9,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.625,
+        25.0,
+        17.75,
+        16.625
+      ]
+    },
+    {
+      "id": "83616c17e62e",
+      "seed": 92173,
+      "group": 10,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.875,
+        23.0,
+        24.75,
+        19.25
+      ]
+    },
+    {
+      "id": "cec445f3b93b",
+      "seed": 92173,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.125,
+        21.0,
+        25.125,
+        17.875
+      ]
+    },
+    {
+      "id": "ee24ca44d97e",
+      "seed": 92173,
+      "group": 10,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        21.375,
+        23.5,
+        24.5,
+        19.375
+      ]
+    },
+    {
+      "id": "d1bc6eb4babf",
+      "seed": 92173,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.25,
+        21.875,
+        24.75,
+        17.75
+      ]
+    },
+    {
+      "id": "8be98b72a118",
+      "seed": 92173,
+      "group": 10,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.5,
+        23.75,
+        24.25,
+        19.5
+      ]
+    },
+    {
+      "id": "9c47113ceb1c",
+      "seed": 92173,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.25,
+        24.75,
+        23.625,
+        19.375
+      ]
+    },
+    {
+      "id": "b12b40693c22",
+      "seed": 92173,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        22.5,
+        23.625,
+        23.5,
+        17.25
+      ]
+    },
+    {
+      "id": "362b4c51bfb9",
+      "seed": 92173,
+      "group": 10,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        21.625,
+        23.25,
+        24.625,
+        18.125
+      ]
+    },
+    {
+      "id": "ccf020106dfb",
+      "seed": 92173,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.375,
+        19.5,
+        25.375,
+        17.375
+      ]
+    },
+    {
+      "id": "696db2aea795",
+      "seed": 92173,
+      "group": 11,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.375,
+        22.75,
+        24.5,
+        19.0
+      ]
+    },
+    {
+      "id": "2fe826336b56",
+      "seed": 92173,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.75,
+        22.5,
+        25.5,
+        17.75
+      ]
+    },
+    {
+      "id": "4f4d4633ae0f",
+      "seed": 92173,
+      "group": 11,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.125,
+        22.5,
+        24.75,
+        20.25
+      ]
+    },
+    {
+      "id": "f2c1f7733377",
+      "seed": 92173,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.5,
+        24.0,
+        23.75,
+        19.125
+      ]
+    },
+    {
+      "id": "564b3f4157d8",
+      "seed": 92173,
+      "group": 11,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        25.125,
+        22.375,
+        22.625,
+        18.5
+      ]
+    },
+    {
+      "id": "1b0c4def06af",
+      "seed": 92173,
+      "group": 11,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.0,
+        22.875,
+        23.875,
+        23.625
+      ]
+    },
+    {
+      "id": "01ee3d54d16f",
+      "seed": 92173,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.5,
+        25.625,
+        19.75,
+        16.75
+      ]
+    },
+    {
+      "id": "5b7d45b6da77",
+      "seed": 92173,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.5,
+        20.375,
+        26.125,
+        18.125
+      ]
+    },
+    {
+      "id": "0b91cdc90012",
+      "seed": 92173,
+      "group": 11,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        23.5,
+        24.0,
+        23.625,
+        19.5
+      ]
+    },
+    {
+      "id": "aa398b08af6a",
+      "seed": 92173,
+      "group": 11,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.375,
+        24.5,
+        25.0,
+        20.0
+      ]
+    },
+    {
+      "id": "88f3966be9a0",
+      "seed": 92173,
+      "group": 11,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.25,
+        23.375,
+        25.5,
+        19.375
+      ]
+    },
+    {
+      "id": "16e3c597aa3e",
+      "seed": 92173,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.875,
+        25.625,
+        19.75,
+        16.625
+      ]
+    },
+    {
+      "id": "1e723a67e7dc",
+      "seed": 92173,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.375,
+        19.75,
+        25.875,
+        17.625
+      ]
+    },
+    {
+      "id": "a37b60c6295c",
+      "seed": 99721,
+      "group": 0,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        23.375,
+        22.75,
+        24.5,
+        18.875
+      ]
+    },
+    {
+      "id": "30fe75ef90e7",
+      "seed": 99721,
+      "group": 0,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.375,
+        23.625,
+        24.75,
+        20.75
+      ]
+    },
+    {
+      "id": "ab01d6e17c55",
+      "seed": 99721,
+      "group": 0,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.25,
+        20.375,
+        25.25,
+        18.0
+      ]
+    },
+    {
+      "id": "d7f333de748f",
+      "seed": 99721,
+      "group": 0,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.875,
+        23.375,
+        24.875,
+        20.625
+      ]
+    },
+    {
+      "id": "be90f7ebc121",
+      "seed": 99721,
+      "group": 0,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        20.5,
+        23.625,
+        23.75,
+        18.375
+      ]
+    },
+    {
+      "id": "4e7c78e24662",
+      "seed": 99721,
+      "group": 0,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.875,
+        23.0,
+        23.875,
+        20.25
+      ]
+    },
+    {
+      "id": "13e41a25e910",
+      "seed": 99721,
+      "group": 0,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.875,
+        22.0,
+        24.875,
+        18.375
+      ]
+    },
+    {
+      "id": "f3fd383c3d53",
+      "seed": 99721,
+      "group": 0,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.125,
+        23.0,
+        23.875,
+        21.25
+      ]
+    },
+    {
+      "id": "fc1a4220bef7",
+      "seed": 99721,
+      "group": 0,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        23.625,
+        22.625,
+        23.875,
+        19.625
+      ]
+    },
+    {
+      "id": "f1d59880a3a4",
+      "seed": 99721,
+      "group": 0,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.75,
+        24.625,
+        18.5,
+        16.875
+      ]
+    },
+    {
+      "id": "e80ea786d513",
+      "seed": 99721,
+      "group": 1,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        23.125,
+        22.875,
+        24.0,
+        19.75
+      ]
+    },
+    {
+      "id": "f3b3e4747dea",
+      "seed": 99721,
+      "group": 1,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        23.625,
+        23.25,
+        23.875,
+        19.5
+      ]
+    },
+    {
+      "id": "725ade842dc2",
+      "seed": 99721,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.875,
+        21.25,
+        26.0,
+        18.25
+      ]
+    },
+    {
+      "id": "c4b14c24e57a",
+      "seed": 99721,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.625,
+        25.125,
+        19.625,
+        17.625
+      ]
+    },
+    {
+      "id": "c2666bbd70a5",
+      "seed": 99721,
+      "group": 1,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.375,
+        20.875,
+        24.25,
+        18.5
+      ]
+    },
+    {
+      "id": "ea64e7cde76d",
+      "seed": 99721,
+      "group": 1,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        19.75,
+        22.0,
+        24.125,
+        19.625
+      ]
+    },
+    {
+      "id": "821aa8c272b2",
+      "seed": 99721,
+      "group": 1,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        19.5,
+        20.75,
+        24.5,
+        17.875
+      ]
+    },
+    {
+      "id": "07553f7dbccb",
+      "seed": 99721,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.5,
+        18.625,
+        24.625,
+        18.125
+      ]
+    },
+    {
+      "id": "e66a3855bb8e",
+      "seed": 99721,
+      "group": 1,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        23.875,
+        21.25,
+        23.125,
+        18.5
+      ]
+    },
+    {
+      "id": "c4ce5fead137",
+      "seed": 99721,
+      "group": 1,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.25,
+        22.5,
+        24.125,
+        22.25
+      ]
+    },
+    {
+      "id": "9ab17140accc",
+      "seed": 99721,
+      "group": 1,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.375,
+        21.75,
+        24.625,
+        21.625
+      ]
+    },
+    {
+      "id": "bf713f5be0f8",
+      "seed": 99721,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.625,
+        19.125,
+        24.5,
+        17.25
+      ]
+    },
+    {
+      "id": "ea9590ee7e0d",
+      "seed": 99721,
+      "group": 1,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        22.625,
+        21.875,
+        23.0,
+        18.625
+      ]
+    },
+    {
+      "id": "b5003c760e4e",
+      "seed": 99721,
+      "group": 2,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.875,
+        22.625,
+        24.125,
+        20.25
+      ]
+    },
+    {
+      "id": "ce6697d029f7",
+      "seed": 99721,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.125,
+        24.0,
+        24.0,
+        18.125
+      ]
+    },
+    {
+      "id": "b9c2b5c89198",
+      "seed": 99721,
+      "group": 2,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.75,
+        23.125,
+        24.625,
+        20.625
+      ]
+    },
+    {
+      "id": "e37e0385bf18",
+      "seed": 99721,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.5,
+        19.0,
+        25.375,
+        17.75
+      ]
+    },
+    {
+      "id": "e9066eef8579",
+      "seed": 99721,
+      "group": 2,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.25,
+        23.5,
+        24.625,
+        19.875
+      ]
+    },
+    {
+      "id": "fcdcc657cb33",
+      "seed": 99721,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.25,
+        20.875,
+        26.25,
+        17.75
+      ]
+    },
+    {
+      "id": "4512bdeff641",
+      "seed": 99721,
+      "group": 2,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.375,
+        23.875,
+        25.0,
+        20.75
+      ]
+    },
+    {
+      "id": "57427496235c",
+      "seed": 99721,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.5,
+        25.125,
+        21.25,
+        18.125
+      ]
+    },
+    {
+      "id": "c3d0cd6c09c0",
+      "seed": 99721,
+      "group": 2,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        24.125,
+        21.75,
+        22.375,
+        18.125
+      ]
+    },
+    {
+      "id": "8cfd278e23b5",
+      "seed": 99721,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.875,
+        20.875,
+        25.875,
+        18.875
+      ]
+    },
+    {
+      "id": "cb82e2a90695",
+      "seed": 99721,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.375,
+        25.0,
+        20.625,
+        19.125
+      ]
+    },
+    {
+      "id": "c5ea283e00d3",
+      "seed": 99721,
+      "group": 2,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.875,
+        21.375,
+        23.25,
+        20.75
+      ]
+    },
+    {
+      "id": "45032b8d7471",
+      "seed": 99721,
+      "group": 2,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.5,
+        22.125,
+        23.375,
+        22.75
+      ]
+    },
+    {
+      "id": "2b06d6c92d03",
+      "seed": 99721,
+      "group": 3,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.375,
+        24.875,
+        22.125,
+        17.875
+      ]
+    },
+    {
+      "id": "1d8ce16cbdf1",
+      "seed": 99721,
+      "group": 3,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        21.125,
+        24.0,
+        24.0,
+        19.625
+      ]
+    },
+    {
+      "id": "c2084f854c16",
+      "seed": 99721,
+      "group": 3,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.5,
+        20.0,
+        25.0,
+        17.375
+      ]
+    },
+    {
+      "id": "b483f8ebc626",
+      "seed": 99721,
+      "group": 3,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.5,
+        22.375,
+        24.375,
+        19.875
+      ]
+    },
+    {
+      "id": "d5265c633f00",
+      "seed": 99721,
+      "group": 3,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        22.125,
+        22.125,
+        24.75,
+        18.875
+      ]
+    },
+    {
+      "id": "65f43c97eefd",
+      "seed": 99721,
+      "group": 3,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        23.625,
+        22.125,
+        24.125,
+        20.375
+      ]
+    },
+    {
+      "id": "5f319c28aaa2",
+      "seed": 99721,
+      "group": 3,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.125,
+        21.875,
+        24.875,
+        20.5
+      ]
+    },
+    {
+      "id": "1f89dff9f249",
+      "seed": 99721,
+      "group": 3,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.375,
+        21.25,
+        24.5,
+        21.25
+      ]
+    },
+    {
+      "id": "bf5b8524d0ba",
+      "seed": 99721,
+      "group": 3,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.875,
+        21.0,
+        25.25,
+        18.5
+      ]
+    },
+    {
+      "id": "9fc72a7d369b",
+      "seed": 99721,
+      "group": 4,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.5,
+        23.75,
+        24.375,
+        19.75
+      ]
+    },
+    {
+      "id": "a044e5195ac9",
+      "seed": 99721,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.625,
+        23.125,
+        25.5,
+        18.875
+      ]
+    },
+    {
+      "id": "d9e34c834703",
+      "seed": 99721,
+      "group": 4,
+      "expected": "A",
+      "predicted": "B",
+      "scores": [
+        23.125,
+        23.5,
+        23.25,
+        18.125
+      ]
+    },
+    {
+      "id": "ff23b99f99f7",
+      "seed": 99721,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.875,
+        25.5,
+        21.875,
+        18.625
+      ]
+    },
+    {
+      "id": "28e384975743",
+      "seed": 99721,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        22.875,
+        25.0,
+        20.25,
+        17.375
+      ]
+    },
+    {
+      "id": "060a1aa46268",
+      "seed": 99721,
+      "group": 4,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        23.5,
+        23.5,
+        24.625,
+        21.125
+      ]
+    },
+    {
+      "id": "5a5a7347b88e",
+      "seed": 99721,
+      "group": 4,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.375,
+        21.375,
+        24.875,
+        22.5
+      ]
+    },
+    {
+      "id": "e26a99226d71",
+      "seed": 99721,
+      "group": 4,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.75,
+        21.5,
+        25.125,
+        21.0
+      ]
+    },
+    {
+      "id": "6b60bac62177",
+      "seed": 99721,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        19.125,
+        25.25,
+        18.125
+      ]
+    },
+    {
+      "id": "cbfdd7abe38c",
+      "seed": 99721,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.625,
+        20.5,
+        25.0,
+        17.5
+      ]
+    },
+    {
+      "id": "ed9e397f30f6",
+      "seed": 99721,
+      "group": 4,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        20.0,
+        22.875,
+        22.5,
+        19.0
+      ]
+    },
+    {
+      "id": "1e2da4b15978",
+      "seed": 99721,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.25,
+        24.875,
+        20.5,
+        17.75
+      ]
+    },
+    {
+      "id": "1bc7804e8226",
+      "seed": 99721,
+      "group": 4,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.125,
+        22.875,
+        24.375,
+        21.375
+      ]
+    },
+    {
+      "id": "7b8f9b4e1674",
+      "seed": 99721,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        22.5,
+        24.75,
+        20.75,
+        17.875
+      ]
+    },
+    {
+      "id": "12b82086f670",
+      "seed": 99721,
+      "group": 5,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.75,
+        22.625,
+        23.5,
+        20.125
+      ]
+    },
+    {
+      "id": "c97afa2e639c",
+      "seed": 99721,
+      "group": 5,
+      "expected": "D",
+      "predicted": "A",
+      "scores": [
+        22.375,
+        22.0,
+        22.25,
+        21.125
+      ]
+    },
+    {
+      "id": "113ba3ff9376",
+      "seed": 99721,
+      "group": 5,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.75,
+        21.625,
+        23.375,
+        18.75
+      ]
+    },
+    {
+      "id": "a0848c245c2a",
+      "seed": 99721,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.125,
+        20.5,
+        25.375,
+        18.125
+      ]
+    },
+    {
+      "id": "6eca611220ce",
+      "seed": 99721,
+      "group": 5,
+      "expected": "D",
+      "predicted": "A",
+      "scores": [
+        23.5,
+        22.375,
+        23.125,
+        18.875
+      ]
+    },
+    {
+      "id": "df3d19169ab8",
+      "seed": 99721,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.375,
+        21.125,
+        25.375,
+        18.5
+      ]
+    },
+    {
+      "id": "640b0e2ca51b",
+      "seed": 99721,
+      "group": 5,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.25,
+        23.875,
+        24.125,
+        20.875
+      ]
+    },
+    {
+      "id": "f205b186cb4b",
+      "seed": 99721,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.25,
+        25.0,
+        22.75,
+        19.0
+      ]
+    },
+    {
+      "id": "9f2d880daee3",
+      "seed": 99721,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.5,
+        21.625,
+        25.0,
+        17.625
+      ]
+    },
+    {
+      "id": "e15459da2bfd",
+      "seed": 99721,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.875,
+        24.5,
+        21.125,
+        18.75
+      ]
+    },
+    {
+      "id": "b9f96bc9239e",
+      "seed": 99721,
+      "group": 5,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        23.0,
+        22.5,
+        23.125,
+        20.625
+      ]
+    },
+    {
+      "id": "09ffd543aac7",
+      "seed": 99721,
+      "group": 5,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.375,
+        22.5,
+        23.875,
+        20.5
+      ]
+    },
+    {
+      "id": "73ebb1d1327c",
+      "seed": 99721,
+      "group": 5,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        23.0,
+        21.5,
+        23.25,
+        22.0
+      ]
+    },
+    {
+      "id": "c33c9d84e299",
+      "seed": 99721,
+      "group": 6,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.875,
+        24.75,
+        21.75,
+        18.25
+      ]
+    },
+    {
+      "id": "f816ea6c410f",
+      "seed": 99721,
+      "group": 6,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.5,
+        20.25,
+        25.375,
+        17.375
+      ]
+    },
+    {
+      "id": "ecec63fef59f",
+      "seed": 99721,
+      "group": 6,
+      "expected": "A",
+      "predicted": "B",
+      "scores": [
+        22.625,
+        24.125,
+        22.875,
+        18.25
+      ]
+    },
+    {
+      "id": "91beb333959c",
+      "seed": 99721,
+      "group": 6,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        20.75,
+        21.75,
+        25.125,
+        18.5
+      ]
+    },
+    {
+      "id": "fd02873d82c3",
+      "seed": 99721,
+      "group": 6,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.5,
+        21.375,
+        25.75,
+        18.0
+      ]
+    },
+    {
+      "id": "e94bb171af7d",
+      "seed": 99721,
+      "group": 6,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        22.0,
+        23.25,
+        23.625,
+        20.0
+      ]
+    },
+    {
+      "id": "dc618a34835d",
+      "seed": 99721,
+      "group": 6,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.875,
+        21.75,
+        23.875,
+        22.875
+      ]
+    },
+    {
+      "id": "63caeacfa7f9",
+      "seed": 99721,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        21.5,
+        24.25,
+        24.75,
+        18.375
+      ]
+    },
+    {
+      "id": "3e637c5002d0",
+      "seed": 99721,
+      "group": 7,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        22.0,
+        24.0,
+        23.75,
+        19.75
+      ]
+    },
+    {
+      "id": "73c26599ea73",
+      "seed": 99721,
+      "group": 7,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.5,
+        25.625,
+        18.75,
+        16.625
+      ]
+    },
+    {
+      "id": "bb4d6001968c",
+      "seed": 99721,
+      "group": 7,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.875,
+        23.625,
+        24.375,
+        20.625
+      ]
+    },
+    {
+      "id": "276e73ed9028",
+      "seed": 99721,
+      "group": 7,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        23.0,
+        22.375,
+        24.125,
+        19.0
+      ]
+    },
+    {
+      "id": "4fea502bdcd7",
+      "seed": 99721,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.375,
+        21.375,
+        24.5,
+        18.0
+      ]
+    },
+    {
+      "id": "f4f3ebc2c8d6",
+      "seed": 99721,
+      "group": 7,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.125,
+        25.0,
+        21.75,
+        17.625
+      ]
+    },
+    {
+      "id": "8b94f88308f6",
+      "seed": 99721,
+      "group": 7,
+      "expected": "D",
+      "predicted": "A",
+      "scores": [
+        23.375,
+        22.875,
+        23.375,
+        19.875
+      ]
+    },
+    {
+      "id": "8a344c983a9b",
+      "seed": 99721,
+      "group": 7,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.0,
+        24.875,
+        22.75,
+        18.125
+      ]
+    },
+    {
+      "id": "cfbe76055e5c",
+      "seed": 99721,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.125,
+        18.875,
+        25.375,
+        17.75
+      ]
+    },
+    {
+      "id": "58cfb8949245",
+      "seed": 99721,
+      "group": 7,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        24.0,
+        21.375,
+        22.875,
+        19.25
+      ]
+    },
+    {
+      "id": "1995b349e65a",
+      "seed": 99721,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.875,
+        21.625,
+        24.625,
+        19.0
+      ]
+    },
+    {
+      "id": "0792425a5584",
+      "seed": 99721,
+      "group": 8,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        21.375,
+        24.0,
+        24.5,
+        21.5
+      ]
+    },
+    {
+      "id": "e73845fe5fdf",
+      "seed": 99721,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.125,
+        24.0,
+        18.5,
+        17.25
+      ]
+    },
+    {
+      "id": "34d6b96dba58",
+      "seed": 99721,
+      "group": 8,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.0,
+        23.375,
+        24.5,
+        21.25
+      ]
+    },
+    {
+      "id": "6a755f48ca4e",
+      "seed": 99721,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.375,
+        24.25,
+        20.625,
+        17.0
+      ]
+    },
+    {
+      "id": "2cc99b536902",
+      "seed": 99721,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.125,
+        20.25,
+        25.0,
+        18.75
+      ]
+    },
+    {
+      "id": "25e4c10a6272",
+      "seed": 99721,
+      "group": 8,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.75,
+        21.125,
+        22.875,
+        19.625
+      ]
+    },
+    {
+      "id": "2a2d2ef20a9c",
+      "seed": 99721,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        21.25,
+        20.75,
+        21.5,
+        23.125
+      ]
+    },
+    {
+      "id": "df59987fa89b",
+      "seed": 99721,
+      "group": 8,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.0,
+        21.25,
+        24.125,
+        22.75
+      ]
+    },
+    {
+      "id": "6c8f7145856d",
+      "seed": 99721,
+      "group": 8,
+      "expected": "D",
+      "predicted": "A",
+      "scores": [
+        24.875,
+        21.125,
+        21.0,
+        19.5
+      ]
+    },
+    {
+      "id": "e2673a869de7",
+      "seed": 99721,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.375,
+        24.875,
+        19.0,
+        16.625
+      ]
+    },
+    {
+      "id": "bd7d90c37c86",
+      "seed": 99721,
+      "group": 8,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        24.5,
+        22.125,
+        22.875,
+        19.75
+      ]
+    },
+    {
+      "id": "cb91d3a321d1",
+      "seed": 99721,
+      "group": 8,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.625,
+        22.125,
+        24.125,
+        22.0
+      ]
+    },
+    {
+      "id": "b3a482c1e3e9",
+      "seed": 99721,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.375,
+        18.375,
+        25.25,
+        17.75
+      ]
+    },
+    {
+      "id": "27a233982179",
+      "seed": 99721,
+      "group": 9,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.5,
+        22.5,
+        22.875,
+        21.0
+      ]
+    },
+    {
+      "id": "f83c7161de96",
+      "seed": 99721,
+      "group": 9,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        20.125,
+        22.625,
+        22.625,
+        20.375
+      ]
+    },
+    {
+      "id": "264c55605143",
+      "seed": 99721,
+      "group": 9,
+      "expected": "A",
+      "predicted": "B",
+      "scores": [
+        23.0,
+        23.125,
+        22.875,
+        18.75
+      ]
+    },
+    {
+      "id": "f8948ef4b651",
+      "seed": 99721,
+      "group": 9,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.0,
+        20.375,
+        25.375,
+        18.125
+      ]
+    },
+    {
+      "id": "59d26999038f",
+      "seed": 99721,
+      "group": 9,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.875,
+        23.875,
+        22.75,
+        18.5
+      ]
+    },
+    {
+      "id": "a31161d52530",
+      "seed": 99721,
+      "group": 9,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.75,
+        22.25,
+        23.125,
+        18.875
+      ]
+    },
+    {
+      "id": "ef4c81f2a908",
+      "seed": 99721,
+      "group": 9,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        21.375,
+        21.5,
+        24.0,
+        18.0
+      ]
+    },
+    {
+      "id": "ade36121ed44",
+      "seed": 99721,
+      "group": 9,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        19.625,
+        23.625,
+        24.375,
+        17.5
+      ]
+    },
+    {
+      "id": "f6600a4c1a8f",
+      "seed": 99721,
+      "group": 9,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        19.0,
+        25.5,
+        18.25
+      ]
+    },
+    {
+      "id": "6a151eae977c",
+      "seed": 99721,
+      "group": 10,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        23.75,
+        23.25,
+        23.125,
+        17.875
+      ]
+    },
+    {
+      "id": "bfe852994676",
+      "seed": 99721,
+      "group": 10,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.375,
+        23.875,
+        24.625,
+        19.875
+      ]
+    },
+    {
+      "id": "8015f222f0eb",
+      "seed": 99721,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.5,
+        22.0,
+        26.0,
+        18.75
+      ]
+    },
+    {
+      "id": "2da7cf481d3f",
+      "seed": 99721,
+      "group": 10,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.125,
+        23.0,
+        24.0,
+        19.5
+      ]
+    },
+    {
+      "id": "739f46427ed2",
+      "seed": 99721,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.25,
+        25.75,
+        20.375,
+        18.375
+      ]
+    },
+    {
+      "id": "c14a2e2b3e3c",
+      "seed": 99721,
+      "group": 10,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        23.875,
+        21.75,
+        23.25,
+        18.25
+      ]
+    },
+    {
+      "id": "53ff112ae840",
+      "seed": 99721,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.375,
+        20.875,
+        25.625,
+        17.875
+      ]
+    },
+    {
+      "id": "5a5933619026",
+      "seed": 99721,
+      "group": 10,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.0,
+        21.875,
+        23.75,
+        23.75
+      ]
+    },
+    {
+      "id": "63d2af5cd16a",
+      "seed": 99721,
+      "group": 10,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        22.0,
+        22.125,
+        24.375,
+        21.375
+      ]
+    },
+    {
+      "id": "0639442a2abe",
+      "seed": 99721,
+      "group": 10,
+      "expected": "B",
+      "predicted": "C",
+      "scores": [
+        22.0,
+        23.5,
+        24.75,
+        19.125
+      ]
+    },
+    {
+      "id": "384cac0aceb9",
+      "seed": 99721,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.75,
+        24.5,
+        22.375,
+        17.5
+      ]
+    },
+    {
+      "id": "285707ff3249",
+      "seed": 99721,
+      "group": 10,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        21.875,
+        24.75,
+        24.375,
+        20.5
+      ]
+    },
+    {
+      "id": "ce4804f7644d",
+      "seed": 99721,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.25,
+        20.0,
+        24.875,
+        17.875
+      ]
+    },
+    {
+      "id": "0e06f75e09a4",
+      "seed": 99721,
+      "group": 10,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.5,
+        22.75,
+        24.75,
+        20.75
+      ]
+    },
+    {
+      "id": "d635ee75fdce",
+      "seed": 99721,
+      "group": 11,
+      "expected": "A",
+      "predicted": "C",
+      "scores": [
+        22.625,
+        24.0,
+        24.25,
+        19.375
+      ]
+    },
+    {
+      "id": "5a6a8dc30ede",
+      "seed": 99721,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.125,
+        24.875,
+        23.625,
+        17.75
+      ]
+    },
+    {
+      "id": "d6a5e9908648",
+      "seed": 99721,
+      "group": 11,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.875,
+        22.875,
+        24.875,
+        20.5
+      ]
+    },
+    {
+      "id": "2a80f2625b9d",
+      "seed": 99721,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.125,
+        18.75,
+        25.25,
+        17.375
+      ]
+    },
+    {
+      "id": "0e1e0e4fb6d5",
+      "seed": 99721,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.0,
+        21.0,
+        25.125,
+        17.5
+      ]
+    },
+    {
+      "id": "dddf890da5c1",
+      "seed": 99721,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.125,
+        24.125,
+        22.25,
+        18.625
+      ]
+    },
+    {
+      "id": "797ac7ac57ea",
+      "seed": 99721,
+      "group": 11,
+      "expected": "D",
+      "predicted": "B",
+      "scores": [
+        21.75,
+        23.375,
+        23.125,
+        20.75
+      ]
+    },
+    {
+      "id": "d9b4ede68f21",
+      "seed": 99721,
+      "group": 11,
+      "expected": "D",
+      "predicted": "C",
+      "scores": [
+        20.375,
+        22.625,
+        23.25,
+        22.125
+      ]
+    },
+    {
+      "id": "63de42c4ae64",
+      "seed": 99721,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        21.125,
+        21.75,
+        24.5,
+        17.625
+      ]
+    },
+    {
+      "id": "a9317b2c6e83",
+      "seed": 99721,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        21.375,
+        24.0,
+        23.125,
+        18.75
+      ]
+    },
+    {
+      "id": "e6af75c36ba6",
+      "seed": 99721,
+      "group": 11,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        22.75,
+        21.375,
+        22.5,
+        18.5
+      ]
+    }
+  ],
+  "adapter": [
+    {
+      "id": "f6194ac3c1f7",
+      "seed": 92357,
+      "group": 0,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        19.875,
+        18.875,
+        20.75
+      ]
+    },
+    {
+      "id": "6d7d330c9cbe",
+      "seed": 92357,
+      "group": 0,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.25,
+        33.0,
+        17.75,
+        17.625
+      ]
+    },
+    {
+      "id": "c372559fdd24",
+      "seed": 92357,
+      "group": 0,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.0,
+        19.5,
+        34.5,
+        20.375
+      ]
+    },
+    {
+      "id": "054730d9e672",
+      "seed": 92357,
+      "group": 0,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.375,
+        19.0,
+        20.0,
+        34.5
+      ]
+    },
+    {
+      "id": "70783c9c4889",
+      "seed": 92357,
+      "group": 0,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.375,
+        20.125,
+        20.375,
+        35.0
+      ]
+    },
+    {
+      "id": "d00b6e4b1550",
+      "seed": 92357,
+      "group": 0,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.0,
+        19.625,
+        34.0
+      ]
+    },
+    {
+      "id": "3785efb5790c",
+      "seed": 92357,
+      "group": 0,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.5,
+        33.75,
+        18.0,
+        17.875
+      ]
+    },
+    {
+      "id": "b2a11ca51522",
+      "seed": 92357,
+      "group": 0,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.875,
+        19.375,
+        19.625,
+        33.75
+      ]
+    },
+    {
+      "id": "a4879f59fe24",
+      "seed": 92357,
+      "group": 0,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.25,
+        19.625,
+        18.625,
+        21.25
+      ]
+    },
+    {
+      "id": "bb0d21786cc7",
+      "seed": 92357,
+      "group": 0,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        21.125,
+        34.0,
+        20.875
+      ]
+    },
+    {
+      "id": "5bc5f8d82700",
+      "seed": 92357,
+      "group": 1,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.0,
+        20.375,
+        21.0,
+        35.5
+      ]
+    },
+    {
+      "id": "d38b8c96d871",
+      "seed": 92357,
+      "group": 1,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        20.75,
+        21.75,
+        21.25,
+        32.75
+      ]
+    },
+    {
+      "id": "42231a1ed7c2",
+      "seed": 92357,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.0,
+        22.875,
+        35.5,
+        22.25
+      ]
+    },
+    {
+      "id": "31c1a9fa6dff",
+      "seed": 92357,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.75,
+        33.75,
+        18.375,
+        20.25
+      ]
+    },
+    {
+      "id": "28fad268eb77",
+      "seed": 92357,
+      "group": 1,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        20.125,
+        18.5,
+        21.25
+      ]
+    },
+    {
+      "id": "72a3a0cea1ce",
+      "seed": 92357,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.0,
+        20.625,
+        35.5,
+        21.5
+      ]
+    },
+    {
+      "id": "aef62a9586b0",
+      "seed": 92357,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.875,
+        33.0,
+        17.625,
+        17.0
+      ]
+    },
+    {
+      "id": "7700cb7111b1",
+      "seed": 92357,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.0,
+        32.75,
+        16.75,
+        15.5
+      ]
+    },
+    {
+      "id": "e97f8d1ac209",
+      "seed": 92357,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        20.25,
+        35.25,
+        21.5
+      ]
+    },
+    {
+      "id": "46b1c09638e9",
+      "seed": 92357,
+      "group": 1,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.5,
+        19.875,
+        20.875,
+        35.25
+      ]
+    },
+    {
+      "id": "08a705be63f9",
+      "seed": 92357,
+      "group": 1,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        32.75,
+        19.875,
+        19.875,
+        22.5
+      ]
+    },
+    {
+      "id": "f93657e2212b",
+      "seed": 92357,
+      "group": 2,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.25,
+        19.625,
+        19.875,
+        34.0
+      ]
+    },
+    {
+      "id": "f89c7ca5261c",
+      "seed": 92357,
+      "group": 2,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.375,
+        20.125,
+        20.5,
+        35.0
+      ]
+    },
+    {
+      "id": "3aab1aaa8775",
+      "seed": 92357,
+      "group": 2,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        19.875,
+        19.625,
+        22.625
+      ]
+    },
+    {
+      "id": "96d1ceeaf113",
+      "seed": 92357,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.625,
+        21.5,
+        34.75,
+        21.125
+      ]
+    },
+    {
+      "id": "f3f753b887ac",
+      "seed": 92357,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.5,
+        33.5,
+        20.375,
+        21.25
+      ]
+    },
+    {
+      "id": "07130a239b59",
+      "seed": 92357,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.875,
+        33.75,
+        18.0,
+        17.875
+      ]
+    },
+    {
+      "id": "c2b647ea6a0c",
+      "seed": 92357,
+      "group": 2,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.25,
+        19.5,
+        19.0,
+        33.25
+      ]
+    },
+    {
+      "id": "b220f12a785d",
+      "seed": 92357,
+      "group": 2,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.5,
+        20.125,
+        19.25,
+        21.5
+      ]
+    },
+    {
+      "id": "1c1ebf172999",
+      "seed": 92357,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.25,
+        19.375,
+        33.75,
+        20.375
+      ]
+    },
+    {
+      "id": "3b355a0d014b",
+      "seed": 92357,
+      "group": 2,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.375,
+        20.5,
+        34.0
+      ]
+    },
+    {
+      "id": "e2b9eed1174c",
+      "seed": 92357,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.875,
+        33.25,
+        17.625,
+        17.25
+      ]
+    },
+    {
+      "id": "3f60f4b16365",
+      "seed": 92357,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.5,
+        20.125,
+        35.0,
+        22.0
+      ]
+    },
+    {
+      "id": "8480d8c9a94c",
+      "seed": 92357,
+      "group": 3,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.25,
+        34.25,
+        18.625,
+        17.625
+      ]
+    },
+    {
+      "id": "c19d91e8e7a0",
+      "seed": 92357,
+      "group": 3,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.0,
+        19.5,
+        19.875,
+        34.75
+      ]
+    },
+    {
+      "id": "10e5e0db2011",
+      "seed": 92357,
+      "group": 3,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.0,
+        19.625,
+        34.5
+      ]
+    },
+    {
+      "id": "4f4b5b521b68",
+      "seed": 92357,
+      "group": 3,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        20.125,
+        33.75,
+        22.125
+      ]
+    },
+    {
+      "id": "fd6b14b50e9c",
+      "seed": 92357,
+      "group": 3,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.0,
+        19.375,
+        19.125,
+        22.875
+      ]
+    },
+    {
+      "id": "1b39e4c23cd5",
+      "seed": 92357,
+      "group": 3,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.5,
+        19.625,
+        19.0,
+        22.625
+      ]
+    },
+    {
+      "id": "aa45f4ce20be",
+      "seed": 92357,
+      "group": 3,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.5,
+        33.25,
+        18.125,
+        16.625
+      ]
+    },
+    {
+      "id": "9200029e22a5",
+      "seed": 92357,
+      "group": 3,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.625,
+        20.25,
+        35.0,
+        22.625
+      ]
+    },
+    {
+      "id": "8c9c0cb80999",
+      "seed": 92357,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.75,
+        20.125,
+        21.0,
+        35.0
+      ]
+    },
+    {
+      "id": "769e8bcf3879",
+      "seed": 92357,
+      "group": 4,
+      "expected": "D",
+      "predicted": "A",
+      "scores": [
+        29.625,
+        22.5,
+        21.875,
+        28.0
+      ]
+    },
+    {
+      "id": "3832ebb3fffe",
+      "seed": 92357,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.375,
+        33.5,
+        17.5,
+        17.75
+      ]
+    },
+    {
+      "id": "4dc301baddd5",
+      "seed": 92357,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.125,
+        21.125,
+        34.75,
+        22.0
+      ]
+    },
+    {
+      "id": "d1748aa6ea34",
+      "seed": 92357,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.875,
+        33.75,
+        17.375,
+        15.9375
+      ]
+    },
+    {
+      "id": "7d3ad7bcde5f",
+      "seed": 92357,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.375,
+        19.625,
+        21.0,
+        35.0
+      ]
+    },
+    {
+      "id": "c2b7aef2bec2",
+      "seed": 92357,
+      "group": 4,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.0,
+        20.0,
+        19.75,
+        22.125
+      ]
+    },
+    {
+      "id": "32eb67573ed3",
+      "seed": 92357,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.125,
+        22.125,
+        35.0,
+        22.625
+      ]
+    },
+    {
+      "id": "256454b57b42",
+      "seed": 92357,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        20.5,
+        22.375,
+        22.25,
+        33.25
+      ]
+    },
+    {
+      "id": "84cdd8d41a96",
+      "seed": 92357,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.625,
+        20.75,
+        35.75,
+        21.75
+      ]
+    },
+    {
+      "id": "5fb4f6a7fb1b",
+      "seed": 92357,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.25,
+        33.25,
+        17.5,
+        17.125
+      ]
+    },
+    {
+      "id": "c87b628c5301",
+      "seed": 92357,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.5,
+        20.5,
+        35.25
+      ]
+    },
+    {
+      "id": "e54808279d48",
+      "seed": 92357,
+      "group": 4,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        20.0,
+        19.25,
+        24.5
+      ]
+    },
+    {
+      "id": "8065f861a516",
+      "seed": 92357,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.25,
+        20.625,
+        35.0,
+        22.125
+      ]
+    },
+    {
+      "id": "d9183c03cd87",
+      "seed": 92357,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.125,
+        34.0,
+        18.875,
+        20.0
+      ]
+    },
+    {
+      "id": "6f0d43929404",
+      "seed": 92357,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.125,
+        18.75,
+        19.375,
+        33.25
+      ]
+    },
+    {
+      "id": "2b1e8b37fcac",
+      "seed": 92357,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.75,
+        33.0,
+        17.625,
+        16.25
+      ]
+    },
+    {
+      "id": "2484b5bd7e45",
+      "seed": 92357,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.375,
+        20.125,
+        36.0,
+        21.375
+      ]
+    },
+    {
+      "id": "4ccb0464a78f",
+      "seed": 92357,
+      "group": 5,
+      "expected": "A",
+      "predicted": "D",
+      "scores": [
+        23.75,
+        20.875,
+        19.125,
+        30.625
+      ]
+    },
+    {
+      "id": "6b2e9ec83c5d",
+      "seed": 92357,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.875,
+        19.875,
+        22.375,
+        35.25
+      ]
+    },
+    {
+      "id": "67cb3a5083e3",
+      "seed": 92357,
+      "group": 5,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        35.0,
+        22.375,
+        20.125,
+        22.125
+      ]
+    },
+    {
+      "id": "a1b4e948fe71",
+      "seed": 92357,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.75,
+        33.5,
+        18.25,
+        17.125
+      ]
+    },
+    {
+      "id": "e2e573c30dbb",
+      "seed": 92357,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.75,
+        19.25,
+        20.125,
+        35.25
+      ]
+    },
+    {
+      "id": "6da230d840c4",
+      "seed": 92357,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.125,
+        21.75,
+        35.5,
+        21.625
+      ]
+    },
+    {
+      "id": "24d78c46925b",
+      "seed": 92357,
+      "group": 6,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        22.0,
+        20.25,
+        35.0,
+        21.5
+      ]
+    },
+    {
+      "id": "2350142f537d",
+      "seed": 92357,
+      "group": 6,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.0,
+        20.75,
+        21.25,
+        34.25
+      ]
+    },
+    {
+      "id": "1018c867debc",
+      "seed": 92357,
+      "group": 6,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.75,
+        33.0,
+        17.5,
+        17.125
+      ]
+    },
+    {
+      "id": "60b3104982c1",
+      "seed": 92357,
+      "group": 6,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        19.5,
+        18.625,
+        22.625
+      ]
+    },
+    {
+      "id": "7a77f7b34bd9",
+      "seed": 92357,
+      "group": 6,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.5,
+        19.25,
+        19.875,
+        35.5
+      ]
+    },
+    {
+      "id": "d6f4ac1e43a7",
+      "seed": 92357,
+      "group": 6,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.25,
+        19.625,
+        18.75,
+        21.5
+      ]
+    },
+    {
+      "id": "b2c88d15f93c",
+      "seed": 92357,
+      "group": 6,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        20.25,
+        34.5,
+        20.875
+      ]
+    },
+    {
+      "id": "b5c54e8435c8",
+      "seed": 92357,
+      "group": 6,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.125,
+        19.5,
+        21.25,
+        36.0
+      ]
+    },
+    {
+      "id": "75645f309846",
+      "seed": 92357,
+      "group": 6,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.625,
+        33.0,
+        17.375,
+        16.875
+      ]
+    },
+    {
+      "id": "8650a00e77bf",
+      "seed": 92357,
+      "group": 7,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.0,
+        33.0,
+        18.25,
+        16.875
+      ]
+    },
+    {
+      "id": "2f5ad9997d5f",
+      "seed": 92357,
+      "group": 7,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        32.75,
+        19.75,
+        19.0,
+        22.0
+      ]
+    },
+    {
+      "id": "6d7f32b30fde",
+      "seed": 92357,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.625,
+        20.75,
+        34.0,
+        22.375
+      ]
+    },
+    {
+      "id": "b73032176819",
+      "seed": 92357,
+      "group": 7,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.375,
+        20.5,
+        21.5,
+        34.5
+      ]
+    },
+    {
+      "id": "c08cb0a5a271",
+      "seed": 92357,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.375,
+        22.0,
+        35.75,
+        23.0
+      ]
+    },
+    {
+      "id": "3ae599716602",
+      "seed": 92357,
+      "group": 7,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.625,
+        33.0,
+        21.5,
+        25.875
+      ]
+    },
+    {
+      "id": "9a729c67ef89",
+      "seed": 92357,
+      "group": 7,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.0,
+        19.625,
+        19.125,
+        23.25
+      ]
+    },
+    {
+      "id": "cf2daba9cede",
+      "seed": 92357,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.25,
+        20.125,
+        34.25,
+        20.625
+      ]
+    },
+    {
+      "id": "1b3f7fbc09fc",
+      "seed": 92357,
+      "group": 7,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.125,
+        33.0,
+        17.625,
+        20.25
+      ]
+    },
+    {
+      "id": "b647aadc040c",
+      "seed": 92357,
+      "group": 7,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.5,
+        18.875,
+        19.875,
+        33.5
+      ]
+    },
+    {
+      "id": "718b08429855",
+      "seed": 92357,
+      "group": 7,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.5,
+        19.625,
+        20.125,
+        34.75
+      ]
+    },
+    {
+      "id": "02336a6ffc5e",
+      "seed": 92357,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        21.0,
+        20.25,
+        34.5,
+        21.25
+      ]
+    },
+    {
+      "id": "e791a27ec058",
+      "seed": 92357,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.125,
+        21.375,
+        22.75,
+        34.25
+      ]
+    },
+    {
+      "id": "0b20fcbb36aa",
+      "seed": 92357,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.25,
+        33.25,
+        17.25,
+        18.25
+      ]
+    },
+    {
+      "id": "7dd0a502ee76",
+      "seed": 92357,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.375,
+        19.0,
+        20.5,
+        34.5
+      ]
+    },
+    {
+      "id": "5973fbd85dcd",
+      "seed": 92357,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.125,
+        21.0,
+        35.0,
+        22.625
+      ]
+    },
+    {
+      "id": "176e232a28c9",
+      "seed": 92357,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.5,
+        19.75,
+        19.875,
+        34.75
+      ]
+    },
+    {
+      "id": "a986bad4825c",
+      "seed": 92357,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        17.875,
+        32.5,
+        17.5,
+        19.375
+      ]
+    },
+    {
+      "id": "9ee339228687",
+      "seed": 92357,
+      "group": 8,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        31.125,
+        18.5,
+        18.75,
+        23.0
+      ]
+    },
+    {
+      "id": "2b87ff47b799",
+      "seed": 92357,
+      "group": 8,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        20.0,
+        18.875,
+        20.625
+      ]
+    },
+    {
+      "id": "3e8ae93cf80b",
+      "seed": 92357,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.5,
+        32.5,
+        17.0,
+        17.0
+      ]
+    },
+    {
+      "id": "57cf5e785e0c",
+      "seed": 92357,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.125,
+        20.5,
+        20.75,
+        33.75
+      ]
+    },
+    {
+      "id": "29df7551c16a",
+      "seed": 92357,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.25,
+        19.125,
+        19.625,
+        35.25
+      ]
+    },
+    {
+      "id": "f3bcae31ab19",
+      "seed": 92357,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.25,
+        20.75,
+        34.5,
+        21.5
+      ]
+    },
+    {
+      "id": "e8ddd550ac16",
+      "seed": 92357,
+      "group": 9,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.75,
+        20.375,
+        20.25,
+        35.0
+      ]
+    },
+    {
+      "id": "4238a511322f",
+      "seed": 92357,
+      "group": 9,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.5,
+        20.625,
+        19.25,
+        21.25
+      ]
+    },
+    {
+      "id": "133b89dea187",
+      "seed": 92357,
+      "group": 9,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.25,
+        20.875,
+        35.5,
+        21.875
+      ]
+    },
+    {
+      "id": "b203cf2881b1",
+      "seed": 92357,
+      "group": 9,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.0,
+        33.5,
+        18.375,
+        20.0
+      ]
+    },
+    {
+      "id": "e8a03c45856f",
+      "seed": 92357,
+      "group": 9,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        32.75,
+        19.0,
+        18.125,
+        19.0
+      ]
+    },
+    {
+      "id": "8812353fb7e4",
+      "seed": 92357,
+      "group": 9,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.125,
+        33.75,
+        18.375,
+        17.25
+      ]
+    },
+    {
+      "id": "2ff0be753714",
+      "seed": 92357,
+      "group": 9,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.375,
+        19.875,
+        33.75,
+        21.5
+      ]
+    },
+    {
+      "id": "7ec0b296af7c",
+      "seed": 92357,
+      "group": 10,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.25,
+        20.375,
+        19.625,
+        21.0
+      ]
+    },
+    {
+      "id": "350bee3ed247",
+      "seed": 92357,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.5,
+        34.0,
+        17.625,
+        17.0
+      ]
+    },
+    {
+      "id": "68babda49a63",
+      "seed": 92357,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.625,
+        19.5,
+        34.5,
+        20.75
+      ]
+    },
+    {
+      "id": "4c7106a0d497",
+      "seed": 92357,
+      "group": 10,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.5,
+        19.0,
+        19.875,
+        35.0
+      ]
+    },
+    {
+      "id": "a343d7acf596",
+      "seed": 92357,
+      "group": 10,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.0,
+        18.625,
+        19.5,
+        33.75
+      ]
+    },
+    {
+      "id": "dc141a83c519",
+      "seed": 92357,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.25,
+        22.625,
+        36.0,
+        23.75
+      ]
+    },
+    {
+      "id": "69cae898e0fb",
+      "seed": 92357,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.875,
+        33.75,
+        18.375,
+        19.25
+      ]
+    },
+    {
+      "id": "c158ee809f6f",
+      "seed": 92357,
+      "group": 10,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.875,
+        20.5,
+        34.0
+      ]
+    },
+    {
+      "id": "d3c3dd785ee5",
+      "seed": 92357,
+      "group": 10,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.125,
+        20.125,
+        21.625,
+        35.5
+      ]
+    },
+    {
+      "id": "fcec02167657",
+      "seed": 92357,
+      "group": 10,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.75,
+        19.75,
+        20.25,
+        34.25
+      ]
+    },
+    {
+      "id": "b19b154aaae1",
+      "seed": 92357,
+      "group": 10,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        19.625,
+        19.625,
+        22.625
+      ]
+    },
+    {
+      "id": "16654ecc64a1",
+      "seed": 92357,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.375,
+        32.25,
+        18.625,
+        19.5
+      ]
+    },
+    {
+      "id": "a42a756162fc",
+      "seed": 92357,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.375,
+        20.375,
+        33.75,
+        20.75
+      ]
+    },
+    {
+      "id": "2ac0d3fbecbc",
+      "seed": 92357,
+      "group": 11,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.375,
+        19.0,
+        21.125,
+        34.5
+      ]
+    },
+    {
+      "id": "847f766b006e",
+      "seed": 92357,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.75,
+        33.0,
+        17.0,
+        16.875
+      ]
+    },
+    {
+      "id": "ce55a797523d",
+      "seed": 92357,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.5,
+        19.75,
+        33.5,
+        21.125
+      ]
+    },
+    {
+      "id": "2b5977bfc75b",
+      "seed": 92357,
+      "group": 11,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        20.875,
+        20.75,
+        21.25,
+        34.0
+      ]
+    },
+    {
+      "id": "500be986adb7",
+      "seed": 92357,
+      "group": 11,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.0,
+        19.75,
+        18.375,
+        21.875
+      ]
+    },
+    {
+      "id": "e7ae1749a48b",
+      "seed": 92357,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.0,
+        21.125,
+        35.25,
+        21.75
+      ]
+    },
+    {
+      "id": "a2347423d745",
+      "seed": 92357,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.375,
+        33.75,
+        18.125,
+        17.625
+      ]
+    },
+    {
+      "id": "47574938b889",
+      "seed": 92357,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.25,
+        20.5,
+        35.75,
+        22.25
+      ]
+    },
+    {
+      "id": "376badb9f6fc",
+      "seed": 92357,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.375,
+        34.5,
+        18.875,
+        18.875
+      ]
+    },
+    {
+      "id": "bad5b7c37e9b",
+      "seed": 92357,
+      "group": 11,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.25,
+        20.0,
+        19.25,
+        22.125
+      ]
+    },
+    {
+      "id": "6092f2c4bd7c",
+      "seed": 92357,
+      "group": 11,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.5,
+        19.5,
+        20.875,
+        35.25
+      ]
+    },
+    {
+      "id": "3483016b42fc",
+      "seed": 92357,
+      "group": 11,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        20.25,
+        20.375,
+        21.125,
+        35.25
+      ]
+    },
+    {
+      "id": "f0b6b5f8eb88",
+      "seed": 92173,
+      "group": 0,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.25,
+        20.0,
+        35.25,
+        22.125
+      ]
+    },
+    {
+      "id": "60d5277165b6",
+      "seed": 92173,
+      "group": 0,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.5,
+        33.0,
+        18.5,
+        18.25
+      ]
+    },
+    {
+      "id": "5ac61f2ae4e0",
+      "seed": 92173,
+      "group": 0,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.125,
+        19.75,
+        20.75,
+        35.25
+      ]
+    },
+    {
+      "id": "f34c8dfe399d",
+      "seed": 92173,
+      "group": 0,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.0,
+        20.5,
+        19.625,
+        22.5
+      ]
+    },
+    {
+      "id": "bf024f94d79e",
+      "seed": 92173,
+      "group": 0,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.5,
+        21.375,
+        20.75,
+        23.375
+      ]
+    },
+    {
+      "id": "d2751b84b89a",
+      "seed": 92173,
+      "group": 0,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.875,
+        34.25,
+        18.25,
+        17.25
+      ]
+    },
+    {
+      "id": "1311e0077efb",
+      "seed": 92173,
+      "group": 0,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.875,
+        19.625,
+        21.875,
+        35.75
+      ]
+    },
+    {
+      "id": "4b274238ff23",
+      "seed": 92173,
+      "group": 0,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        20.25,
+        20.5,
+        20.5,
+        36.5
+      ]
+    },
+    {
+      "id": "550e9c3d6ff4",
+      "seed": 92173,
+      "group": 0,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.5,
+        20.0,
+        33.75,
+        21.625
+      ]
+    },
+    {
+      "id": "ad8ff3b47643",
+      "seed": 92173,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.375,
+        34.25,
+        18.0,
+        17.25
+      ]
+    },
+    {
+      "id": "a09330d63394",
+      "seed": 92173,
+      "group": 1,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.375,
+        19.5,
+        19.875,
+        34.5
+      ]
+    },
+    {
+      "id": "3954b1766052",
+      "seed": 92173,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.5,
+        20.5,
+        34.5,
+        23.125
+      ]
+    },
+    {
+      "id": "43bb0a7c589a",
+      "seed": 92173,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.625,
+        20.125,
+        35.5,
+        22.0
+      ]
+    },
+    {
+      "id": "7852dbc10b06",
+      "seed": 92173,
+      "group": 1,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.5,
+        21.5,
+        20.125,
+        24.875
+      ]
+    },
+    {
+      "id": "5b2e587a62d0",
+      "seed": 92173,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.875,
+        33.25,
+        17.625,
+        17.375
+      ]
+    },
+    {
+      "id": "15f3787254b3",
+      "seed": 92173,
+      "group": 1,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.125,
+        20.0,
+        21.5,
+        35.25
+      ]
+    },
+    {
+      "id": "bea1a51241d8",
+      "seed": 92173,
+      "group": 1,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.0,
+        20.125,
+        20.875,
+        35.0
+      ]
+    },
+    {
+      "id": "d56208a8a79d",
+      "seed": 92173,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.75,
+        21.25,
+        34.5,
+        20.375
+      ]
+    },
+    {
+      "id": "8e765fd3eb2d",
+      "seed": 92173,
+      "group": 1,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.125,
+        19.125,
+        19.875,
+        35.0
+      ]
+    },
+    {
+      "id": "c6965d21444f",
+      "seed": 92173,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.75,
+        32.25,
+        20.125,
+        24.375
+      ]
+    },
+    {
+      "id": "01da7754baee",
+      "seed": 92173,
+      "group": 1,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        20.0,
+        20.625,
+        21.0,
+        33.0
+      ]
+    },
+    {
+      "id": "5a622a7c6e38",
+      "seed": 92173,
+      "group": 1,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        32.75,
+        18.625,
+        18.0,
+        21.5
+      ]
+    },
+    {
+      "id": "659764fb9e64",
+      "seed": 92173,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.375,
+        19.625,
+        35.25,
+        21.625
+      ]
+    },
+    {
+      "id": "d01b9efda656",
+      "seed": 92173,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.25,
+        33.5,
+        17.5,
+        17.0
+      ]
+    },
+    {
+      "id": "b0da1e1098b9",
+      "seed": 92173,
+      "group": 2,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.25,
+        19.375,
+        18.5,
+        21.75
+      ]
+    },
+    {
+      "id": "4c4733fbd971",
+      "seed": 92173,
+      "group": 2,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.75,
+        19.25,
+        21.25,
+        35.75
+      ]
+    },
+    {
+      "id": "94ec392754cd",
+      "seed": 92173,
+      "group": 2,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.75,
+        19.875,
+        21.25,
+        34.25
+      ]
+    },
+    {
+      "id": "8f9bea7f2cab",
+      "seed": 92173,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.875,
+        33.5,
+        17.75,
+        17.375
+      ]
+    },
+    {
+      "id": "68a360970557",
+      "seed": 92173,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.75,
+        19.625,
+        34.5,
+        21.25
+      ]
+    },
+    {
+      "id": "8433f6223c71",
+      "seed": 92173,
+      "group": 2,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.25,
+        23.125,
+        23.75,
+        26.625
+      ]
+    },
+    {
+      "id": "adf82e304009",
+      "seed": 92173,
+      "group": 2,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.75,
+        20.0,
+        22.0,
+        36.25
+      ]
+    },
+    {
+      "id": "f7613d499cfd",
+      "seed": 92173,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.375,
+        33.5,
+        17.875,
+        16.75
+      ]
+    },
+    {
+      "id": "912365733732",
+      "seed": 92173,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.75,
+        19.75,
+        33.75,
+        21.875
+      ]
+    },
+    {
+      "id": "3d4e93b9bad0",
+      "seed": 92173,
+      "group": 2,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.25,
+        19.375,
+        20.875,
+        35.25
+      ]
+    },
+    {
+      "id": "6df8f72c8a60",
+      "seed": 92173,
+      "group": 3,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.875,
+        33.75,
+        18.125,
+        16.625
+      ]
+    },
+    {
+      "id": "8d67404022bf",
+      "seed": 92173,
+      "group": 3,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.25,
+        20.625,
+        35.0,
+        21.125
+      ]
+    },
+    {
+      "id": "95e92f745bad",
+      "seed": 92173,
+      "group": 3,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.0,
+        20.375,
+        19.25,
+        24.125
+      ]
+    },
+    {
+      "id": "0baec7d4a531",
+      "seed": 92173,
+      "group": 3,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.5,
+        20.5,
+        21.75,
+        36.25
+      ]
+    },
+    {
+      "id": "b9a9a6152377",
+      "seed": 92173,
+      "group": 3,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.75,
+        21.375,
+        22.5,
+        35.0
+      ]
+    },
+    {
+      "id": "3d488344385c",
+      "seed": 92173,
+      "group": 3,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.875,
+        21.375,
+        36.0,
+        21.75
+      ]
+    },
+    {
+      "id": "a604b67fe510",
+      "seed": 92173,
+      "group": 3,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.0,
+        22.25,
+        20.25,
+        25.125
+      ]
+    },
+    {
+      "id": "3fbc5ec8ab58",
+      "seed": 92173,
+      "group": 3,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.375,
+        19.0,
+        20.25,
+        34.75
+      ]
+    },
+    {
+      "id": "160bef749906",
+      "seed": 92173,
+      "group": 3,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.875,
+        33.25,
+        17.75,
+        17.125
+      ]
+    },
+    {
+      "id": "e8a732949111",
+      "seed": 92173,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        17.75,
+        18.875,
+        19.875,
+        33.5
+      ]
+    },
+    {
+      "id": "f5923f8377dd",
+      "seed": 92173,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.25,
+        20.625,
+        33.75,
+        21.25
+      ]
+    },
+    {
+      "id": "88520228bb0c",
+      "seed": 92173,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.625,
+        34.25,
+        18.25,
+        18.25
+      ]
+    },
+    {
+      "id": "24c9b408d6f7",
+      "seed": 92173,
+      "group": 4,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        32.0,
+        21.0,
+        20.25,
+        24.625
+      ]
+    },
+    {
+      "id": "8ad6565d5dda",
+      "seed": 92173,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.875,
+        19.125,
+        19.875,
+        34.75
+      ]
+    },
+    {
+      "id": "a6ae55e4c4b7",
+      "seed": 92173,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.625,
+        33.25,
+        17.25,
+        16.0
+      ]
+    },
+    {
+      "id": "4fe4d9f1a24f",
+      "seed": 92173,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.0,
+        20.625,
+        34.5,
+        21.0
+      ]
+    },
+    {
+      "id": "18fe32e62465",
+      "seed": 92173,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        20.25,
+        21.5,
+        22.125,
+        32.0
+      ]
+    },
+    {
+      "id": "3723bb5436e8",
+      "seed": 92173,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.25,
+        19.375,
+        20.75,
+        35.0
+      ]
+    },
+    {
+      "id": "f9420a55a274",
+      "seed": 92173,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.75,
+        21.0,
+        35.5,
+        22.375
+      ]
+    },
+    {
+      "id": "48f113560080",
+      "seed": 92173,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.125,
+        19.375,
+        21.0,
+        34.75
+      ]
+    },
+    {
+      "id": "9bef9174868d",
+      "seed": 92173,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.75,
+        19.875,
+        21.5,
+        34.75
+      ]
+    },
+    {
+      "id": "7c17e1ae4732",
+      "seed": 92173,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.5,
+        34.25,
+        18.25,
+        19.625
+      ]
+    },
+    {
+      "id": "3d2838d967fc",
+      "seed": 92173,
+      "group": 4,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        31.875,
+        18.375,
+        17.375,
+        22.75
+      ]
+    },
+    {
+      "id": "6c5a20ab7ee1",
+      "seed": 92173,
+      "group": 5,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.0,
+        21.625,
+        20.875,
+        23.75
+      ]
+    },
+    {
+      "id": "a11950a85e07",
+      "seed": 92173,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.125,
+        19.875,
+        35.0,
+        21.375
+      ]
+    },
+    {
+      "id": "4148cea53b29",
+      "seed": 92173,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.125,
+        32.75,
+        18.125,
+        19.375
+      ]
+    },
+    {
+      "id": "0cabf24ea7e3",
+      "seed": 92173,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.5,
+        19.125,
+        19.375,
+        33.5
+      ]
+    },
+    {
+      "id": "de056439eb0d",
+      "seed": 92173,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.5,
+        19.625,
+        23.125,
+        33.75
+      ]
+    },
+    {
+      "id": "c406524cc907",
+      "seed": 92173,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.5,
+        33.0,
+        17.5,
+        16.5
+      ]
+    },
+    {
+      "id": "8c3309104b2a",
+      "seed": 92173,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.5,
+        19.375,
+        20.875,
+        33.75
+      ]
+    },
+    {
+      "id": "e35a93b3168e",
+      "seed": 92173,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        17.75,
+        18.625,
+        33.75,
+        20.75
+      ]
+    },
+    {
+      "id": "7861fce0f586",
+      "seed": 92173,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.0,
+        20.0,
+        21.75,
+        34.0
+      ]
+    },
+    {
+      "id": "d6da957f299f",
+      "seed": 92173,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        20.125,
+        21.0,
+        34.25
+      ]
+    },
+    {
+      "id": "553b94512269",
+      "seed": 92173,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.625,
+        20.5,
+        35.0,
+        22.0
+      ]
+    },
+    {
+      "id": "30414526e580",
+      "seed": 92173,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.25,
+        33.75,
+        18.375,
+        18.5
+      ]
+    },
+    {
+      "id": "d5e04dd3d9e2",
+      "seed": 92173,
+      "group": 5,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        19.75,
+        18.875,
+        24.0
+      ]
+    },
+    {
+      "id": "827d1ea46d69",
+      "seed": 92173,
+      "group": 6,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        20.625,
+        22.0,
+        22.125,
+        33.75
+      ]
+    },
+    {
+      "id": "e313a259f771",
+      "seed": 92173,
+      "group": 6,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.375,
+        19.625,
+        21.375,
+        35.5
+      ]
+    },
+    {
+      "id": "1fbb0e8a630d",
+      "seed": 92173,
+      "group": 6,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.0,
+        20.375,
+        19.5,
+        22.0
+      ]
+    },
+    {
+      "id": "2dec5a7ad6b9",
+      "seed": 92173,
+      "group": 6,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.75,
+        21.875,
+        34.75,
+        21.5
+      ]
+    },
+    {
+      "id": "88fdbef926fa",
+      "seed": 92173,
+      "group": 6,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.875,
+        31.375,
+        17.0,
+        17.5
+      ]
+    },
+    {
+      "id": "bd28ae532243",
+      "seed": 92173,
+      "group": 6,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        20.25,
+        19.0,
+        23.125
+      ]
+    },
+    {
+      "id": "e024542c7060",
+      "seed": 92173,
+      "group": 6,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.75,
+        34.0,
+        18.75,
+        17.625
+      ]
+    },
+    {
+      "id": "15e4f04abd5f",
+      "seed": 92173,
+      "group": 6,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.75,
+        19.875,
+        35.25,
+        22.0
+      ]
+    },
+    {
+      "id": "3181ace10b3f",
+      "seed": 92173,
+      "group": 7,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.75,
+        34.25,
+        18.375,
+        18.875
+      ]
+    },
+    {
+      "id": "4af7df482057",
+      "seed": 92173,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.375,
+        20.375,
+        35.25,
+        22.25
+      ]
+    },
+    {
+      "id": "a19182c7f222",
+      "seed": 92173,
+      "group": 7,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.125,
+        19.0,
+        19.25,
+        34.5
+      ]
+    },
+    {
+      "id": "a13bfe548941",
+      "seed": 92173,
+      "group": 7,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.75,
+        20.5,
+        34.75
+      ]
+    },
+    {
+      "id": "e7cace161b3e",
+      "seed": 92173,
+      "group": 7,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        17.875,
+        32.0,
+        17.0,
+        15.8125
+      ]
+    },
+    {
+      "id": "a6a4a562c101",
+      "seed": 92173,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        17.625,
+        18.875,
+        33.25,
+        21.625
+      ]
+    },
+    {
+      "id": "17ee13ec80a4",
+      "seed": 92173,
+      "group": 7,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        32.75,
+        19.25,
+        18.75,
+        25.125
+      ]
+    },
+    {
+      "id": "67003ffabb29",
+      "seed": 92173,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.125,
+        21.875,
+        35.25,
+        22.5
+      ]
+    },
+    {
+      "id": "b2a1ada38d23",
+      "seed": 92173,
+      "group": 7,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.375,
+        19.25,
+        21.125,
+        34.25
+      ]
+    },
+    {
+      "id": "b096fdfa25f4",
+      "seed": 92173,
+      "group": 7,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.5,
+        20.125,
+        19.75,
+        23.125
+      ]
+    },
+    {
+      "id": "e17c56c4fa5f",
+      "seed": 92173,
+      "group": 7,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.5,
+        33.0,
+        18.125,
+        18.25
+      ]
+    },
+    {
+      "id": "9640f135358b",
+      "seed": 92173,
+      "group": 8,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.5,
+        19.125,
+        18.625,
+        21.5
+      ]
+    },
+    {
+      "id": "8ba726487add",
+      "seed": 92173,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.25,
+        33.5,
+        18.625,
+        17.875
+      ]
+    },
+    {
+      "id": "a01486548798",
+      "seed": 92173,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.25,
+        20.5,
+        35.5,
+        22.25
+      ]
+    },
+    {
+      "id": "afef2925cd2b",
+      "seed": 92173,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.5,
+        19.5,
+        19.625,
+        34.0
+      ]
+    },
+    {
+      "id": "57590700bd4b",
+      "seed": 92173,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.5,
+        33.75,
+        18.0,
+        19.0
+      ]
+    },
+    {
+      "id": "bb4193c00b05",
+      "seed": 92173,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.625,
+        19.25,
+        34.5,
+        22.75
+      ]
+    },
+    {
+      "id": "def703737a9d",
+      "seed": 92173,
+      "group": 8,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.5,
+        20.625,
+        20.0,
+        21.375
+      ]
+    },
+    {
+      "id": "f171c67b02f6",
+      "seed": 92173,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.375,
+        21.625,
+        35.75
+      ]
+    },
+    {
+      "id": "86ec216607d1",
+      "seed": 92173,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.0,
+        20.375,
+        22.25,
+        34.25
+      ]
+    },
+    {
+      "id": "a924972c7c73",
+      "seed": 92173,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.125,
+        33.75,
+        17.875,
+        17.25
+      ]
+    },
+    {
+      "id": "472fde14a437",
+      "seed": 92173,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.0,
+        20.0,
+        34.5,
+        20.625
+      ]
+    },
+    {
+      "id": "a4394b18884f",
+      "seed": 92173,
+      "group": 9,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        32.5,
+        19.75,
+        19.0,
+        21.25
+      ]
+    },
+    {
+      "id": "aef597eb3dcd",
+      "seed": 92173,
+      "group": 9,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.625,
+        33.25,
+        18.25,
+        16.625
+      ]
+    },
+    {
+      "id": "eab568e5deb9",
+      "seed": 92173,
+      "group": 9,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.375,
+        19.0,
+        20.0,
+        35.25
+      ]
+    },
+    {
+      "id": "138bc214ff93",
+      "seed": 92173,
+      "group": 9,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.25,
+        19.375,
+        33.25,
+        21.375
+      ]
+    },
+    {
+      "id": "eec1a7891235",
+      "seed": 92173,
+      "group": 9,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.875,
+        22.75,
+        24.75,
+        31.375
+      ]
+    },
+    {
+      "id": "1958c413ff1d",
+      "seed": 92173,
+      "group": 9,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.375,
+        20.75,
+        35.0,
+        21.375
+      ]
+    },
+    {
+      "id": "247a20ba5681",
+      "seed": 92173,
+      "group": 9,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        20.25,
+        18.875,
+        21.125
+      ]
+    },
+    {
+      "id": "e50aad432e41",
+      "seed": 92173,
+      "group": 9,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.25,
+        19.25,
+        21.125,
+        35.25
+      ]
+    },
+    {
+      "id": "1b2189a12c1d",
+      "seed": 92173,
+      "group": 9,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.875,
+        33.0,
+        17.75,
+        17.75
+      ]
+    },
+    {
+      "id": "83616c17e62e",
+      "seed": 92173,
+      "group": 10,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.0,
+        20.5,
+        21.5,
+        35.25
+      ]
+    },
+    {
+      "id": "cec445f3b93b",
+      "seed": 92173,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.5,
+        20.25,
+        35.0,
+        21.75
+      ]
+    },
+    {
+      "id": "ee24ca44d97e",
+      "seed": 92173,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.75,
+        32.5,
+        17.25,
+        17.875
+      ]
+    },
+    {
+      "id": "d1bc6eb4babf",
+      "seed": 92173,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.0,
+        20.625,
+        34.5,
+        22.0
+      ]
+    },
+    {
+      "id": "8be98b72a118",
+      "seed": 92173,
+      "group": 10,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        32.75,
+        19.625,
+        18.875,
+        21.5
+      ]
+    },
+    {
+      "id": "9c47113ceb1c",
+      "seed": 92173,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.25,
+        33.5,
+        19.0,
+        19.0
+      ]
+    },
+    {
+      "id": "b12b40693c22",
+      "seed": 92173,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.5,
+        33.25,
+        17.375,
+        16.125
+      ]
+    },
+    {
+      "id": "362b4c51bfb9",
+      "seed": 92173,
+      "group": 10,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        21.375,
+        19.375,
+        21.5
+      ]
+    },
+    {
+      "id": "ccf020106dfb",
+      "seed": 92173,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        20.625,
+        35.5,
+        21.75
+      ]
+    },
+    {
+      "id": "696db2aea795",
+      "seed": 92173,
+      "group": 11,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.125,
+        19.75,
+        33.75
+      ]
+    },
+    {
+      "id": "2fe826336b56",
+      "seed": 92173,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.625,
+        24.0,
+        34.75,
+        21.875
+      ]
+    },
+    {
+      "id": "4f4d4633ae0f",
+      "seed": 92173,
+      "group": 11,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.375,
+        19.5,
+        21.125,
+        34.75
+      ]
+    },
+    {
+      "id": "f2c1f7733377",
+      "seed": 92173,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.25,
+        32.5,
+        17.25,
+        18.25
+      ]
+    },
+    {
+      "id": "564b3f4157d8",
+      "seed": 92173,
+      "group": 11,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.25,
+        20.0,
+        19.25,
+        21.5
+      ]
+    },
+    {
+      "id": "1b0c4def06af",
+      "seed": 92173,
+      "group": 11,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.875,
+        22.375,
+        35.75
+      ]
+    },
+    {
+      "id": "01ee3d54d16f",
+      "seed": 92173,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.375,
+        33.0,
+        17.875,
+        16.375
+      ]
+    },
+    {
+      "id": "5b7d45b6da77",
+      "seed": 92173,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.25,
+        20.125,
+        34.75,
+        22.125
+      ]
+    },
+    {
+      "id": "0b91cdc90012",
+      "seed": 92173,
+      "group": 11,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.5,
+        21.75,
+        34.5
+      ]
+    },
+    {
+      "id": "aa398b08af6a",
+      "seed": 92173,
+      "group": 11,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.125,
+        21.0,
+        21.5,
+        34.25
+      ]
+    },
+    {
+      "id": "88f3966be9a0",
+      "seed": 92173,
+      "group": 11,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.5,
+        21.5,
+        21.25,
+        24.25
+      ]
+    },
+    {
+      "id": "16e3c597aa3e",
+      "seed": 92173,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.0,
+        33.5,
+        17.75,
+        17.375
+      ]
+    },
+    {
+      "id": "1e723a67e7dc",
+      "seed": 92173,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.125,
+        19.5,
+        34.0,
+        22.5
+      ]
+    },
+    {
+      "id": "a37b60c6295c",
+      "seed": 99721,
+      "group": 0,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        21.625,
+        20.5,
+        24.75
+      ]
+    },
+    {
+      "id": "30fe75ef90e7",
+      "seed": 99721,
+      "group": 0,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.0,
+        20.25,
+        20.375,
+        34.75
+      ]
+    },
+    {
+      "id": "ab01d6e17c55",
+      "seed": 99721,
+      "group": 0,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.875,
+        19.625,
+        34.25,
+        21.5
+      ]
+    },
+    {
+      "id": "d7f333de748f",
+      "seed": 99721,
+      "group": 0,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.75,
+        19.5,
+        19.25,
+        34.0
+      ]
+    },
+    {
+      "id": "be90f7ebc121",
+      "seed": 99721,
+      "group": 0,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.375,
+        32.25,
+        16.625,
+        16.75
+      ]
+    },
+    {
+      "id": "4e7c78e24662",
+      "seed": 99721,
+      "group": 0,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.75,
+        19.125,
+        20.25,
+        34.5
+      ]
+    },
+    {
+      "id": "13e41a25e910",
+      "seed": 99721,
+      "group": 0,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.625,
+        22.375,
+        35.5,
+        22.25
+      ]
+    },
+    {
+      "id": "f3fd383c3d53",
+      "seed": 99721,
+      "group": 0,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.5,
+        19.25,
+        21.625,
+        35.25
+      ]
+    },
+    {
+      "id": "fc1a4220bef7",
+      "seed": 99721,
+      "group": 0,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.0,
+        19.25,
+        18.875,
+        21.0
+      ]
+    },
+    {
+      "id": "f1d59880a3a4",
+      "seed": 99721,
+      "group": 0,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.5,
+        34.0,
+        19.5,
+        18.375
+      ]
+    },
+    {
+      "id": "e80ea786d513",
+      "seed": 99721,
+      "group": 1,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.125,
+        19.625,
+        21.125,
+        35.0
+      ]
+    },
+    {
+      "id": "f3b3e4747dea",
+      "seed": 99721,
+      "group": 1,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.5,
+        22.125,
+        19.5,
+        21.25
+      ]
+    },
+    {
+      "id": "725ade842dc2",
+      "seed": 99721,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.125,
+        20.75,
+        36.25,
+        22.375
+      ]
+    },
+    {
+      "id": "c4b14c24e57a",
+      "seed": 99721,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.375,
+        34.0,
+        18.625,
+        18.125
+      ]
+    },
+    {
+      "id": "c2666bbd70a5",
+      "seed": 99721,
+      "group": 1,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.125,
+        19.125,
+        19.75,
+        33.25
+      ]
+    },
+    {
+      "id": "ea64e7cde76d",
+      "seed": 99721,
+      "group": 1,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.375,
+        19.0,
+        20.125,
+        35.5
+      ]
+    },
+    {
+      "id": "821aa8c272b2",
+      "seed": 99721,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.0,
+        32.5,
+        17.25,
+        16.5
+      ]
+    },
+    {
+      "id": "07553f7dbccb",
+      "seed": 99721,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.5,
+        18.75,
+        33.75,
+        21.125
+      ]
+    },
+    {
+      "id": "e66a3855bb8e",
+      "seed": 99721,
+      "group": 1,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        20.75,
+        19.875,
+        21.875
+      ]
+    },
+    {
+      "id": "c4ce5fead137",
+      "seed": 99721,
+      "group": 1,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.5,
+        20.75,
+        34.25
+      ]
+    },
+    {
+      "id": "9ab17140accc",
+      "seed": 99721,
+      "group": 1,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.375,
+        19.875,
+        21.625,
+        35.25
+      ]
+    },
+    {
+      "id": "bf713f5be0f8",
+      "seed": 99721,
+      "group": 1,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.0,
+        19.875,
+        35.0,
+        23.0
+      ]
+    },
+    {
+      "id": "ea9590ee7e0d",
+      "seed": 99721,
+      "group": 1,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.125,
+        32.75,
+        17.75,
+        18.0
+      ]
+    },
+    {
+      "id": "b5003c760e4e",
+      "seed": 99721,
+      "group": 2,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.0,
+        19.375,
+        20.25,
+        35.5
+      ]
+    },
+    {
+      "id": "ce6697d029f7",
+      "seed": 99721,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        17.75,
+        32.75,
+        17.375,
+        16.375
+      ]
+    },
+    {
+      "id": "b9c2b5c89198",
+      "seed": 99721,
+      "group": 2,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.0,
+        19.5,
+        18.5,
+        23.25
+      ]
+    },
+    {
+      "id": "e37e0385bf18",
+      "seed": 99721,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.625,
+        20.25,
+        35.0,
+        21.75
+      ]
+    },
+    {
+      "id": "e9066eef8579",
+      "seed": 99721,
+      "group": 2,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.25,
+        20.375,
+        22.0,
+        34.0
+      ]
+    },
+    {
+      "id": "fcdcc657cb33",
+      "seed": 99721,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.625,
+        21.125,
+        35.5,
+        21.375
+      ]
+    },
+    {
+      "id": "4512bdeff641",
+      "seed": 99721,
+      "group": 2,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.125,
+        19.5,
+        20.875,
+        34.5
+      ]
+    },
+    {
+      "id": "57427496235c",
+      "seed": 99721,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.125,
+        34.5,
+        18.875,
+        19.25
+      ]
+    },
+    {
+      "id": "c3d0cd6c09c0",
+      "seed": 99721,
+      "group": 2,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.25,
+        19.625,
+        18.75,
+        20.25
+      ]
+    },
+    {
+      "id": "8cfd278e23b5",
+      "seed": 99721,
+      "group": 2,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.75,
+        20.375,
+        34.75,
+        21.25
+      ]
+    },
+    {
+      "id": "cb82e2a90695",
+      "seed": 99721,
+      "group": 2,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.5,
+        33.25,
+        18.0,
+        18.875
+      ]
+    },
+    {
+      "id": "c5ea283e00d3",
+      "seed": 99721,
+      "group": 2,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        21.0,
+        20.25,
+        20.75,
+        31.625
+      ]
+    },
+    {
+      "id": "45032b8d7471",
+      "seed": 99721,
+      "group": 2,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.25,
+        19.0,
+        19.625,
+        34.5
+      ]
+    },
+    {
+      "id": "2b06d6c92d03",
+      "seed": 99721,
+      "group": 3,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.125,
+        32.75,
+        17.0,
+        15.5
+      ]
+    },
+    {
+      "id": "1d8ce16cbdf1",
+      "seed": 99721,
+      "group": 3,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.25,
+        19.125,
+        19.625,
+        34.5
+      ]
+    },
+    {
+      "id": "c2084f854c16",
+      "seed": 99721,
+      "group": 3,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.75,
+        20.5,
+        34.5,
+        21.5
+      ]
+    },
+    {
+      "id": "b483f8ebc626",
+      "seed": 99721,
+      "group": 3,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        32.5,
+        19.875,
+        19.0,
+        26.375
+      ]
+    },
+    {
+      "id": "d5265c633f00",
+      "seed": 99721,
+      "group": 3,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.625,
+        33.25,
+        18.375,
+        16.75
+      ]
+    },
+    {
+      "id": "65f43c97eefd",
+      "seed": 99721,
+      "group": 3,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        35.0,
+        21.5,
+        20.0,
+        24.125
+      ]
+    },
+    {
+      "id": "5f319c28aaa2",
+      "seed": 99721,
+      "group": 3,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.375,
+        20.75,
+        21.375,
+        35.25
+      ]
+    },
+    {
+      "id": "1f89dff9f249",
+      "seed": 99721,
+      "group": 3,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.375,
+        20.25,
+        20.5,
+        35.75
+      ]
+    },
+    {
+      "id": "bf5b8524d0ba",
+      "seed": 99721,
+      "group": 3,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.25,
+        22.875,
+        34.0,
+        21.25
+      ]
+    },
+    {
+      "id": "9fc72a7d369b",
+      "seed": 99721,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.625,
+        20.375,
+        34.0
+      ]
+    },
+    {
+      "id": "a044e5195ac9",
+      "seed": 99721,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.625,
+        21.125,
+        34.5,
+        22.75
+      ]
+    },
+    {
+      "id": "d9e34c834703",
+      "seed": 99721,
+      "group": 4,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.25,
+        19.875,
+        20.0,
+        21.75
+      ]
+    },
+    {
+      "id": "ff23b99f99f7",
+      "seed": 99721,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        17.875,
+        32.25,
+        18.25,
+        18.5
+      ]
+    },
+    {
+      "id": "28e384975743",
+      "seed": 99721,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        20.375,
+        34.75,
+        18.875,
+        17.75
+      ]
+    },
+    {
+      "id": "060a1aa46268",
+      "seed": 99721,
+      "group": 4,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        22.625,
+        19.5,
+        22.125
+      ]
+    },
+    {
+      "id": "5a5a7347b88e",
+      "seed": 99721,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.75,
+        19.375,
+        22.375,
+        35.5
+      ]
+    },
+    {
+      "id": "e26a99226d71",
+      "seed": 99721,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.5,
+        19.625,
+        21.125,
+        34.5
+      ]
+    },
+    {
+      "id": "6b60bac62177",
+      "seed": 99721,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.625,
+        19.5,
+        33.75,
+        21.625
+      ]
+    },
+    {
+      "id": "cbfdd7abe38c",
+      "seed": 99721,
+      "group": 4,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.625,
+        20.25,
+        35.0,
+        21.625
+      ]
+    },
+    {
+      "id": "ed9e397f30f6",
+      "seed": 99721,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.125,
+        19.875,
+        21.0,
+        32.75
+      ]
+    },
+    {
+      "id": "1e2da4b15978",
+      "seed": 99721,
+      "group": 4,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.75,
+        33.0,
+        17.625,
+        17.25
+      ]
+    },
+    {
+      "id": "1bc7804e8226",
+      "seed": 99721,
+      "group": 4,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        17.875,
+        18.75,
+        20.25,
+        34.25
+      ]
+    },
+    {
+      "id": "7b8f9b4e1674",
+      "seed": 99721,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.25,
+        34.5,
+        18.125,
+        17.5
+      ]
+    },
+    {
+      "id": "12b82086f670",
+      "seed": 99721,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.375,
+        21.5,
+        21.75,
+        35.0
+      ]
+    },
+    {
+      "id": "c97afa2e639c",
+      "seed": 99721,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.875,
+        20.125,
+        20.125,
+        34.75
+      ]
+    },
+    {
+      "id": "113ba3ff9376",
+      "seed": 99721,
+      "group": 5,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        32.5,
+        19.25,
+        18.5,
+        22.25
+      ]
+    },
+    {
+      "id": "a0848c245c2a",
+      "seed": 99721,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        20.875,
+        34.0,
+        20.75
+      ]
+    },
+    {
+      "id": "6eca611220ce",
+      "seed": 99721,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        21.0,
+        20.875,
+        20.625,
+        32.75
+      ]
+    },
+    {
+      "id": "df3d19169ab8",
+      "seed": 99721,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.125,
+        21.0,
+        35.5,
+        23.5
+      ]
+    },
+    {
+      "id": "640b0e2ca51b",
+      "seed": 99721,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.0,
+        18.5,
+        19.625,
+        35.5
+      ]
+    },
+    {
+      "id": "f205b186cb4b",
+      "seed": 99721,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.125,
+        32.25,
+        17.625,
+        18.25
+      ]
+    },
+    {
+      "id": "9f2d880daee3",
+      "seed": 99721,
+      "group": 5,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.75,
+        19.75,
+        34.25,
+        21.0
+      ]
+    },
+    {
+      "id": "e15459da2bfd",
+      "seed": 99721,
+      "group": 5,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.375,
+        33.5,
+        17.5,
+        17.875
+      ]
+    },
+    {
+      "id": "b9f96bc9239e",
+      "seed": 99721,
+      "group": 5,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.5,
+        20.25,
+        19.375,
+        23.75
+      ]
+    },
+    {
+      "id": "09ffd543aac7",
+      "seed": 99721,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.625,
+        19.75,
+        33.5
+      ]
+    },
+    {
+      "id": "73ebb1d1327c",
+      "seed": 99721,
+      "group": 5,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.25,
+        19.25,
+        34.75
+      ]
+    },
+    {
+      "id": "c33c9d84e299",
+      "seed": 99721,
+      "group": 6,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.25,
+        33.75,
+        17.875,
+        17.75
+      ]
+    },
+    {
+      "id": "f816ea6c410f",
+      "seed": 99721,
+      "group": 6,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.25,
+        20.625,
+        35.0,
+        22.5
+      ]
+    },
+    {
+      "id": "ecec63fef59f",
+      "seed": 99721,
+      "group": 6,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        32.0,
+        18.75,
+        18.625,
+        22.875
+      ]
+    },
+    {
+      "id": "91beb333959c",
+      "seed": 99721,
+      "group": 6,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.25,
+        20.875,
+        21.125,
+        25.0
+      ]
+    },
+    {
+      "id": "fd02873d82c3",
+      "seed": 99721,
+      "group": 6,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.375,
+        20.375,
+        35.5,
+        21.75
+      ]
+    },
+    {
+      "id": "e94bb171af7d",
+      "seed": 99721,
+      "group": 6,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.125,
+        33.0,
+        18.25,
+        18.5
+      ]
+    },
+    {
+      "id": "dc618a34835d",
+      "seed": 99721,
+      "group": 6,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.0,
+        19.25,
+        19.625,
+        35.25
+      ]
+    },
+    {
+      "id": "63caeacfa7f9",
+      "seed": 99721,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        20.375,
+        21.375,
+        34.75,
+        22.625
+      ]
+    },
+    {
+      "id": "3e637c5002d0",
+      "seed": 99721,
+      "group": 7,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.25,
+        19.625,
+        20.375,
+        33.5
+      ]
+    },
+    {
+      "id": "73c26599ea73",
+      "seed": 99721,
+      "group": 7,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.125,
+        33.25,
+        18.5,
+        18.125
+      ]
+    },
+    {
+      "id": "bb4d6001968c",
+      "seed": 99721,
+      "group": 7,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.5,
+        19.25,
+        20.375,
+        34.75
+      ]
+    },
+    {
+      "id": "276e73ed9028",
+      "seed": 99721,
+      "group": 7,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        32.75,
+        19.375,
+        18.125,
+        21.25
+      ]
+    },
+    {
+      "id": "4fea502bdcd7",
+      "seed": 99721,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.5,
+        21.875,
+        35.5,
+        21.875
+      ]
+    },
+    {
+      "id": "f4f3ebc2c8d6",
+      "seed": 99721,
+      "group": 7,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.0,
+        33.0,
+        18.125,
+        17.0
+      ]
+    },
+    {
+      "id": "8b94f88308f6",
+      "seed": 99721,
+      "group": 7,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.625,
+        20.25,
+        22.375,
+        35.25
+      ]
+    },
+    {
+      "id": "8a344c983a9b",
+      "seed": 99721,
+      "group": 7,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.25,
+        33.25,
+        17.75,
+        16.625
+      ]
+    },
+    {
+      "id": "cfbe76055e5c",
+      "seed": 99721,
+      "group": 7,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.125,
+        20.875,
+        36.0,
+        22.0
+      ]
+    },
+    {
+      "id": "58cfb8949245",
+      "seed": 99721,
+      "group": 7,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.25,
+        19.25,
+        18.625,
+        24.0
+      ]
+    },
+    {
+      "id": "1995b349e65a",
+      "seed": 99721,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.875,
+        19.875,
+        34.75,
+        21.375
+      ]
+    },
+    {
+      "id": "0792425a5584",
+      "seed": 99721,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        20.0,
+        20.625,
+        22.25,
+        36.0
+      ]
+    },
+    {
+      "id": "e73845fe5fdf",
+      "seed": 99721,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.0,
+        33.0,
+        17.125,
+        16.5
+      ]
+    },
+    {
+      "id": "34d6b96dba58",
+      "seed": 99721,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        19.25,
+        20.875,
+        35.25
+      ]
+    },
+    {
+      "id": "6a755f48ca4e",
+      "seed": 99721,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        17.875,
+        33.0,
+        17.0,
+        15.8125
+      ]
+    },
+    {
+      "id": "2cc99b536902",
+      "seed": 99721,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        21.25,
+        35.0,
+        22.125
+      ]
+    },
+    {
+      "id": "25e4c10a6272",
+      "seed": 99721,
+      "group": 8,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.25,
+        20.375,
+        19.5,
+        22.25
+      ]
+    },
+    {
+      "id": "2a2d2ef20a9c",
+      "seed": 99721,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.125,
+        20.0,
+        20.125,
+        35.25
+      ]
+    },
+    {
+      "id": "df59987fa89b",
+      "seed": 99721,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.375,
+        19.5,
+        20.125,
+        35.0
+      ]
+    },
+    {
+      "id": "6c8f7145856d",
+      "seed": 99721,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.625,
+        19.75,
+        20.0,
+        34.25
+      ]
+    },
+    {
+      "id": "e2673a869de7",
+      "seed": 99721,
+      "group": 8,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.25,
+        33.5,
+        18.125,
+        17.125
+      ]
+    },
+    {
+      "id": "bd7d90c37c86",
+      "seed": 99721,
+      "group": 8,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.5,
+        20.75,
+        20.5,
+        22.875
+      ]
+    },
+    {
+      "id": "cb91d3a321d1",
+      "seed": 99721,
+      "group": 8,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        20.375,
+        21.375,
+        34.5
+      ]
+    },
+    {
+      "id": "b3a482c1e3e9",
+      "seed": 99721,
+      "group": 8,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.375,
+        20.5,
+        34.75,
+        20.75
+      ]
+    },
+    {
+      "id": "27a233982179",
+      "seed": 99721,
+      "group": 9,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.125,
+        19.625,
+        19.625,
+        34.5
+      ]
+    },
+    {
+      "id": "f83c7161de96",
+      "seed": 99721,
+      "group": 9,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.25,
+        19.625,
+        20.75,
+        35.0
+      ]
+    },
+    {
+      "id": "264c55605143",
+      "seed": 99721,
+      "group": 9,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.25,
+        19.25,
+        18.0,
+        20.25
+      ]
+    },
+    {
+      "id": "f8948ef4b651",
+      "seed": 99721,
+      "group": 9,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.25,
+        20.875,
+        34.5,
+        21.25
+      ]
+    },
+    {
+      "id": "59d26999038f",
+      "seed": 99721,
+      "group": 9,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        17.625,
+        32.25,
+        17.375,
+        16.875
+      ]
+    },
+    {
+      "id": "a31161d52530",
+      "seed": 99721,
+      "group": 9,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.0,
+        20.5,
+        21.875,
+        35.5
+      ]
+    },
+    {
+      "id": "ef4c81f2a908",
+      "seed": 99721,
+      "group": 9,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.75,
+        21.25,
+        19.375,
+        22.125
+      ]
+    },
+    {
+      "id": "ade36121ed44",
+      "seed": 99721,
+      "group": 9,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.25,
+        33.0,
+        17.875,
+        16.875
+      ]
+    },
+    {
+      "id": "f6600a4c1a8f",
+      "seed": 99721,
+      "group": 9,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.0,
+        21.0,
+        35.5,
+        23.25
+      ]
+    },
+    {
+      "id": "6a151eae977c",
+      "seed": 99721,
+      "group": 10,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        33.25,
+        19.875,
+        19.125,
+        22.125
+      ]
+    },
+    {
+      "id": "bfe852994676",
+      "seed": 99721,
+      "group": 10,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.375,
+        19.875,
+        20.875,
+        34.25
+      ]
+    },
+    {
+      "id": "8015f222f0eb",
+      "seed": 99721,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.0,
+        21.875,
+        34.5,
+        21.5
+      ]
+    },
+    {
+      "id": "2da7cf481d3f",
+      "seed": 99721,
+      "group": 10,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.375,
+        19.625,
+        20.125,
+        33.5
+      ]
+    },
+    {
+      "id": "739f46427ed2",
+      "seed": 99721,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        17.875,
+        32.5,
+        18.0,
+        19.625
+      ]
+    },
+    {
+      "id": "c14a2e2b3e3c",
+      "seed": 99721,
+      "group": 10,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.0,
+        19.875,
+        19.25,
+        21.875
+      ]
+    },
+    {
+      "id": "53ff112ae840",
+      "seed": 99721,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        21.125,
+        34.25,
+        21.625
+      ]
+    },
+    {
+      "id": "5a5933619026",
+      "seed": 99721,
+      "group": 10,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.0,
+        19.875,
+        20.375,
+        35.75
+      ]
+    },
+    {
+      "id": "63d2af5cd16a",
+      "seed": 99721,
+      "group": 10,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.125,
+        20.5,
+        21.125,
+        35.25
+      ]
+    },
+    {
+      "id": "0639442a2abe",
+      "seed": 99721,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        17.875,
+        32.0,
+        17.375,
+        17.125
+      ]
+    },
+    {
+      "id": "384cac0aceb9",
+      "seed": 99721,
+      "group": 10,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.625,
+        33.25,
+        17.25,
+        16.125
+      ]
+    },
+    {
+      "id": "285707ff3249",
+      "seed": 99721,
+      "group": 10,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.625,
+        20.375,
+        21.125,
+        34.5
+      ]
+    },
+    {
+      "id": "ce4804f7644d",
+      "seed": 99721,
+      "group": 10,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.75,
+        20.0,
+        34.75,
+        21.5
+      ]
+    },
+    {
+      "id": "0e06f75e09a4",
+      "seed": 99721,
+      "group": 10,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        17.875,
+        19.125,
+        20.0,
+        34.5
+      ]
+    },
+    {
+      "id": "d635ee75fdce",
+      "seed": 99721,
+      "group": 11,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        34.0,
+        20.75,
+        20.375,
+        23.0
+      ]
+    },
+    {
+      "id": "5a6a8dc30ede",
+      "seed": 99721,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        18.875,
+        33.0,
+        17.25,
+        15.875
+      ]
+    },
+    {
+      "id": "d6a5e9908648",
+      "seed": 99721,
+      "group": 11,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        18.25,
+        19.25,
+        21.0,
+        35.0
+      ]
+    },
+    {
+      "id": "2a80f2625b9d",
+      "seed": 99721,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        18.875,
+        19.625,
+        35.0,
+        21.625
+      ]
+    },
+    {
+      "id": "0e1e0e4fb6d5",
+      "seed": 99721,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.875,
+        20.5,
+        34.5,
+        21.5
+      ]
+    },
+    {
+      "id": "dddf890da5c1",
+      "seed": 99721,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        19.875,
+        33.5,
+        18.125,
+        17.375
+      ]
+    },
+    {
+      "id": "797ac7ac57ea",
+      "seed": 99721,
+      "group": 11,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        19.0,
+        19.625,
+        20.25,
+        34.0
+      ]
+    },
+    {
+      "id": "d9b4ede68f21",
+      "seed": 99721,
+      "group": 11,
+      "expected": "D",
+      "predicted": "D",
+      "scores": [
+        17.5,
+        17.625,
+        19.125,
+        34.0
+      ]
+    },
+    {
+      "id": "63de42c4ae64",
+      "seed": 99721,
+      "group": 11,
+      "expected": "C",
+      "predicted": "C",
+      "scores": [
+        19.5,
+        20.375,
+        34.25,
+        21.5
+      ]
+    },
+    {
+      "id": "a9317b2c6e83",
+      "seed": 99721,
+      "group": 11,
+      "expected": "B",
+      "predicted": "B",
+      "scores": [
+        17.625,
+        33.0,
+        17.25,
+        17.0
+      ]
+    },
+    {
+      "id": "e6af75c36ba6",
+      "seed": 99721,
+      "group": 11,
+      "expected": "A",
+      "predicted": "A",
+      "scores": [
+        32.25,
+        19.375,
+        18.875,
+        22.75
+      ]
+    }
+  ],
+  "fresh_seeds": [
+    92357,
+    92173,
+    99721
+  ],
+  "base_decisions": [
+    [
+      1,
+      0,
+      0,
+      1,
+      1,
+      null
+    ],
+    [
+      0,
+      2,
+      2,
+      0,
+      0,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      null,
+      1,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      null,
+      1,
+      null
+    ],
+    [
+      2,
+      1,
+      1,
+      0,
+      2,
+      null
+    ],
+    [
+      2,
+      1,
+      0,
+      0,
+      0,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      null,
+      1,
+      null
+    ],
+    [
+      null,
+      1,
+      2,
+      2,
+      2,
+      null
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      null
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      1,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      null,
+      2,
+      null
+    ],
+    [
+      null,
+      2,
+      0,
+      0,
+      0,
+      null
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      null
+    ],
+    [
+      2,
+      1,
+      0,
+      0,
+      0,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      2,
+      null
+    ],
+    [
+      1,
+      1,
+      1,
+      null,
+      0,
+      null
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    [
+      2,
+      1,
+      1,
+      1,
+      1,
+      null
+    ],
+    [
+      null,
+      1,
+      1,
+      null,
+      0,
+      null
+    ],
+    [
+      null,
+      2,
+      2,
+      null,
+      1,
+      null
+    ],
+    [
+      0,
+      2,
+      2,
+      0,
+      0,
+      null
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      1,
+      null
+    ],
+    [
+      null,
+      null,
+      2,
+      null,
+      1,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      0,
+      0,
+      null
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      null
+    ],
+    [
+      0,
+      2,
+      1,
+      1,
+      1,
+      null
+    ],
+    [
+      null,
+      1,
+      1,
+      1,
+      1,
+      null
+    ],
+    [
+      null,
+      1,
+      1,
+      null,
+      0,
+      null
+    ],
+    [
+      0,
+      1,
+      1,
+      2,
+      2,
+      null
+    ],
+    [
+      0,
+      2,
+      1,
+      1,
+      1,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      null,
+      1,
+      null
+    ],
+    [
+      null,
+      2,
+      0,
+      0,
+      0,
+      null
+    ],
+    [
+      2,
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      2,
+      1,
+      null
+    ],
+    [
+      null,
+      2,
+      1,
+      1,
+      1,
+      null
+    ]
+  ],
+  "adapter_decisions": [
+    [
+      1,
+      0,
+      0,
+      1,
+      1,
+      null
+    ],
+    [
+      1,
+      2,
+      2,
+      1,
+      1,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      null,
+      1,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      null,
+      1,
+      null
+    ],
+    [
+      2,
+      1,
+      1,
+      2,
+      2,
+      null
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      null,
+      1,
+      null
+    ],
+    [
+      null,
+      1,
+      1,
+      null,
+      0,
+      null
+    ],
+    [
+      2,
+      1,
+      1,
+      2,
+      2,
+      null
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      1,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      null,
+      2,
+      null
+    ],
+    [
+      null,
+      2,
+      2,
+      null,
+      1,
+      null
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      null
+    ],
+    [
+      2,
+      1,
+      1,
+      2,
+      2,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      null,
+      2,
+      null
+    ],
+    [
+      null,
+      1,
+      1,
+      null,
+      0,
+      null
+    ],
+    [
+      2,
+      0,
+      0,
+      2,
+      2,
+      null
+    ],
+    [
+      0,
+      2,
+      2,
+      0,
+      0,
+      null
+    ],
+    [
+      null,
+      1,
+      1,
+      null,
+      0,
+      null
+    ],
+    [
+      null,
+      2,
+      2,
+      null,
+      1,
+      null
+    ],
+    [
+      0,
+      2,
+      2,
+      0,
+      0,
+      null
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      1,
+      null
+    ],
+    [
+      null,
+      2,
+      2,
+      null,
+      1,
+      null
+    ],
+    [
+      null,
+      1,
+      1,
+      null,
+      2,
+      null
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      null
+    ],
+    [
+      0,
+      2,
+      2,
+      0,
+      0,
+      null
+    ],
+    [
+      null,
+      2,
+      2,
+      null,
+      0,
+      null
+    ],
+    [
+      null,
+      1,
+      1,
+      null,
+      0,
+      null
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      null
+    ],
+    [
+      0,
+      2,
+      2,
+      0,
+      0,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      null,
+      1,
+      null
+    ],
+    [
+      null,
+      2,
+      2,
+      null,
+      1,
+      null
+    ],
+    [
+      2,
+      1,
+      1,
+      2,
+      2,
+      null
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      null,
+      1,
+      null
+    ],
+    [
+      null,
+      2,
+      2,
+      null,
+      0,
+      null
+    ]
+  ]
+}

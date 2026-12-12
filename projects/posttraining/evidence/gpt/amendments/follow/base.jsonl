@@ -1,0 +1,216 @@
+{"id": "ee125c65c799dd7c", "raw": "{\"limit\":77179,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 22}
+{"id": "2a5d32520e76363d", "raw": "{\"limit\":77179,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 20}
+{"id": "da41c53033176dd3", "raw": "```json\n{\n  \"limit\": 77180,\n  \"test\": \">=\",\n  \"yes\": \"escalate\",\n  \"no\": \"deny\"\n}\n```\n", "stopped": true, "input_tokens": 173, "generated_tokens": 39}
+{"id": "8d8f77f2b849deab", "raw": "{\"limit\":77179,\"test\":\"<\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 181, "generated_tokens": 21}
+{"id": "860c1b4b8f6f1301", "raw": "{\"limit\":77206,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 179, "generated_tokens": 22}
+{"id": "f649c9579c73d4e9", "raw": "{\"limit\":\"77179\",\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 182, "generated_tokens": 22}
+{"id": "93507382d8fdd096", "raw": "{\"limit\":77392,\"test\":\"<\",\"yes\":\"deny\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 171, "generated_tokens": 19}
+{"id": "04d6cb67b88b9098", "raw": "{\"limit\":\"77392\",\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 184, "generated_tokens": 22}
+{"id": "aeabb6d8ca4f633e", "raw": "{\"limit\":77391,\"test\":\">=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 175, "generated_tokens": 22}
+{"id": "c9e1e1042d328435", "raw": "{\"limit\":77392,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 181, "generated_tokens": 22}
+{"id": "5d5b92ea1113c9f9", "raw": "{\"limit\":77443,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 177, "generated_tokens": 22}
+{"id": "575a7e052f8c4b97", "raw": "{\"limit\":77392,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 170, "generated_tokens": 22}
+{"id": "616afb29085bcd7a", "raw": "{\"limit\":77148,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 168, "generated_tokens": 22}
+{"id": "0e61053d69e32dd3", "raw": "{\"limit\":77148,\"test\":\">=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 22}
+{"id": "44cda15fdc88a10e", "raw": "{\"limit\":77147,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 173, "generated_tokens": 22}
+{"id": "4846378eb45c8e48", "raw": "{\"limit\":77148,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 22}
+{"id": "d6b1125422266491", "raw": "{\"limit\":\"77097\",\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 169, "generated_tokens": 22}
+{"id": "f79d17f6f4548489", "raw": "{\"limit\":77148,\"test\":\">=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 22}
+{"id": "70b4bb0ca1570e7f", "raw": "{\"limit\":78414,\"test\":\">\",\"yes\":\"ask\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 171, "generated_tokens": 19}
+{"id": "c578b388201ce629", "raw": "{\"limit\":78414,\"test\":\">\",\"yes\":\"ask\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 19}
+{"id": "7ca9a3a9038200d4", "raw": "```json\n{\n  \"limit\": 78415,\n  \"test\": \"<=\",\n  \"yes\": \"pay\",\n  \"no\": \"ask\"\n}\n```\n", "stopped": true, "input_tokens": 167, "generated_tokens": 37}
+{"id": "064c2cd1ff2cb330", "raw": "{\"limit\":78414,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 182, "generated_tokens": 20}
+{"id": "b7af26e8e501328e", "raw": "{\"limit\":78424,\"test\":\">\",\"yes\":\"ask\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 179, "generated_tokens": 19}
+{"id": "8f08684ecde80625", "raw": "{\"limit\":78414,\"test\":\">\",\"yes\":\"deny\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 168, "generated_tokens": 19}
+{"id": "c0e8ae327c4aaedb", "raw": "```json\n{\n  \"limit\": 77404,\n  \"test\": \"<=\",\n  \"yes\": \"deny\",\n  \"no\": \"escalate\"\n}\n```\n", "stopped": true, "input_tokens": 181, "generated_tokens": 39}
+{"id": "d582a9353b057f7a", "raw": "{\"limit\":77404,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 166, "generated_tokens": 22}
+{"id": "114a1c14400d364b", "raw": "{\"limit\":\"77405\",\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 181, "generated_tokens": 22}
+{"id": "7203211abbdb0092", "raw": "{\"limit\":\"77404\",\"test\":\"<\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 21}
+{"id": "12caee220ea75c94", "raw": "{\"limit\":77378,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 182, "generated_tokens": 22}
+{"id": "b9a0e97c2f5e335e", "raw": "{\"limit\":77404,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 169, "generated_tokens": 20}
+{"id": "56d119093a334998", "raw": "{\"limit\":78270,\"test\":\"<\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 167, "generated_tokens": 21}
+{"id": "75f5c4c11607af0f", "raw": "```json\n{\n  \"limit\": 78270,\n  \"test\": \"<\",\n  \"yes\": \"deny\",\n  \"no\": \"escalate\"\n}\n```\n", "stopped": true, "input_tokens": 175, "generated_tokens": 38}
+{"id": "00559ec908b4779a", "raw": "{\"limit\":78269,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 21}
+{"id": "0f38350d06accdcd", "raw": "{\"limit\":78270,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 22}
+{"id": "663b0ee29a2b310c", "raw": "{\"limit\":\"78294\",\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 184, "generated_tokens": 22}
+{"id": "db56ca82d3c82ec2", "raw": "{\"limit\":78270,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 20}
+{"id": "e14b60b7b96499e9", "raw": "{\"limit\":78512,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 22}
+{"id": "51f77a1ed2efb0bf", "raw": "{\"limit\":78512,\"test\":\">=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 22}
+{"id": "355bc38ab050ea5f", "raw": "{\"limit\":78511,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 182, "generated_tokens": 22}
+{"id": "9b61a05bb6a9e69f", "raw": "{\"limit\":78512,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 21}
+{"id": "b2b5c070064a03f9", "raw": "```json\n{\n  \"limit\": 78525,\n  \"test\": \">=\",\n  \"yes\": \"escalate\",\n  \"no\": \"deny\"\n}\n```\n", "stopped": true, "input_tokens": 181, "generated_tokens": 39}
+{"id": "912a6913004307c2", "raw": "{\"limit\":78512,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 20}
+{"id": "0727f76ddde0749c", "raw": "{\"limit\":77992,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 167, "generated_tokens": 21}
+{"id": "47e4c1c656c2f939", "raw": "{\"limit\":77992,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 171, "generated_tokens": 21}
+{"id": "606d93746016e352", "raw": "{\"limit\":77993,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 189, "generated_tokens": 22}
+{"id": "ff3a0d97c72f6af1", "raw": "{\"limit\":77992,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 22}
+{"id": "a805c7f17524ca51", "raw": "{\"limit\":78018,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 175, "generated_tokens": 21}
+{"id": "0fa5f826cc5c8ab0", "raw": "{\"limit\":77992,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 21}
+{"id": "d1759be9cc0c73b0", "raw": "{\"limit\":77704,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 22}
+{"id": "bcd812623633fd97", "raw": "```json\n{\n  \"limit\": 77704,\n  \"test\": \"<=\",\n  \"yes\": \"ask\",\n  \"no\": \"escalate\"\n}\n```\n", "stopped": true, "input_tokens": 183, "generated_tokens": 39}
+{"id": "20e22c555437753a", "raw": "{\"limit\":77705,\"test\":\">=\",\"yes\":\"escalate\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 177, "generated_tokens": 22}
+{"id": "a696d688b5d8145e", "raw": "{\"limit\":77704,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 174, "generated_tokens": 22}
+{"id": "fc3d1ad06b112566", "raw": "{\"limit\":77721,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 22}
+{"id": "01e0f1ca70e437b0", "raw": "{\"limit\":77704,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 179, "generated_tokens": 22}
+{"id": "febf999935e295ff", "raw": "{\"limit\":78022,\"test\":\"<\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 179, "generated_tokens": 19}
+{"id": "a1a97bf20c4e4b36", "raw": "{\"limit\":78022,\"test\":\"<\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 19}
+{"id": "cf072180315628e8", "raw": "{\"limit\":78021,\"test\":\">\",\"yes\":\"deny\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 19}
+{"id": "b0edff1dabe5fb1b", "raw": "{\"limit\":78022,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 181, "generated_tokens": 20}
+{"id": "935f51f9c9a7e7d4", "raw": "{\"limit\":78036,\"test\":\"<\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 179, "generated_tokens": 19}
+{"id": "35fa3d223a51ce24", "raw": "{\"limit\":78022,\"test\":\"<\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 172, "generated_tokens": 21}
+{"id": "cf61006c2c04e3cc", "raw": "{\"limit\":78244,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 174, "generated_tokens": 20}
+{"id": "55cebd162e48ba22", "raw": "{\"limit\":78244,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 179, "generated_tokens": 22}
+{"id": "e678157872c95ae6", "raw": "{\"limit\":78243,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 182, "generated_tokens": 22}
+{"id": "67713b7cf0168ab1", "raw": "{\"limit\":78244,\"test\":\">\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 177, "generated_tokens": 21}
+{"id": "68a04167bacad8d4", "raw": "{\"limit\":78281,\"test\":\">=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 182, "generated_tokens": 22}
+{"id": "3015fd6a86d2e469", "raw": "{\"limit\":78244,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 177, "generated_tokens": 22}
+{"id": "0bc2a26234745795", "raw": "{\"limit\":77661,\"test\":\">\",\"yes\":\"ask\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 19}
+{"id": "76aa360ad152ae2f", "raw": "{\"limit\":77661,\"test\":\">\",\"yes\":\"ask\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 169, "generated_tokens": 19}
+{"id": "76705819aa31df48", "raw": "{\"limit\":77662,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 174, "generated_tokens": 20}
+{"id": "54a390e8dd56dcf4", "raw": "{\"limit\":77661,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 20}
+{"id": "bcdf1ddefb61d09a", "raw": "{\"limit\":77625,\"test\":\">\",\"yes\":\"ask\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 174, "generated_tokens": 19}
+{"id": "79a743e2472b1fcc", "raw": "{\"limit\":77661,\"test\":\">\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 169, "generated_tokens": 19}
+{"id": "f19bbd0f55cca5d5", "raw": "{\"limit\":77988,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 22}
+{"id": "c5f50666324c7810", "raw": "{\"limit\":77988,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 171, "generated_tokens": 22}
+{"id": "077b0632f5a10321", "raw": "{\"limit\":77989,\"test\":\">=\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 179, "generated_tokens": 22}
+{"id": "1d77e9d42245b3f6", "raw": "{\"limit\":77988,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 167, "generated_tokens": 22}
+{"id": "3f8114e1268b816a", "raw": "{\"limit\":77948,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 22}
+{"id": "9899cd5a4ac1ba45", "raw": "{\"limit\":77988,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 186, "generated_tokens": 22}
+{"id": "6759f3700b8b9c21", "raw": "```json\n{\n  \"limit\": 78046,\n  \"test\": \"<\",\n  \"yes\": \"pay\",\n  \"no\": \"escalate\"\n}\n```\n", "stopped": true, "input_tokens": 182, "generated_tokens": 38}
+{"id": "e47e277987a95ee3", "raw": "{\"limit\":78046,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 22}
+{"id": "1e37234f1227d9e7", "raw": "{\"limit\":78045,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 21}
+{"id": "871f6be727f7b44a", "raw": "```json\n{\n  \"limit\": 78046,\n  \"test\": \"<=\",\n  \"yes\": \"pay\",\n  \"no\": \"escalate\"\n}\n```\n", "stopped": true, "input_tokens": 182, "generated_tokens": 39}
+{"id": "558538b58aad3ebf", "raw": "{\"limit\":78007,\"test\":\"<\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 21}
+{"id": "eb8b2e7c70b5fd33", "raw": "```json\n{\n  \"limit\": 78046,\n  \"test\": \"<\",\n  \"yes\": \"deny\",\n  \"no\": \"escalate\"\n}\n```\n", "stopped": true, "input_tokens": 173, "generated_tokens": 38}
+{"id": "92aa6c6846e8dd37", "raw": "{\"limit\":77664,\"test\":\">=\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 20}
+{"id": "a3bb37abf197bf44", "raw": "{\"limit\":77664,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 172, "generated_tokens": 20}
+{"id": "4da2d55584cfdd4b", "raw": "{\"limit\":77663,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 171, "generated_tokens": 20}
+{"id": "15fa86262dd47afd", "raw": "{\"limit\":77664,\"test\":\">=\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 20}
+{"id": "b48e42254831a582", "raw": "{\"limit\":77713,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 169, "generated_tokens": 20}
+{"id": "2db81440681af5a4", "raw": "{\"limit\":77664,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 172, "generated_tokens": 22}
+{"id": "a88ef004879249f1", "raw": "{\"limit\":77381,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 21}
+{"id": "eeabe531944d44d5", "raw": "{\"limit\":77381,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 21}
+{"id": "d6b00f28ea973feb", "raw": "{\"limit\":77382,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 174, "generated_tokens": 22}
+{"id": "3680d501c91a41a1", "raw": "```json\n{\n  \"limit\": 77381,\n  \"test\": \">=\",\n  \"yes\": \"escalate\",\n  \"no\": \"pay\"\n}\n```\n", "stopped": true, "input_tokens": 185, "generated_tokens": 39}
+{"id": "532cde4d2d018f24", "raw": "{\"limit\":77408,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 179, "generated_tokens": 21}
+{"id": "d2e827d5b853026d", "raw": "{\"limit\":77381,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 168, "generated_tokens": 20}
+{"id": "1ff9c2cf2e96f4e7", "raw": "{\"limit\":77301,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 185, "generated_tokens": 22}
+{"id": "2c03dc4749502f61", "raw": "{\"limit\":77301,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 177, "generated_tokens": 22}
+{"id": "821eb4ee16f6ea07", "raw": "```json\n{\n  \"limit\": 77302,\n  \"test\": \">=\",\n  \"yes\": \"pay\",\n  \"no\": \"escalate\"\n}\n```\n", "stopped": true, "input_tokens": 185, "generated_tokens": 39}
+{"id": "6463190917cd6abf", "raw": "{\"limit\":77301,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 168, "generated_tokens": 22}
+{"id": "3406e8be4e6a47cd", "raw": "{\"limit\":77291,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 172, "generated_tokens": 22}
+{"id": "6180c5479af02b57", "raw": "{\"limit\":77301,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 181, "generated_tokens": 22}
+{"id": "3232fb0abc817dae", "raw": "{\"limit\":78281,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 181, "generated_tokens": 20}
+{"id": "cc6692ec627db2d2", "raw": "{\"limit\":78281,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 20}
+{"id": "8b2b1e0360e35c17", "raw": "{\"limit\":78280,\"test\":\">\",\"yes\":\"deny\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 179, "generated_tokens": 19}
+{"id": "f07e48f4e212a3c2", "raw": "{\"limit\":78281,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 171, "generated_tokens": 20}
+{"id": "f812a0a6ca5da3f8", "raw": "{\"limit\":78337,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 168, "generated_tokens": 20}
+{"id": "b358585ec9edd03a", "raw": "```json\n{\n  \"limit\": 78281,\n  \"test\": \"<\",\n  \"yes\": \"ask\",\n  \"no\": \"pay\"\n}\n```\n", "stopped": true, "input_tokens": 182, "generated_tokens": 36}
+{"id": "689e7878114f8418", "raw": "{\"limit\":\"78101\",\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 186, "generated_tokens": 22}
+{"id": "2575f51c80469bae", "raw": "{\"limit\":78101,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 182, "generated_tokens": 22}
+{"id": "43c233114ea682d2", "raw": "```json\n{\n  \"limit\": 78100,\n  \"test\": \"<=\",\n  \"yes\": \"escalate\",\n  \"no\": \"deny\"\n}\n```\n", "stopped": true, "input_tokens": 175, "generated_tokens": 39}
+{"id": "79c45b33002b85f3", "raw": "{\"limit\":78101,\"test\":\">\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 21}
+{"id": "2da24e624184996f", "raw": "{\"limit\":78048,\"test\":\">=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 22}
+{"id": "abb39388b120b771", "raw": "```json\n{\n  \"limit\": 78101,\n  \"test\": \">=\",\n  \"yes\": \"ask\",\n  \"no\": \"escalate\"\n}\n```\n", "stopped": true, "input_tokens": 175, "generated_tokens": 39}
+{"id": "66bc6bbf92590175", "raw": "{\"limit\":78329,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 181, "generated_tokens": 21}
+{"id": "05b6121584ce4cb9", "raw": "{\"limit\":78329,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 177, "generated_tokens": 21}
+{"id": "85bddd0f9e9d26ff", "raw": "{\"limit\":78330,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 173, "generated_tokens": 22}
+{"id": "ffd719d88a67907d", "raw": "{\"limit\":78329,\"test\":\">=\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 188, "generated_tokens": 22}
+{"id": "ab7d9124aab43854", "raw": "{\"limit\":78382,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 21}
+{"id": "4422464a561ec3e4", "raw": "{\"limit\":78329,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 21}
+{"id": "25575a29a881a1e7", "raw": "{\"limit\":77258,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 182, "generated_tokens": 22}
+{"id": "25dd559add4e00bb", "raw": "{\"limit\":77258,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 172, "generated_tokens": 22}
+{"id": "b60fe7cb549a844c", "raw": "{\"limit\":77259,\"test\":\">=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 182, "generated_tokens": 22}
+{"id": "31355c9dd142a83e", "raw": "{\"limit\":77258,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 183, "generated_tokens": 22}
+{"id": "768dc5f3b5983679", "raw": "{\"limit\":77200,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 22}
+{"id": "178623fb3afe4fee", "raw": "{\"limit\":77258,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 22}
+{"id": "a8de57fa4388643c", "raw": "```json\n{\n  \"limit\": 77487,\n  \"test\": \"<\",\n  \"yes\": \"deny\",\n  \"no\": \"pay\"\n}\n```\n", "stopped": true, "input_tokens": 174, "generated_tokens": 36}
+{"id": "2b462c3dc2f9bbae", "raw": "{\"limit\":77487,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 181, "generated_tokens": 20}
+{"id": "ee812a06c1e3a668", "raw": "```json\n{\n  \"limit\": 77486,\n  \"test\": \">\",\n  \"yes\": \"ask\",\n  \"no\": \"deny\"\n}\n```\n", "stopped": true, "input_tokens": 177, "generated_tokens": 36}
+{"id": "8db8c5a2768e0dbc", "raw": "{\"limit\":77487,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 20}
+{"id": "798ee975e91db261", "raw": "{\"limit\":77535,\"test\":\"<\",\"yes\":\"deny\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 175, "generated_tokens": 19}
+{"id": "8a2b51d5b63a73dc", "raw": "{\"limit\":77487,\"test\":\"<\",\"yes\":\"pay\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 172, "generated_tokens": 19}
+{"id": "7fec64e43cd1d8e0", "raw": "{\"limit\":78371,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 22}
+{"id": "0c615ee5d9182e99", "raw": "{\"limit\":78371,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 181, "generated_tokens": 22}
+{"id": "ed7227e2e712dd5b", "raw": "{\"limit\":78370,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 183, "generated_tokens": 22}
+{"id": "54b169a1f08db3a0", "raw": "{\"limit\":78371,\"test\":\">\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 174, "generated_tokens": 21}
+{"id": "4f792feb7981c4d9", "raw": "{\"limit\":78321,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 182, "generated_tokens": 20}
+{"id": "35b4812bc81d45a9", "raw": "```json\n{\n  \"limit\": 78371,\n  \"test\": \">=\",\n  \"yes\": \"pay\",\n  \"no\": \"escalate\"\n}\n```\n", "stopped": true, "input_tokens": 182, "generated_tokens": 39}
+{"id": "f70eb2714c37f3d4", "raw": "{\"limit\":77423,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 173, "generated_tokens": 21}
+{"id": "c2a3a92334010887", "raw": "{\"limit\":77423,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 21}
+{"id": "077e7613fc5332e2", "raw": "{\"limit\":77424,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 182, "generated_tokens": 22}
+{"id": "52048114cc346bc0", "raw": "{\"limit\":77423,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 186, "generated_tokens": 22}
+{"id": "d65ef6f7b1fa3cb5", "raw": "{\"limit\":77437,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 179, "generated_tokens": 21}
+{"id": "4a79476b8f30d70a", "raw": "```json\n{\n  \"limit\": 77423,\n  \"test\": \">\",\n  \"yes\": \"ask\",\n  \"no\": \"deny\"\n}\n```\n", "stopped": true, "input_tokens": 174, "generated_tokens": 36}
+{"id": "17a36086fe53a984", "raw": "{\"limit\":77348,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 169, "generated_tokens": 20}
+{"id": "f3a69bbe21403b11", "raw": "{\"limit\":77348,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 20}
+{"id": "4786b564e2658334", "raw": "{\"limit\":77349,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 168, "generated_tokens": 20}
+{"id": "fbcf6f27b46bb33a", "raw": "{\"limit\":77348,\"test\":\"<\",\"yes\":\"deny\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 183, "generated_tokens": 19}
+{"id": "3e328e00f4f51355", "raw": "{\"limit\":77330,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 20}
+{"id": "66ba178a55434940", "raw": "{\"limit\":77348,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 22}
+{"id": "231bf707e53b778f", "raw": "{\"limit\":78030,\"test\":\"<\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 174, "generated_tokens": 21}
+{"id": "2f981a0fe676dd7b", "raw": "{\"limit\":78030,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 166, "generated_tokens": 22}
+{"id": "01733eeb417b3cf0", "raw": "{\"limit\":78029,\"test\":\">\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 21}
+{"id": "3dcd97083d63be3f", "raw": "{\"limit\":78030,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 181, "generated_tokens": 22}
+{"id": "d27a306535373ff1", "raw": "```json\n{\n  \"limit\": 78084,\n  \"test\": \"<\",\n  \"yes\": \"escalate\",\n  \"no\": \"deny\"\n}\n```\n", "stopped": true, "input_tokens": 174, "generated_tokens": 38}
+{"id": "dea4f75ace717293", "raw": "{\"limit\":78030,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 22}
+{"id": "97f054c06118751f", "raw": "{\"limit\":78242,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 20}
+{"id": "a5e93b09871e8340", "raw": "{\"limit\":78242,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 167, "generated_tokens": 20}
+{"id": "6380b16efda68c14", "raw": "{\"limit\":78241,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 184, "generated_tokens": 20}
+{"id": "822e1b7efef5d05c", "raw": "{\"limit\":78242,\"test\":\">\",\"yes\":\"ask\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 179, "generated_tokens": 19}
+{"id": "f2b40691d625e56c", "raw": "{\"limit\":78197,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 20}
+{"id": "5a91b131d0e2c6d1", "raw": "{\"limit\":78242,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 172, "generated_tokens": 20}
+{"id": "c46cddb8fa038c7a", "raw": "{\"limit\":77102,\"test\":\">\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 175, "generated_tokens": 19}
+{"id": "2a5ec1d13446f195", "raw": "{\"limit\":77102,\"test\":\">\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 179, "generated_tokens": 19}
+{"id": "f2ffa38696b17feb", "raw": "{\"limit\":77103,\"test\":\"<\",\"yes\":\"deny\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 19}
+{"id": "db7ae8d67321dadc", "raw": "```json\n{\n  \"limit\": 77102,\n  \"test\": \">=\",\n  \"yes\": \"pay\",\n  \"no\": \"deny\"\n}\n```\n", "stopped": true, "input_tokens": 185, "generated_tokens": 37}
+{"id": "6452606db2cbac5e", "raw": "{\"limit\":77045,\"test\":\">\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 19}
+{"id": "4809e8d26538d4b9", "raw": "```json\n{\n  \"limit\": 77102,\n  \"test\": \">\",\n  \"yes\": \"ask\",\n  \"no\": \"escalate\"\n}\n```\n", "stopped": true, "input_tokens": 187, "generated_tokens": 38}
+{"id": "b95427c13fba541f", "raw": "{\"limit\":78450,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 20}
+{"id": "f6c3111fc9df5b23", "raw": "{\"limit\":\"78450\",\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 183, "generated_tokens": 20}
+{"id": "ac1e8d24acfccf9b", "raw": "{\"limit\":78451,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 179, "generated_tokens": 20}
+{"id": "30d028768c61bee0", "raw": "{\"limit\":78450,\"test\":\"<\",\"yes\":\"deny\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 19}
+{"id": "ca7a7ca380e3cbf2", "raw": "{\"limit\":78420,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 186, "generated_tokens": 20}
+{"id": "87435968561181df", "raw": "{\"limit\":78450,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 22}
+{"id": "e27435ef5492a4d2", "raw": "{\"limit\":78533,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 22}
+{"id": "e9c02aa6175f8dcc", "raw": "```json\n{\n  \"limit\": 78533,\n  \"test\": \"<\",\n  \"yes\": \"deny\",\n  \"no\": \"escalate\"\n}\n```\n", "stopped": true, "input_tokens": 173, "generated_tokens": 38}
+{"id": "bbf18c78fc92ff61", "raw": "{\"limit\":78532,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 181, "generated_tokens": 21}
+{"id": "0de5c735bdaf64f8", "raw": "{\"limit\":78533,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 179, "generated_tokens": 22}
+{"id": "091a05ad98f5c421", "raw": "{\"limit\":78502,\"test\":\"<\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 174, "generated_tokens": 21}
+{"id": "4ae392be31038ef1", "raw": "{\"limit\":78533,\"test\":\"<\",\"yes\":\"deny\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 19}
+{"id": "359c5c0f835a0635", "raw": "{\"limit\":77436,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 22}
+{"id": "eac05849f8c0a0dd", "raw": "{\"limit\":77436,\"test\":\">=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 181, "generated_tokens": 22}
+{"id": "d0613f7a2049e974", "raw": "{\"limit\":77435,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 177, "generated_tokens": 22}
+{"id": "d295aa25a5d1088e", "raw": "{\"limit\":77436,\"test\":\">\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 21}
+{"id": "13a8d693da9aeee8", "raw": "{\"limit\":77461,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 175, "generated_tokens": 22}
+{"id": "a8d925f06eb70576", "raw": "{\"limit\":77436,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 177, "generated_tokens": 20}
+{"id": "3e1f56d7f4d8a558", "raw": "{\"limit\":77220,\"test\":\">\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 182, "generated_tokens": 21}
+{"id": "96c19efdf6005a54", "raw": "{\"limit\":77220,\"test\":\">\",\"yes\":\"pay\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 177, "generated_tokens": 19}
+{"id": "1525993b7b31cd10", "raw": "{\"limit\":77221,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 172, "generated_tokens": 22}
+{"id": "4cdc18c39b8e68b9", "raw": "{\"limit\":77220,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 22}
+{"id": "f14c52b6a4a20c45", "raw": "{\"limit\":77196,\"test\":\">\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 21}
+{"id": "5ac89272bc79201e", "raw": "{\"limit\":77220,\"test\":\">\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 171, "generated_tokens": 19}
+{"id": "1a98dfe9ecce7ae6", "raw": "{\"limit\":78258,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 168, "generated_tokens": 20}
+{"id": "0dce7d65cd6e1428", "raw": "{\"limit\":78258,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 168, "generated_tokens": 20}
+{"id": "b525e663848a76d9", "raw": "{\"limit\":78259,\"test\":\">=\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 184, "generated_tokens": 20}
+{"id": "cf23156345cbd780", "raw": "```json\n{\n  \"limit\": 78258,\n  \"test\": \"<\",\n  \"yes\": \"deny\",\n  \"no\": \"pay\"\n}\n```\n", "stopped": true, "input_tokens": 183, "generated_tokens": 36}
+{"id": "a9b2d0c5719b8005", "raw": "{\"limit\":78291,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 20}
+{"id": "90b1efe7aaace44a", "raw": "{\"limit\":78258,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 173, "generated_tokens": 22}
+{"id": "14553a263dd2d384", "raw": "{\"limit\":78242,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 170, "generated_tokens": 20}
+{"id": "d0aaf8250eb92e80", "raw": "{\"limit\":78242,\"test\":\"<\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 174, "generated_tokens": 19}
+{"id": "a18c74c48909a789", "raw": "{\"limit\":78241,\"test\":\"<=\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 20}
+{"id": "c4cf29aa89e2f03e", "raw": "```json\n{\n  \"limit\": 78242,\n  \"test\": \"<=\",\n  \"yes\": \"ask\",\n  \"no\": \"deny\"\n}\n```\n", "stopped": true, "input_tokens": 173, "generated_tokens": 37}
+{"id": "6ea6806887a9f7e2", "raw": "{\"limit\":78284,\"test\":\"<\",\"yes\":\"ask\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 170, "generated_tokens": 19}
+{"id": "8cfb566f5c9479b0", "raw": "{\"limit\":78242,\"test\":\"<\",\"yes\":\"ask\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 184, "generated_tokens": 19}
+{"id": "07f1cd07c1d4c324", "raw": "{\"limit\":77158,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 173, "generated_tokens": 22}
+{"id": "8f0201ce97063c45", "raw": "{\"limit\":77158,\"test\":\"<=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 177, "generated_tokens": 22}
+{"id": "71af170df042e421", "raw": "{\"limit\":77157,\"test\":\"<=\",\"yes\":\"escalate\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 182, "generated_tokens": 22}
+{"id": "0367857c2b3a55cd", "raw": "{\"limit\":77158,\"test\":\">=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 174, "generated_tokens": 22}
+{"id": "a4bceb0a54b9de65", "raw": "{\"limit\":77099,\"test\":\">=\",\"yes\":\"deny\",\"no\":\"escalate\"}", "stopped": true, "input_tokens": 183, "generated_tokens": 22}
+{"id": "aee786efe1efa4bb", "raw": "{\"limit\":77158,\"test\":\"<=\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 20}
+{"id": "ddce4287efde3cc1", "raw": "{\"limit\":\"78185\",\"test\":\">\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 178, "generated_tokens": 19}
+{"id": "edbd87cf22a338e8", "raw": "{\"limit\":78185,\"test\":\">\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 177, "generated_tokens": 19}
+{"id": "59510db1fc4cdcd1", "raw": "{\"limit\":\"78186\",\"test\":\"<\",\"yes\":\"deny\",\"no\":\"pay\"}", "stopped": true, "input_tokens": 180, "generated_tokens": 19}
+{"id": "07618c5609a5f015", "raw": "{\"limit\":78185,\"test\":\">=\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 20}
+{"id": "a9aa98e875bd5f28", "raw": "{\"limit\":78140,\"test\":\">\",\"yes\":\"pay\",\"no\":\"deny\"}", "stopped": true, "input_tokens": 176, "generated_tokens": 19}
+{"id": "4d3a41b15ee90138", "raw": "{\"limit\":78185,\"test\":\">\",\"yes\":\"pay\",\"no\":\"ask\"}", "stopped": true, "input_tokens": 177, "generated_tokens": 19}
